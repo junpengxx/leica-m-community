@@ -62,3 +62,13 @@ and where the risk lies.
   be detected.
 - Whichever route you choose, export and permanently back up the original
   baseline; it is the only complete copy of this camera's calibration data.
+
+## Recommended route
+
+**Step 1: write it into the camera with the on-board method.** One write, lasting effect, survives card swaps and factory resets; repairs hot pixels, black pixels and lines.
+
+👉 [⭐ M9 hot pixel, black pixel and line repair tool](M9-defect-repair-tool.md)
+
+**Step 2: cover later defects with the card method.** It applies the card's defect table on every shot without touching the camera. Stubborn dust that a blower cannot shift gets masked too; once cleaned or moved, just re-run detection to refresh the table.
+
+In short: **on-board method as the base, card method for daily top-ups**.

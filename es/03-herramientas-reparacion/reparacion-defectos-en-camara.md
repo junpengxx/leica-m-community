@@ -64,3 +64,13 @@ puede reparar y dónde está el riesgo.
   en tus fotos y no se podrán detectar.
 - Elijas lo que elijas, exporta y guarda para siempre la base original; es
   la única copia completa de la calibración de esta cámara.
+
+## Ruta recomendada
+
+**Paso 1: escribe en la cámara con el método en placa.** Una escritura, efecto duradero, sobrevive a cambios de tarjeta y restablecimientos; repara píxeles calientes, negros y líneas.
+
+👉 [⭐ Herramienta de reparación M9](M9-herramienta-reparacion.md)
+
+**Paso 2: cubre los defectos posteriores con el método en tarjeta.** Aplica la tabla de la tarjeta en cada foto sin tocar la cámara. El polvo rebelde también queda enmascarado; al limpiarlo, basta repetir la detección.
+
+En resumen: **método en placa como base, método en tarjeta para el día a día**.
