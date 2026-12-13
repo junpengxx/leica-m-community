@@ -95,7 +95,7 @@
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
 | ⭐ **机内坏点修复**（[两种方法总览：先看对比再选路线](03-修复工具/机内坏点修复两种方法.md)） | [M9 工具] | 同一问题两条路线，点总览看全貌 | 社区整理 | — |
-| └ 板载法：[M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢；原版修亮点/坏线，个人版本另修黑点（优化中未公开） | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
+| └ 板载法：[M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢；原版修亮点/坏线，个人版本（@junpengxx）另修黑点（优化中未公开） | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
 | └ 卡载法：[卡上坏点表+增强固件](03-修复工具/卡上坏点表增强固件.md) | [M9 工具] | 机内检测、坏点表存 SD 卡，另有每张修复热点 | — | 见详情页 |
 | [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |

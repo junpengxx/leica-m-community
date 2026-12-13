@@ -114,7 +114,7 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 ## Personal fork (in progress, not public)
 
 The original tool repairs hot pixels and bad lines only. A personal
-fork, inspired by @Dabuliuxiansen (Xiaohongshu)'s research and built on
+fork by @junpengxx, inspired by @Dabuliuxiansen (Xiaohongshu)'s research and built on
 top of it, adds flat-field (white-wall)
 dark-pixel detection, so hot pixels, dark pixels and lines are all
 repaired, plus a fixed write flow (erase + write; skipping the erase

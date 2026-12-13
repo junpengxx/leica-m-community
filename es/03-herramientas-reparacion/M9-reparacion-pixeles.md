@@ -120,7 +120,7 @@ restaurar.
 ## Fork personal (en curso, no público)
 
 La herramienta original repara solo píxeles calientes y líneas. Un
-fork personal, inspirado en la investigación de
+fork personal de @junpengxx, inspirado en la investigación de
 @Dabuliuxiansen (Xiaohongshu) y construido sobre ella, añade
 detección de píxeles oscuros
 en campo plano (pared blanca), de modo que se reparan píxeles
