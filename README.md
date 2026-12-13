@@ -83,6 +83,7 @@
 | --- | --- | --- | --- | --- |
 | [官方固件 1.216 / 1.210 / 1.202](01-固件下载/README.md) | [M9 固件] | 最新 1.216，三版存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod 胶片外观](06-研究工具/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](06-研究工具/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh 整合补丁](06-研究工具/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -93,7 +94,7 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| ⭐ [M9 亮点坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 本地网页工具，机内屏蔽亮点坏线，高风险先备份 | @达不溜先森（小红书） | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
+| ⭐ [机内坏点修复：两种方法](03-修复工具/机内坏点修复两种方法.md) | [M9 工具] | 固定表写入机内 vs 卡上坏点表+增强固件，先看对比再选路线 | @达不溜先森（小红书） | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
 | [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |

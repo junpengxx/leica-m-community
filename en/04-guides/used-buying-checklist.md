@@ -61,7 +61,7 @@ Rule out the lens first: test with your own known-good lens, and swap lenses if 
 
 ## Walk-through
 
-- **Hot pixels / bad lines**: lens cap on, ISO 800, long-exposure dark frame; inspect magnified for fixed bright dots and vertical lines. A few dots at high ISO are common; a full line, or dots visible at low ISO, mean negotiate. See [M9 hot-pixel / bad-line repair tool](../03-repair-tools/M9-hot-pixel-repair.md).
+- **Hot pixels / bad lines**: lens cap on, ISO 800, long-exposure dark frame; inspect magnified for fixed bright dots and vertical lines. A few dots at high ISO are common; a full line, or dots visible at low ISO, mean negotiate. See [in-camera defect repair: two methods](../03-repair-tools/in-camera-defect-repair.md).
 - **Viewfinder**: framelines complete and bright, patch clear, no fog, mould or separation (rainbow sheen at the edges); mount different focal lengths and confirm the framelines switch (28/90, 35/135, 50/75 pairs). On the M9 / M9-P also flick the frameline preview lever and check it switches and springs back; the M-E has no such lever, which is normal (see [M9 vs M9-P vs M-E](m9-m9p-me.md)).
 - **Metering**: in A mode, half-press on an evenly lit surface, change aperture and watch the shutter speed respond sensibly; rough-compare with a phone meter (community practice, reference only — the metering patterns differ, so within a stop is fine). In manual mode, check the meter LEDs in the finder light up correctly.
 - **Hot shoe**: contacts free of corrosion or bending; test the fit with a flash or accessory finder if available. The body serial number is engraved on the hot shoe — check it while you are there (see [serial number lookup](serial-number-lookup.md)).

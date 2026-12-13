@@ -85,6 +85,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 | --- | --- | --- | --- | --- |
 | [Firmware oficial 1.216 / 1.210 / 1.202](01-firmware/README.md) | [firmware M9] | El más reciente es 1.216; tres versiones archivadas, descarga directa | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab, firmware con aspecto de película](02-firmware-comunitario/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | Color de película directo en cámara, B/N y color | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [Firmware Leica M9 Pro Max](02-firmware-comunitario/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, píxeles calientes en cámara, WB | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod, aspectos de película](06-investigacion/leicam8-mod.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware, parches DNG de 14 bits](06-investigacion/leica-m8-firmware.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh, parches integrados](06-investigacion/m8-firmware-refresh.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -95,7 +96,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
-| ⭐ [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Herramienta web local, oculta píxeles calientes/líneas en cámara; alto riesgo, haz copia antes | @Dabuliuxiansen (Xiaohongshu) | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
+| ⭐ [Reparación de defectos en cámara: dos métodos](03-herramientas-reparacion/reparacion-defectos-en-camara.md) | [herramienta M9] | Tabla fija escrita en cámara frente a tabla en tarjeta + firmware mejorado; compara primero y elige | @Dabuliuxiansen (Xiaohongshu) | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
 | [FixBadPixels, reparación en posproducción](03-herramientas-reparacion/fixbadpixels.md) | [herramienta M9] | Repara píxeles muertos/líneas en fotos ya hechas, sin tocar la cámara | Eric Chan | [PDF del autor](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Descargar ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom, app de cuarto oscuro](06-investigacion/leica-m-darkroom.md) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-investigacion/m8raw2dng2.md) | [herramienta M8] | RAW de diagnóstico M8 a DNG, reescrito desde cero | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |

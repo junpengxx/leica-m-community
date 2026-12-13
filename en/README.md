@@ -85,6 +85,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 | --- | --- | --- | --- | --- |
 | [Official firmware 1.216 / 1.210 / 1.202](01-firmware/README.md) | [M9 firmware] | Latest is 1.216; all three versions archived, direct download | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | Film colours straight from camera, B&W and colour | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [Leica M9 Pro Max enhanced firmware](02-community-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, in-camera hot-pixel masking, WB shift | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod film looks](06-research/leicam8-mod.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG patches](06-research/leica-m8-firmware.md) | [M8 firmware] | Unlocks 14-bit DNG on the M8 | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh integrated patches](06-research/m8-firmware-refresh.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -95,7 +96,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
-| ⭐ [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Local web tool, masks hot pixels/bad lines in-camera; high risk, back up first | @Dabuliuxiansen (Xiaohongshu) | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
+| ⭐ [In-camera defect repair: two methods](03-repair-tools/in-camera-defect-repair.md) | [M9 tool] | Fixed table written in vs card table + enhanced firmware; compare first, then choose | @Dabuliuxiansen (Xiaohongshu) | 🔴 **下载暂停（作者维护中）** · 🔴 **链接暂停（作者维护中）** |
 | [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
