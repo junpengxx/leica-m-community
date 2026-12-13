@@ -111,14 +111,15 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 - **Rollback**: archived baseline renamed eeprom.bin in card root, ini `ep l 0 0`.
 - **Local only**: single HTML file, no network, no install, no uploads; about
   1 GB RAM peak for four 36 MB DNGs. Do not open/save it in a rich-text editor.
-## Community-maintained edition (in progress, not public)
+## Personal fork (in progress, not public)
 
-The original tool repairs hot pixels and bad lines only. The community
-maintains an enhanced edition on top of it: flat-field (white-wall)
+The original tool repairs hot pixels and bad lines only. A personal
+fork, inspired by @Dabuliuxiansen (Xiaohongshu)'s research and built on
+top of it, adds flat-field (white-wall)
 dark-pixel detection, so hot pixels, dark pixels and lines are all
 repaired, plus a fixed write flow (erase + write; skipping the erase
-corrupts the calibration archive). Its repository is currently private
-and still being refined, with no download yet; the link will be added
+corrupts the calibration archive). Its repository is private for now
+and still being refined, not public and with no download yet; the link will be added
 here once it goes public.
 
 ## Related projects
