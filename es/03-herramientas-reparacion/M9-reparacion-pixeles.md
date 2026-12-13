@@ -115,6 +115,126 @@ restaurar.
 - **Solo local**: un HTML, sin red ni instalación ni subidas; ~1 GB de RAM con
   cuatro DNG de 36 MB. No lo abras/guardes con un editor de texto enriquecido.
 
+## Dos formas de reparar defectos en cámara, comparadas
+
+El CCD de la M9 trae de fábrica una tabla de defectos guardada en el archivo
+de calibración de la placa del sensor; al fotografiar, el firmware sustituye
+cada píxel registrado por un valor calculado de los vecinos del mismo color.
+Con la edad aparecen defectos nuevos (píxeles calientes, píxeles oscuros,
+líneas defectuosas) y la tabla de fábrica no se actualiza sola: hay que
+añadir los nuevos. La comunidad tiene hoy dos rutas. Ambas reparan la misma
+clase de defectos fijos con la misma interpolación de fábrica entre vecinos
+del mismo color; difieren en dónde se detecta, dónde vive la tabla, qué se
+puede reparar y dónde está el riesgo.
+
+### Método 1: escribir una tabla fija en la cámara (la ruta de esta herramienta)
+
+Detección en ordenador: fotogramas oscuros para píxeles calientes y líneas
+verticales, campo plano para píxeles oscuros, con criterio de coincidencia
+entre fotogramas. Los registros nuevos se escriben en la tabla BLEMISH del
+archivo de calibración de la placa del sensor (segmento A para puntos
+sueltos, D para líneas verticales; límite de 65.536 bytes, unos 16.300
+registros), conservando los de fábrica y reconstruyendo todo el archivo con
+CRC nuevo. Las coordenadas son absolutas del sensor; las del DNG se
+convierten con un desplazamiento de x +26, y +22. Una pasada de
+interpolación solo elimina alrededor del 80 % (residuo de ~19,5 %);
+escribir la misma coordenada varias veces hace que la cámara interpole
+repetidamente, con el residuo cayendo por potencias y sin pasarse nunca a
+un punto de color contrario. La edición comunitaria escribe como máximo 2
+registros nuevos por punto y ronda, y termina en dos rondas. Una vez
+escrita, funciona con el firmware de fábrica y cualquier tarjeta SD.
+
+**Riesgo clave**: la placa del sensor es SPI Flash y el comando de escritura
+`ep l` solo programa páginas, no borra; antes de escribir hay que borrar
+todo el chip con `ep e`. Escribir sin borrar convierte los datos internos en
+el AND bit a bit de los datos viejos y los nuevos: el archivo se corrompe,
+los Hardware ID muestran 0 y las actualizaciones de firmware fallan
+(probado por desensamblado del firmware, con comparación byte a byte). El
+ini de la herramienta original carecía del comando de borrado; la edición
+comunitaria lo corrige, y la vuelta atrás también exige borrar primero. Un
+corte de alimentación durante la escritura se recupera con la copia de la
+base, siempre que la base original siga existiendo: guárdala en varios
+sitios y para siempre.
+
+Medido en una M9 calibrada en 2010: 3.481 píxeles calientes, 485 píxeles
+oscuros, 1 línea vertical; el segmento A pasó de 773 registros de fábrica a
+8.705.
+
+### Método 2: tabla de defectos en la tarjeta + firmware mejorado
+
+Otra ruta viable es modificar el firmware: instalar un firmware mejorado con
+parches sobre el de fábrica, añadiendo una opción de enmascarado de defectos
+en el menú. Así funciona:
+
+1. **Detección en cámara**: fotografía 3 DNG desenfocados de una pared blanca
+   o cielo nublado y elige la detección en el menú; la cámara lee los 3 DNG
+   más recientes, compara cada píxel con sus 8 vecinos del mismo color y lo
+   declara defecto si supera el umbral de brillo/oscuridad en al menos 2 de
+   los 3 fotogramas. Resultado en unos 10 segundos.
+2. **Tabla en la tarjeta**: el resultado se escribe en un archivo de tabla de
+   defectos en la raíz de la tarjeta SD (coordenadas del sensor, misma
+   conversión DNG +26/+22), con límite de 4.096 puntos, solo puntos sueltos
+   y sin formato para líneas defectuosas. Repetir la detección fusiona con la
+   tabla anterior; borrar el archivo desactiva el enmascarado, y cambiar de
+   tarjeta exige copiar el archivo o volver a detectar.
+3. **Carga y reparación**: en cada encendido o inserción de tarjeta, el
+   firmware carga la tabla en memoria (puede alojarse en un hueco de datos
+   que el firmware de fábrica no usa); al fotografiar, la rutina de
+   reparación de fábrica hace una segunda pasada tras la tabla de fábrica
+   para reparar los puntos del usuario, en DNG y JPEG. La tabla de fábrica
+   y toda la calibración quedan intactas byte a byte.
+4. **Reparación de píxeles calientes en cada foto**: el firmware de fábrica
+   contiene una búsqueda de píxeles calientes (Blinker) diseñada solo para
+   fotogramas oscuros de larga exposición; el firmware mejorado puede
+   cambiar su condición para que corra en cada foto, sustituyendo cualquier
+   píxel suelto aproximadamente el doble de brillante que sus 8 vecinos del
+   mismo color por su media. Así repara al momento píxeles calientes
+   transitorios (fallos por calor, puntos de un solo fotograma por rayos
+   cósmicos), pero no distingue un defecto de un brillo real de un píxel:
+   estrellas y reflejos lejanos pueden borrarse como falsos positivos (más
+   riesgo en la M9, sin filtro paso bajo), así que actívalo según la escena.
+
+Ventajas: calibración intacta, sin riesgo de corromper el archivo, todo en
+cámara sin ordenador, y borrar el archivo o reinstalar el firmware de
+fábrica lo restaura todo. Limitaciones: depende del firmware mejorado, la
+tabla viaja con la tarjeta, solo puntos sueltos (sin líneas), el límite de
+4.096 puntos no basta para un sensor muy envejecido, y detectar solo con 3
+fotogramas de campo plano puede perder píxeles calientes que solo aparecen
+en fotogramas oscuros, sin cobertura múltiple para puntos fuertes.
+
+### Comparación
+
+| Aspecto | Método 1: tabla fija escrita en cámara | Método 2: tabla en tarjeta + firmware mejorado |
+|---|---|---|
+| Detección | Ordenador: fotogramas oscuros + campo plano, coincidencia entre fotogramas, por grupos | En cámara: 3 DNG de campo plano, umbral único, 2 de 3 |
+| Repara | Píxeles calientes, oscuros y líneas verticales (segmentos completos) | Píxeles calientes y oscuros (solo puntos sueltos) |
+| Capacidad | Unos 16.300 registros | Límite de 4.096 puntos |
+| Puntos fuertes | Cobertura múltiple, dos rondas hasta bajo el ruido | Una interpolación, residuo de ~19,5 % |
+| Píxeles calientes transitorios | No se reparan (tabla de coordenadas fijas) | La reparación por foto puede, arriesgando estrellas |
+| Depende de | Basta el firmware de fábrica; ordenador para detectar/generar | Exige firmware mejorado; la tabla viaja con la tarjeta |
+| Riesgo | Alto: borrado/escritura de todo el archivo; sin borrado o con corte se corrompe (la base recupera) | Bajo: calibración intacta, borrar el archivo lo desactiva |
+| Reversibilidad | Reescribir la base original al estado de fábrica | Borrar la tabla de la tarjeta o reinstalar firmware de fábrica |
+| Actualizar | Refotografiar, redetectar, reescribir; normalmente dos rondas | Redetectar en el menú, unos 10 segundos |
+| Para quién | Muchos defectos, líneas, quiere hacerlo a fondo y hará copias | Pocos defectos, recela de la calibración, busca comodidad |
+
+### Elegir / combinar
+
+- Muchos defectos, líneas defectuosas o no querer depender de firmware de
+  terceros: elige el método 1, siempre que antes guardes la base original
+  en varios sitios y sigas estrictamente el procedimiento de borrar y luego
+  escribir.
+- Pocos defectos, recelo del archivo de calibración, mucha larga exposición
+  y preocupación por píxeles calientes transitorios: elige el método 2, a
+  cambio del firmware mejorado y de una tabla que viaja con la tarjeta.
+- Ambos pueden coexistir: la tabla interna del método 1 funciona con
+  cualquier firmware, y la tabla en tarjeta y la reparación por foto del
+  método 2 la complementan. El mismo defecto en ambas tablas solo se
+  interpola una vez más, sin daño; pero desactiva el enmascarado del método
+  2 antes de detectar para el método 1, o los defectos ya estarán reparados
+  en tus fotos y no se podrán detectar.
+- Elijas lo que elijas, exporta y guarda para siempre la base original; es
+  la única copia completa de la calibración de esta cámara.
+
 ## Proyectos relacionados
 
 - [FixBadPixels, reparación en posproducción](fixbadpixels.md): Arreglar la cámara o la foto: esta cubre las fotos futuras, aquella las ya hechas

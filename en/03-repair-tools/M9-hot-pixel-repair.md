@@ -109,6 +109,120 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 - **Local only**: single HTML file, no network, no install, no uploads; about
   1 GB RAM peak for four 36 MB DNGs. Do not open/save it in a rich-text editor.
 
+## Two ways to repair in-camera defects, compared
+
+The M9's CCD ships with a defect table stored in the sensor board's
+calibration archive; when shooting, the firmware replaces each listed
+pixel with a value computed from same-colour neighbours. As the sensor
+ages, new defects (hot pixels, dark pixels, bad lines) keep appearing and
+the factory table never updates itself, so new defects must be added.
+The community currently has two routes. Both repair the same class of
+fixed defects with the same factory same-colour interpolation; they differ
+in where detection happens, where the table lives, what can be repaired,
+and where the risk lies.
+
+### Method 1: write a fixed table into the camera (this tool's route)
+
+Detection on a computer: dark frames for hot pixels / vertical lines,
+flat-field frames for dark pixels, judged by multi-frame consistency.
+New records are written back into the BLEMISH table of the sensor board
+calibration archive (segment A for single points, D for vertical lines;
+limit 65,536 bytes, about 16,300 records), factory records kept, the whole
+archive rebuilt with a fresh CRC. Coordinates are absolute sensor
+coordinates; DNG coordinates convert with an offset of x +26, y +22.
+One interpolation pass removes only about 80% (about 19.5% residual);
+writing the same coordinate several times makes the camera interpolate
+repeatedly, the residual falling by powers and never overshooting into an
+opposite-colour point. The community edition writes at most 2 new records
+per point per round and finishes in two rounds. Once written in, it works
+under the factory firmware with any SD card.
+
+**Key risk**: the sensor board is SPI Flash and the write command `ep l`
+only page-programs, it does not erase; you must erase the whole chip with
+`ep e` before writing. Writing without erasing turns the in-camera data
+into the bitwise AND of old and new data: the archive is corrupted,
+Hardware IDs show 0, and firmware updates fail (proven by firmware
+disassembly, with byte-for-byte comparison). The original tool's ini lacked
+the erase command; the community edition fixes this, and rollback likewise
+requires erasing first. Power loss mid-write can be recovered from the
+baseline backup — provided the original baseline still exists, so back it
+up in several places and keep it permanently.
+
+Measured on one M9 calibrated in 2010: 3,481 hot pixels, 485 dark pixels,
+1 vertical line; segment A grew from 773 factory records to 8,705.
+
+### Method 2: defect table on the card + enhanced firmware
+
+Another viable route is to modify the firmware: flash an enhanced firmware
+patched on top of the factory firmware, adding a defect-masking menu item.
+How it works:
+
+1. **In-camera detection**: shoot 3 defocused DNGs of a white wall or
+   overcast sky, choose detection in the menu; the camera reads the latest
+   3 DNGs, compares every pixel with its 8 same-colour neighbours, and
+   calls it a defect if it is brighter/darker beyond a threshold in at
+   least 2 of the 3 frames. Results in about 10 seconds.
+2. **Table on the card**: results are written to a defect-table file in the
+   SD card root (sensor coordinates, same DNG +26/+22 conversion), capped
+   at 4,096 points, single points only, no bad-line record format.
+   Re-detecting merges with the old table; deleting the file disables
+   masking, and changing cards means copying the file over or re-detecting.
+3. **Loading and repair**: at every power-on or card insertion, the
+   firmware loads the card table into memory (it can sit in a data slot the
+   factory firmware does not use); when shooting, the factory defect-repair
+   routine runs a second pass after the factory table to repair the user
+   points, for both DNG and JPEG. The factory table and all calibration
+   data stay byte-for-byte untouched.
+4. **Per-shot hot-pixel repair**: the factory firmware contains a hot-pixel
+   search (Blinker) designed to run only for long-exposure dark frames;
+   enhanced firmware can change its switch condition so it runs on every
+   shot, replacing any single pixel roughly twice as bright as its 8
+   same-colour neighbours with their average. This fixes transient hot
+   pixels on the spot (heat-related glitches, cosmic-ray single-frame
+   points), but it cannot tell a defect from a real single-pixel highlight:
+   stars and distant glints may be erased as false positives (riskier on
+   the M9, which has no low-pass filter), so toggle it per scene.
+
+Advantages: calibration data untouched, no risk of corrupting the archive,
+everything done in-camera without a computer, and deleting the file or
+reflashing factory firmware restores everything. Limitations: it depends
+on enhanced firmware, the table travels with the card, only single points
+(no bad lines), the 4,096-point cap cannot hold a badly aged sensor, and
+detection from only 3 flat-field frames can miss hot pixels that only show
+in dark frames, with no multi-pass coverage for strong points.
+
+### Comparison
+
+| Aspect | Method 1: fixed table written in | Method 2: card table + enhanced firmware |
+|---|---|---|
+| Detection | Computer: dark + flat-field frames, multi-frame consistency, grouped | In-camera: 3 flat-field DNGs, single threshold, 2 of 3 |
+| Repairs | Hot pixels, dark pixels, vertical lines (full segments) | Hot and dark pixels (single points only) |
+| Capacity | About 16,300 records | Capped at 4,096 points |
+| Strong points | Multi-pass coverage, two rounds to below noise | Single interpolation, about 19.5% residual |
+| Transient hot pixels | Not repaired (fixed coordinate table) | Per-shot repair can fix them, risking stars |
+| Depends on | Factory firmware is enough; computer for detection/generation | Enhanced firmware required; table travels with the card |
+| Risk | High: whole-archive erase/write; missing erase or power loss corrupts (baseline recovers) | Low: calibration untouched, deleting the file disables it |
+| Reversibility | Flash the original baseline back to factory state | Delete the card table or reflash factory firmware |
+| Updating | Re-shoot, re-detect, re-flash; usually two rounds | Re-detect in the menu, about 10 seconds |
+| Suits | Many defects, bad lines, want it done thoroughly and will back up | Few defects, wary of calibration data, want convenience |
+
+### Choosing / combining
+
+- Many defects, bad lines, or no wish to depend on third-party firmware:
+  choose method 1, provided you first back up the original baseline in
+  several places and follow the erase-then-write procedure strictly.
+- Few defects, wary of the calibration archive, often shooting long
+  exposures and worried about transient hot pixels: choose method 2, at
+  the cost of enhanced firmware and a table that travels with the card.
+- The two can coexist: method 1's in-camera table works under any
+  firmware, and method 2's card table and per-shot repair supplement it.
+  The same defect registered in both tables is merely interpolated once
+  extra, harmless; but switch method 2's masking off before detecting for
+  method 1, or the defects in your photos are already repaired and cannot
+  be detected.
+- Whichever route you choose, export and permanently back up the original
+  baseline; it is the only complete copy of this camera's calibration data.
+
 ## Related projects
 
 - [FixBadPixels post-processing repair](fixbadpixels.md): Fix the camera vs fix the photo: this one covers future shots, that one covers shots already taken
