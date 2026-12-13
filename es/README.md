@@ -96,7 +96,9 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
-| ⭐ [Reparación de defectos en cámara: dos métodos](03-herramientas-reparacion/reparacion-defectos-en-camara.md) | [herramienta M9] | Tabla fija escrita en cámara frente a tabla en tarjeta + firmware mejorado; compara primero y elige | Comunidad (método en cámara de @Dabuliuxiansen (Xiaohongshu)) | Ver las dos páginas de método |
+| ⭐ **Reparación de defectos en cámara** ([resumen de los dos métodos: compara y elige](03-herramientas-reparacion/reparacion-defectos-en-camara.md)) | [herramienta M9] | Dos rutas para el mismo problema; empieza por el resumen | Comunidad | — |
+| └ En cámara: [Herramienta de reparación de píxeles calientes y líneas](03-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Tabla escrita en la cámara; puntos claros/oscuros y líneas; no se pierde al cambiar de tarjeta | @Dabuliuxiansen (Xiaohongshu) | 🔴 Descarga en pausa (mantenimiento del autor) |
+| └ En tarjeta: [Tabla en tarjeta + firmware mejorado](03-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) | [herramienta M9] | Detección en cámara, tabla en la tarjeta SD y escaneo por foto | — | Ver página de detalle |
 | [FixBadPixels, reparación en posproducción](03-herramientas-reparacion/fixbadpixels.md) | [herramienta M9] | Repara píxeles muertos/líneas en fotos ya hechas, sin tocar la cámara | Eric Chan | [PDF del autor](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Descargar ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom, app de cuarto oscuro](06-investigacion/leica-m-darkroom.md) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-investigacion/m8raw2dng2.md) | [herramienta M8] | RAW de diagnóstico M8 a DNG, reescrito desde cero | @botrx555 | [Repositorio en GitHub](https://github.com/botrx555/m8raw2dng2) |

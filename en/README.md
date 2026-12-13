@@ -96,7 +96,9 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
-| ⭐ [In-camera defect repair: two methods](03-repair-tools/in-camera-defect-repair.md) | [M9 tool] | Fixed table written in vs card table + enhanced firmware; compare first, then choose | Community (on-board method by @Dabuliuxiansen (Xiaohongshu)) | See the two method pages |
+| ⭐ **In-camera defect repair** ([overview of the two methods: compare, then choose](03-repair-tools/in-camera-defect-repair.md)) | [M9 tool] | Two routes for the same problem; start with the overview | Community | — |
+| └ On-board: [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Defect table written into the camera; bright/dark points and lines; survives card swaps | @Dabuliuxiansen (Xiaohongshu) | 🔴 Download paused (author maintenance) |
+| └ On-card: [Card defect table + enhanced firmware](03-repair-tools/card-defect-table-enhanced-firmware.md) | [M9 tool] | In-camera detection, table on SD card, plus per-shot hot-pixel scan | — | See detail page |
 | [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom app](06-research/leica-m-darkroom.md) | [M9 colour tool] | Develop RAW with M9 colours on Android | @marvinsir | [GitHub repository](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](06-research/m8raw2dng2.md) | [M8 tool] | M8 diagnostic RAW to DNG, clean-room rewrite | @botrx555 | [GitHub repository](https://github.com/botrx555/m8raw2dng2) |
