@@ -25,9 +25,27 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 - **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
 - **Bad lines**: whole columns that run dark or bright
 
-## Usage
+## Usage in detail
 
-The tool page guides you step by step: export and back up the original calibration file, shoot and upload dark and white frames, then write the repair package back from the SD card. Shoot again afterwards to verify, and strengthen a second time if needed.
+**Back up your SD card first**: keep no other photos or files on the card; back everything up before you start.
+
+**Step 1: Backup (once only)**
+Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
+
+**Step 2: Dark frames (hot pixels and lines)**
+Lens cap on, viewfinder covered. ISO 800, 1 second, 3 shots. Exposure compensation at zero; portrait or landscape both fine.
+
+**Step 3: White frames (black pixels)**
+Point at an even white wall; out of focus is fine. ISO 160, exposure compensation +1. Three shots wide open (or f/2.8), then three at the smallest aperture (f/16 or f/11), same position. The M9 does not record aperture; the tool separates the groups by shutter speed.
+
+**Step 4: Upload**
+Drop all 9 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
+
+**Step 5: Write back**
+Download the repair package, put its two files in the SD root, insert, power on, wait for the chime plus 5 seconds, power off, delete the two files from the card.
+
+**Verify**
+Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
 
 ## Related projects
 
