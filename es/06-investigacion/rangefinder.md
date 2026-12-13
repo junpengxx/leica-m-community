@@ -1,6 +1,7 @@
 # rangefinder fuentes M8
 
 | Autor | @yaakovgamliel |
+|---|---|
 | Repositorio | https://github.com/yaakovgamliel/rangefinder |
 | Licencia | GPL-2.0 |
 | Modelos | M8 y otras M de película |

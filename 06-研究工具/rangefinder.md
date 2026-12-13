@@ -1,6 +1,7 @@
 # rangefinder M8 研究资料
 
 | 作者 | @yaakovgamliel |
+|---|---|
 | 原仓库 | https://github.com/yaakovgamliel/rangefinder |
 | 许可 | GPL-2.0 |
 | 适用机型 | M8 及其他 M 胶片机 |
