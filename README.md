@@ -160,7 +160,7 @@
 Leica M9 firmware download, Leica M9 firmware update, film simulation firmware, hot pixel repair, dead pixel, bad line, CCD corrosion, CCD delamination, shutter count, rangefinder calibration, Leica M9 battery, Leica M9 charger;
 actualizar firmware Leica M9, descargar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos, batería Leica M9, cargador Leica M9
 
-<p align="center"><small style="color:gray">如果你有机会看到这里，可以听听我的心里话</small></p>
+## 写在最后（如果你有机会看到这里，可以听听我的心里话）
 
 本来手里的 M9 用得好好的，日常扫扫街，一切都很顺心。直到前些日子刷小红书，突然涌出一批画风如出一辙的帖子，都在推销同一款高价固件，开价799。话术也近乎雷同，无非是“一个固件救了老机器”、“原厂不会调教”。开始只觉得烦心，后面越想越觉得荒谬。
 
