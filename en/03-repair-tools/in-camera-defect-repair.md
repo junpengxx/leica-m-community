@@ -20,8 +20,7 @@ and where the risk lies.
 - **[Method 1: write a fixed table into the camera](M9-hot-pixel-repair.md)** —
   detect on a computer and write new defects back into the sensor board
   calibration archive's defect table; afterwards it works under the factory
-  firmware with any SD card. Repairs hot pixels, dark pixels and vertical
-  lines, about 16,300 records, multi-pass coverage for strong points.
+  firmware with any SD card. The original tool (@Dabuliuxiansen (Xiaohongshu)) repairs hot pixels and bad lines only; a community-maintained edition adds flat-field dark-pixel detection, covering hot pixels, dark pixels and lines (repository not yet public, still being refined). About 16,300 records, multi-pass coverage for strong points.
   The cost: erasing/rewriting the whole calibration archive, the highest
   risk, and the original baseline must be backed up first.
 - **[Method 2: defect table on the card + enhanced firmware](card-defect-table-enhanced-firmware.md)** —
@@ -37,7 +36,7 @@ and where the risk lies.
 | Aspect | Method 1: fixed table written in | Method 2: card table + enhanced firmware |
 |---|---|---|
 | Detection | Computer: dark + flat-field frames, multi-frame consistency, grouped | In-camera: 3 flat-field DNGs, single threshold, 2 of 3 |
-| Repairs | Hot pixels, dark pixels, vertical lines (full segments) | Hot and dark pixels (single points only) |
+| Repairs | Original: hot pixels, vertical lines (full segments); community edition adds dark pixels | Hot and dark pixels (single points only) |
 | Capacity | About 16,300 records | Capped at 4,096 points |
 | Strong points | Multi-pass coverage, two rounds to below noise | Single interpolation, about 19.5% residual |
 | Transient hot pixels | Not repaired (fixed coordinate table) | Per-shot repair can fix them, risking stars |

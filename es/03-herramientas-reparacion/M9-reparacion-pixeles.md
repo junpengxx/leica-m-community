@@ -117,6 +117,17 @@ restaurar.
 - **Vuelta atrás**: base archivada como eeprom.bin en la raíz, ini `ep l 0 0`.
 - **Solo local**: un HTML, sin red ni instalación ni subidas; ~1 GB de RAM con
   cuatro DNG de 36 MB. No lo abras/guardes con un editor de texto enriquecido.
+## Edición mantenida por la comunidad (en curso, no pública)
+
+La herramienta original repara solo píxeles calientes y líneas. La
+comunidad mantiene una edición mejorada: detección de píxeles oscuros
+en campo plano (pared blanca), de modo que se reparan píxeles
+calientes, oscuros y líneas, además de un flujo de escritura corregido
+(borrar + escribir; omitir el borrado corrompe el archivo de
+calibración). Su repositorio es privado por ahora y sigue en
+refinamiento, sin descarga todavía; el enlace se añadirá aquí cuando
+se haga público.
+
 ## Proyectos relacionados
 
 - [FixBadPixels, reparación en posproducción](fixbadpixels.md): Arreglar la cámara o la foto: esta cubre las fotos futuras, aquella las ya hechas
