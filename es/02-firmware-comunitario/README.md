@@ -33,6 +33,7 @@ separada del firmware oficial de Leica de
 | Firmware | Autor | Aspectos / funciones | Repositorio original | Estado |
 |---|---|---|---|---|
 | [Firmware con aspecto de película Leica-M-FilmLab](Leica-M-FilmLab.md) | shanleiguang | M9: 4 aspectos de película B/N + 4 en color (combinables); MM: 4 aspectos B/N | https://github.com/shanleiguang/Leica-M-FilmLab | Presentación incluida; descarga desde el repositorio original |
+| [Firmware mejorado Leica M9 Pro Max](Leica-M9-Pro-Max.md) | @LiJianle | Interfaz nueva, desplazamiento WB, enmascarado de píxeles, reparación por foto, nueva tabla de objetivos | https://github.com/LiJianle/leica-m9 | Recopilado, [descarga en Releases](https://github.com/LiJianle/leica-m9/releases) |
 
 ## ¿Quieres aportar tu firmware?
 

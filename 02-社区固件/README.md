@@ -24,6 +24,7 @@
 | 固件 | 作者 | 色彩/功能 | 原仓库 | 状态 |
 |---|---|---|---|---|
 | [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
+| [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、白平衡偏移、机内坏点屏蔽、每张修复热点、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
 
 ## 想投稿你的固件？
 

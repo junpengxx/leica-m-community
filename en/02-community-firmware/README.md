@@ -30,6 +30,7 @@ official firmware in [01-firmware](../01-firmware/README.md) to avoid confusion.
 | Firmware | Author | Looks / features | Original repository | Status |
 |---|---|---|---|---|
 | [Leica-M-FilmLab film-look firmware](Leica-M-FilmLab.md) | shanleiguang | M9: 4 B&W + 4 colour film looks (combinable); MM: 4 B&W film looks | https://github.com/shanleiguang/Leica-M-FilmLab | Introduction listed; download from the original repository |
+| [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | @LiJianle | UI redesign, WB offset, in-camera bad-pixel masking, per-shot hot-pixel repair, new lens table | https://github.com/LiJianle/leica-m9 | Collected, [download from Releases](https://github.com/LiJianle/leica-m9/releases) |
 
 ## Want to contribute your firmware?
 
