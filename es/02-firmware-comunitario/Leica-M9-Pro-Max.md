@@ -1,6 +1,7 @@
 # Firmware mejorado Leica M9 Pro Max
 
 | Autor | @LiJianle |
+|---|---|
 | Repositorio | https://github.com/LiJianle/leica-m9 |
 | Licencia | Código/documentos MIT; Releases con firmware Leica modificado |
 | Modelos | Solo probado en M9; M9-P/MM no recomendado |

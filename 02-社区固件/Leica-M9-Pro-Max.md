@@ -1,6 +1,7 @@
 # Leica M9 Pro Max 增强固件
 
 | 作者 | @LiJianle |
+|---|---|
 | 原仓库 | https://github.com/LiJianle/leica-m9 |
 | 下载 | [原仓库 Releases 下载](https://github.com/LiJianle/leica-m9/releases) |
 | 许可 | 代码与文档 MIT；Releases 含修改版徕卡固件，版权归徕卡 |
