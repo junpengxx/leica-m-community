@@ -67,7 +67,8 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 <tr><td><a href="04-guias/guia-m-monochrom.md">Guía de la M Monochrom</a></td><td>Sin matriz Bayer, filtros B/N, protege las altas luces</td></tr>
 <tr><td><a href="04-guias/adaptadores-objetivos-terceros.md">Adaptadores y objetivos de terceros</a></td><td>Anillos LTM, codificación y acoplamiento</td></tr>
 <tr><td><a href="04-guias/almacenamiento-humedad.md">Almacenamiento y humedad</a></td><td>Batería fuera, humedad 40–50 %</td></tr>
-<tr><td rowspan="7" valign="middle">Diagnóstico</td><td><a href="03-herramientas-reparacion/reparacion-defectos-en-camara.md">Píxeles defectuosos y polvo: ¿qué hacer?</a></td><td>Método en placa + en tarjeta: adiós puntos negros, blancos y de color</td></tr>
+<tr><td rowspan="8" valign="middle">Diagnóstico</td><td><a href="03-herramientas-reparacion/reparacion-defectos-en-camara.md">Píxeles defectuosos y polvo: ¿qué hacer?</a></td><td>Método en placa + en tarjeta: adiós puntos negros, blancos y de color</td></tr>
+<tr><td><a href="05-diagnostico/banda-magenta.md">Banda magenta: ¿qué hacer?</a></td><td>Suele ser el sensor; cómo distinguir y por qué</td></tr>
 <tr><td><a href="05-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
 <tr><td><a href="05-diagnostico/contador-disparos.md">Consultar el contador de disparos</a></td><td>Consulta el número de disparos en el menú oculto</td></tr>
 <tr><td><a href="05-diagnostico/comprobar-telemetro.md">Comprobación del parche telemétrico</a></td><td>Comprueba a infinito y de cerca</td></tr>

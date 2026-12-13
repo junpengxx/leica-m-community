@@ -67,7 +67,8 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 <tr><td><a href="04-guides/m-monochrom-guide.md">M Monochrom guide</a></td><td>No Bayer array, B&amp;W filters, protect highlights</td></tr>
 <tr><td><a href="04-guides/lens-adapters-third-party.md">Lens adapters and third-party lenses</a></td><td>LTM rings, third-party coding and coupling</td></tr>
 <tr><td><a href="04-guides/storage-humidity.md">Long-term storage and humidity</a></td><td>Battery out, humidity 40–50%</td></tr>
-<tr><td rowspan="7" valign="middle">Troubleshooting</td><td><a href="03-repair-tools/in-camera-defect-repair.md">Bad pixels and dust: what to do?</a></td><td>On-board + card methods remove black, white and coloured spots for good</td></tr>
+<tr><td rowspan="8" valign="middle">Troubleshooting</td><td><a href="03-repair-tools/in-camera-defect-repair.md">Bad pixels and dust: what to do?</a></td><td>On-board + card methods remove black, white and coloured spots for good</td></tr>
+<tr><td><a href="05-troubleshooting/magenta-band.md">Magenta band: what to do?</a></td><td>Usually a sensor issue; how to tell and why</td></tr>
 <tr><td><a href="05-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>Shoot a white wall stopped down and judge for yourself</td></tr>
 <tr><td><a href="05-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>See the shot count in the hidden menu</td></tr>
 <tr><td><a href="05-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>Check at infinity and at close distance</td></tr>
