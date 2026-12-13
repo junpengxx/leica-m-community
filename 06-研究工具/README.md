@@ -25,6 +25,7 @@
 | <a id="leica-m9-style-lut"></a>[leica-m9-style-lut](leica-m9-style-lut.md) | @LaowuENT | 色彩 LUT | 从 M9 固件（1.210/1.216）提取的风格 LUT：Capture One ICC、通用 .cube、Lightroom XMP，黑白/老照片/彩色 |
 | <a id="leica-m-darkroom"></a>[leica-m-darkroom](leica-m-darkroom.md) | @marvinsir | 手机暗房 App | Android 离线暗房 App：M9 CCD 色彩模型在手机本地显影 RAW，含胶片负片显影与 LUT |
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | 色彩模拟 LUT | M9 色彩科学模拟：STD 33 点 .cube LUT（Rec.709）与网页演示 |
+| [rangefinder](rangefinder.md) | @yaakovgamliel | 研究资料 | M8 及其他 M 胶片机研究资料集 |
 
 ## 姊妹机型 M8（方法可借鉴）
 

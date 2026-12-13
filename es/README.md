@@ -121,6 +121,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 | [AnyCam / OffLineM9, traslado del color](06-investigacion/anycam-offlinem9.md) | [color M9] | Traslada el color M9 a cualquier RAW en el ordenador | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-investigacion/leica-m9-style-lut.md) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
 | [m9-simulation, LUT de simulación del color](06-investigacion/m9-simulation.md) | [color M9] | LUT de simulación del color M9 con demo web | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
+| [rangefinder investigación](06-investigacion/rangefinder.md) | [investigación M8] | Colección de investigación M8 y M de película | @yaakovgamliel | [GitHub](https://github.com/yaakovgamliel/rangefinder) |
 | [ChromaSoft, perfil de cámara M9](https://sites.google.com/site/chromasoft/referenceimages) | [color M9] | Perfil DCP gratuito temprano para la M9 y DNG sintético de carta de color | ChromaSoft | [Página del autor](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## Directorio completo

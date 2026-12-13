@@ -120,6 +120,7 @@
 | [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 在电脑上把 M9 色彩移植到任意 RAW | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
 | [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
+| [rangefinder 研究资料](06-研究工具/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
 | [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## 全部目录
