@@ -85,7 +85,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 | --- | --- | --- | --- | --- |
 | [Official firmware 1.216 / 1.210 / 1.202](01-firmware/README.md) | [M9 firmware] | Latest is 1.216; all three versions archived, direct download | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | Film colours straight from camera, B&W and colour | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| [Leica M9 Pro Max enhanced firmware](02-community-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, in-camera hot-pixel masking, WB shift | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
+| ⭐ [Leica M9 Pro Max enhanced firmware](02-community-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, in-camera hot-pixel masking, WB shift | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod film looks](06-research/leicam8-mod.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG patches](06-research/leica-m8-firmware.md) | [M8 firmware] | Unlocks 14-bit DNG on the M8 | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh integrated patches](06-research/m8-firmware-refresh.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -115,8 +115,8 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 | Name | Type | Highlights | Author | Original |
 | --- | --- | --- | --- | --- |
-| [leica-m9-firmware full reverse engineering](06-research/leica-m9-firmware.md) | [M9 research] | ⭐ Full M9 reverse engineering: firmware structure, colour, lens tables | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock M9 emulator](06-research/leica-bedrock.md) | [M9 research] | ⭐ Emulates the M9 main processor running stock 1.216 firmware — repair research | @DujDDx | [GitHub repository](https://github.com/DujDDx/leica-bedrock) |
+| ⭐ [leica-m9-firmware full reverse engineering](06-research/leica-m9-firmware.md) | [M9 research] | Full M9 reverse engineering: firmware structure, colour, lens tables | @jacobjuul | [GitHub repository](https://github.com/jacobjuul/leica-m9-firmware) |
+| ⭐ [leica-bedrock M9 emulator](06-research/leica-bedrock.md) | [M9 research] | Emulates the M9 main processor running stock 1.216 firmware — repair research | @DujDDx | [GitHub repository](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public internals](06-research/leica-m9-research-public.md) | [M9 research] | M9 internals and service-interface research | @saramhs5-art | [GitHub repository](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9 colour porting](06-research/anycam-offlinem9.md) | [M9 colour] | Ports M9 colour to any RAW on a computer | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-research/leica-m9-style-lut.md) | [M9 colour] | M9 colour LUT extracted from original firmware | @LaowuENT | [GitHub repository](https://github.com/LaowuENT/leica-m9-style-lut) |

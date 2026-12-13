@@ -115,8 +115,8 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 | Nombre | Tipo | Características | Autor | Original |
 | --- | --- | --- | --- | --- |
-| [leica-m9-firmware, ingeniería inversa completa](06-investigacion/leica-m9-firmware.md) | [investigación M9] | ⭐ Ingeniería inversa completa de la M9: estructura, color y tablas de objetivos | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock, emulador de la M9](06-investigacion/leica-bedrock.md) | [investigación M9] | ⭐ Emula el procesador principal de la M9 con el firmware original 1.216: investigación de reparaciones | @DujDDx | [Repositorio en GitHub](https://github.com/DujDDx/leica-bedrock) |
+| ⭐ [leica-m9-firmware, ingeniería inversa completa](06-investigacion/leica-m9-firmware.md) | [investigación M9] | Ingeniería inversa completa de la M9: estructura, color y tablas de objetivos | @jacobjuul | [Repositorio en GitHub](https://github.com/jacobjuul/leica-m9-firmware) |
+| ⭐ [leica-bedrock, emulador de la M9](06-investigacion/leica-bedrock.md) | [investigación M9] | ⭐ Emula el procesador principal de la M9 con el firmware original 1.216: investigación de reparaciones | @DujDDx | [Repositorio en GitHub](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public, interior de la cámara](06-investigacion/leica-m9-research-public.md) | [investigación M9] | Investigación del interior y la interfaz de servicio de la M9 | @saramhs5-art | [Repositorio en GitHub](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9, traslado del color](06-investigacion/anycam-offlinem9.md) | [color M9] | Traslada el color M9 a cualquier RAW en el ordenador | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-investigacion/leica-m9-style-lut.md) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |

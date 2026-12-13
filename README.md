@@ -83,7 +83,7 @@
 | --- | --- | --- | --- | --- |
 | [官方固件 1.216 / 1.210 / 1.202](01-固件下载/README.md) | [M9 固件] | 最新 1.216，三版存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
+| ⭐ [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod 胶片外观](06-研究工具/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](06-研究工具/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh 整合补丁](06-研究工具/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -96,7 +96,7 @@
 | --- | --- | --- | --- | --- |
 | ⭐ **机内坏点修复**（[两种方法总览：先看对比再选路线](03-修复工具/机内坏点修复两种方法.md)） | [M9 工具] | 同一问题两条路线，点总览看全貌 | 社区整理 | — |
 | └ 板载法：[M9 亮点, 坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢，修亮点和坏线 | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
-| └ 板载法：[M9 亮点、黑点、坏线修复工具](https://github.com/junpengxx/leica-m9-hotpixel-repair) | [M9 工具] | 灵感来源 @达不溜先森（小红书）；同样写入机内校准区，亮点、黑点、坏线全部修复 | @junpengxx | [GitHub 原仓库](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
+| └ 板载法：⭐ [M9 亮点、黑点、坏线修复工具](https://github.com/junpengxx/leica-m9-hotpixel-repair) | [M9 工具] | 灵感来源 @达不溜先森（小红书）；同样写入机内校准区，亮点、黑点、坏线全部修复 | @junpengxx | [GitHub 原仓库](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
 | └ 卡载法：[卡上坏点表+增强固件](03-修复工具/卡上坏点表增强固件.md) | [M9 工具] | 机内检测、坏点表存 SD 卡，另有每张修复热点 | — | 见详情页 |
 | [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
@@ -114,8 +114,8 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 |
 | --- | --- | --- | --- | --- |
-| [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | ⭐ M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
-| [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | ⭐ 电脑上模拟 M9 主处理器跑原厂 1.216 固件，维修研究 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
+| ⭐ [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
+| ⭐ [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | 电脑上模拟 M9 主处理器跑原厂 1.216 固件，维修研究 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
 | [leica-m9-research-public 机身内部](06-研究工具/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
 | [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 在电脑上把 M9 色彩移植到任意 RAW | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
 | [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
