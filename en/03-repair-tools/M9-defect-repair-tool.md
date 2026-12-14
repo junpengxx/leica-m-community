@@ -34,13 +34,13 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
 
 **Step 2: Dark frames (hot pixels and lines)**
-Lens cap on, viewfinder covered. ISO 800, 1 second, 3 shots. Exposure compensation at zero; portrait or landscape both fine.
+Lens cap on, viewfinder covered. ISO 800, 1 second, 5 shots. Exposure compensation at zero; portrait or landscape both fine.
 
 **Step 3: White frames (black pixels, white and colour dots)**
-Point at an even white wall; out of focus is fine. ISO 160, normal exposure, no exposure compensation — the wall lands at neutral grey, which is what makes white and colour dots visible. Three shots wide open, then three at the smallest aperture, same position. The M9 does not record aperture; the tool separates the groups by shutter speed.
+Point at an even white wall; out of focus is fine. ISO 160. First at normal exposure: three shots wide open, three at the smallest aperture — the wall lands at neutral grey, which is what makes white and colour dots visible. Then set exposure compensation to +1 EV and repeat both apertures, three each; black pixels show more strongly. Twelve frames in all, same position. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
 
 **Step 4: Upload**
-Drop all 9 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
+Drop all 17 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
 
 **Step 5: Write back**
 Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, power off. Delete the two files on a computer and empty the trash; do not format in camera. Reinsert, power on, wait for the red LED to finish, power off and on again so the new defect table loads, then shoot normally.
