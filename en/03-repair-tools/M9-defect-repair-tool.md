@@ -17,13 +17,14 @@ A single-file tool that runs in your browser, no installation. Take a few test s
 
 The M9 already carries a factory defect table inside: for every shot the camera patches those pixels from their neighbours. New defects from ageing are not in the table, so they show up in photos. This tool finds the new defects, adds them to the table, and writes it back to the in-camera calibration area. It survives card swaps and factory resets.
 
-Detection uses two sets of shots: dark frames with the cap on find hot pixels and bad lines; white frames of a plain wall find black pixels. Dust is separated automatically — dust shows at small apertures and vanishes wide open, true defects do not change with aperture — so dust never enters the table.
+Detection uses two sets of shots: dark frames with the cap on find hot pixels and bad lines; white frames of a plain wall find black pixels, white dots and red/green/blue colour dots in one pass. Dust is separated automatically — dust shows at small apertures and vanishes wide open. Strong colour dots that appear only wide open are judged separately; wall reflections move and fail the same-position repeat test.
 
 ## What it repairs
 
 - **Hot pixels**: bright pixels in dark areas
 - **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
-- **Bad lines**: whole columns that run dark or bright
+- **Colour dots**: fixed red/green/blue bright pixels on walls and grey backgrounds (Lightroom hides them; camera JPEGs show them)
+- **Bad lines**: whole columns that run dark or bright; selector "visible lines only (recommended) / weak lines too"
 
 ## Usage in detail
 
@@ -35,14 +36,14 @@ Download the guide package in the tool, put its two files in the SD card root, i
 **Step 2: Dark frames (hot pixels and lines)**
 Lens cap on, viewfinder covered. ISO 800, 1 second, 3 shots. Exposure compensation at zero; portrait or landscape both fine.
 
-**Step 3: White frames (black pixels)**
-Point at an even white wall; out of focus is fine. ISO 160, exposure compensation +1. Three shots wide open (or f/2.8), then three at the smallest aperture (f/16 or f/11), same position. The M9 does not record aperture; the tool separates the groups by shutter speed.
+**Step 3: White frames (black pixels, white and colour dots)**
+Point at an even white wall; out of focus is fine. ISO 160, normal exposure, no exposure compensation — the wall lands at neutral grey, which is what makes white and colour dots visible. Three shots wide open, then three at the smallest aperture, same position. The M9 does not record aperture; the tool separates the groups by shutter speed.
 
 **Step 4: Upload**
 Drop all 9 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
 
 **Step 5: Write back**
-Download the repair package, put its two files in the SD root, insert, power on, wait for the chime plus 5 seconds, power off, delete the two files from the card.
+Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, power off. Delete the two files on a computer and empty the trash; do not format in camera. Reinsert, power on, wait for the red LED to finish, power off and on again so the new defect table loads, then shoot normally.
 
 **Verify**
 Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.

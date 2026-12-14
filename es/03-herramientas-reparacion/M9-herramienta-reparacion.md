@@ -17,13 +17,14 @@ Una herramienta de un solo archivo que funciona en el navegador, sin instalació
 
 La M9 ya lleva dentro una tabla de defectos de fábrica: en cada foto la cámara parchea esos píxeles con los vecinos. Los defectos nuevos por envejecimiento no están en la tabla y aparecen en las fotos. Esta herramienta los encuentra, los añade a la tabla y la escribe de nuevo en la zona de calibración interna. Sobrevive a cambios de tarjeta y restablecimientos.
 
-La detección usa dos series: fotos oscuras con la tapa para píxeles calientes y líneas; fotos de una pared blanca para píxeles negros. El polvo se separa automáticamente: se ve con diafragma cerrado y desaparece abierto, los defectos reales no cambian.
+La detección usa dos series: las fotos oscuras buscan píxeles calientes y líneas; las blancas buscan en una sola pasada píxeles negros, puntos blancos y puntos de color rojo/verde/azul. El polvo se separa automáticamente: se ve con diafragma cerrado y desaparece abierto. Los puntos fuertes que solo aparecen a máxima apertura se juzgan aparte; los reflejos de la pared se mueven y no pasan la repetición en la misma posición.
 
 ## Qué repara
 
 - **Píxeles calientes**: píxeles brillantes en zonas oscuras
 - **Píxeles negros**: píxeles oscuros fijos, incluidos grupos de defectos
-- **Líneas defectuosas**: columnas enteras oscuras o brillantes
+- **Puntos de color**: píxeles brillantes rojos/verdes/azules fijos (Lightroom los oculta; el JPEG de la cámara los muestra)
+- **Líneas defectuosas**: columnas enteras oscuras o brillantes; selector «solo líneas visibles (recomendado) / también las débiles»
 
 ## Uso en detalle
 
@@ -35,14 +36,14 @@ Descarga el paquete guía en la herramienta, pon sus dos archivos en la raíz de
 **Paso 2: Fotos oscuras (píxeles calientes y líneas)**
 Tapa puesta, visor cubierto. ISO 800, 1 segundo, 3 fotos. Compensación a cero; vertical u horizontal da igual.
 
-**Paso 3: Fotos blancas (píxeles negros)**
-Apunta a una pared blanca uniforme; desenfocado vale. ISO 160, compensación +1. Tres fotos a máxima apertura (o f/2.8) y tres a la mínima (f/16 o f/11), misma posición. La M9 no registra el diafragma; la herramienta separa por velocidad.
+**Paso 3: Fotos blancas (píxeles negros, puntos blancos y de color)**
+Apunta a una pared blanca uniforme; desenfocado vale. ISO 160, exposición normal, sin compensación: la pared queda en gris neutro y así se ven los puntos blancos y de color. Tres fotos a máxima apertura y tres a la mínima, misma posición. La M9 no registra el diafragma; la herramienta separa por velocidad.
 
 **Paso 4: Subir**
 Arrastra los 9 DNG a la página. Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación.
 
 **Paso 5: Escribir en la cámara**
-Descarga el paquete de reparación, pon sus dos archivos en la raíz, inserta, enciende, espera el sonido más 5 segundos, apaga y borra los dos archivos.
+Descarga el paquete, pon los dos archivos en la raíz, inserta, enciende, espera el segundo sonido más 5 segundos y apaga. Borra los dos archivos en un ordenador y vacía la papelera; no formatees en la cámara. Vuelve a insertar, enciende, espera a que el LED rojo termine, apaga y enciende de nuevo para que cargue la nueva tabla, y dispara normal.
 
 **Verificar**
 Repite las fotos y elige «solo comprobar». Si queda algo, usa «verificar / reforzar».

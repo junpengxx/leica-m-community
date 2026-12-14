@@ -20,7 +20,7 @@ puede reparar y dónde está el riesgo.
 - **[Método 1: escribir una tabla fija en la cámara](M9-reparacion-pixeles.md)** —
   detectar en ordenador y escribir los defectos nuevos en la tabla del
   archivo de calibración de la placa del sensor; después funciona con el
-  firmware de fábrica y cualquier tarjeta SD. La herramienta original (@Dabuliuxiansen (Xiaohongshu)) repara solo píxeles calientes y líneas; un fork personal de @junpengxx, inspirado en esa investigación, añade detección de píxeles oscuros en campo plano, cubriendo píxeles calientes, oscuros y líneas (repositorio privado por ahora, en refinamiento, no público). Unos 16.300 registros, con cobertura
+  firmware de fábrica y cualquier tarjeta SD. La herramienta original (@Dabuliuxiansen (Xiaohongshu)) repara solo píxeles calientes y líneas; la herramienta de @junpengxx, inspirada en esa investigación, añade detección de píxeles oscuros y puntos de color en campo plano, cubriendo píxeles calientes, oscuros, puntos de color y líneas, descargable públicamente. Unos 16.300 registros, con cobertura
   múltiple para puntos fuertes. El coste: borrar y reescribir todo el
   archivo de calibración, el mayor riesgo, y hay que guardar antes la
   base original.
@@ -37,7 +37,7 @@ puede reparar y dónde está el riesgo.
 | Aspecto | Método 1: tabla fija escrita en cámara | Método 2: tabla en tarjeta + firmware mejorado |
 |---|---|---|
 | Detección | Ordenador: fotogramas oscuros + campo plano, coincidencia entre fotogramas, por grupos | En cámara: 3 DNG de campo plano, umbral único, 2 de 3 |
-| Repara | Original: píxeles calientes y líneas verticales (segmentos completos); el fork personal (@junpengxx) añade píxeles oscuros | Píxeles calientes y oscuros (solo puntos sueltos) |
+| Repara | Original: píxeles calientes y líneas verticales (segmentos completos); la versión de @junpengxx añade píxeles oscuros y puntos de color | Píxeles calientes y oscuros (solo puntos sueltos) |
 | Capacidad | Unos 16.300 registros | Límite de 4.096 puntos |
 | Puntos fuertes | Cobertura múltiple, dos rondas hasta bajo el ruido | Una interpolación, residuo de ~19,5 % |
 | Píxeles calientes transitorios | No se reparan (tabla de coordenadas fijas) | La reparación por foto puede, arriesgando estrellas |
