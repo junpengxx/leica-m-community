@@ -34,22 +34,22 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
 
 **Step 2: Dark frames (hot pixels and lines)**
-Lens cap on, viewfinder covered. ISO 800, 1 second, 5 shots. Exposure compensation at zero; portrait or landscape both fine.
+Shoot dark frames first with the camera cold, review off, waiting for the red light to go out after each frame. Lens cap on, viewfinder covered, smallest aperture, 1 second: ISO 2500 x2 to screen for high-ISO lines, then ISO 800 x2 (4 frames; ISO 1600 is not needed). Dark frames are grouped by ISO, so a line visible only at high ISO is repaired too. More frames are more precise; portrait or landscape both fine.
 
 **Step 3: White frames (black pixels, white and colour dots)**
-Point at an even white wall; out of focus is fine. ISO 160. First at normal exposure: three shots wide open, three at the smallest aperture — the wall lands at neutral grey, which is what makes white and colour dots visible. Then set exposure compensation to +1 EV and repeat both apertures, three each; black pixels show more strongly. Twelve frames in all, same position. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
+Point at an even white wall; out of focus is fine, parallel to the wall, shifting slightly between frames. ISO 160: normal exposure and +1 EV, each at the widest and smallest aperture, 2 frames per combination (8 in total). At normal exposure the wall lands at neutral grey, which makes white and colour dots visible; at +1 EV black pixels show more strongly. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed. More frames are more precise.
 
 **Step 4: Upload**
-Drop all 17 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
+Drop all 12 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
 
 **Step 5: Write back**
-Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, power off. Delete the two files on a computer and empty the trash; do not format in camera. Reinsert, power on, wait for the red LED to finish, power off and on again so the new defect table loads, then shoot normally.
+Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, then format the card in the camera (Menu; copy any photos off first) and power off for a moment. Power on, wait for the red LED to go out, power off and on again so the new defect table loads, then shoot normally.
 
 **Table alignment**
 The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
 
 **Verify**
-Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
+Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round; residue keeps being topped up, with no cap on the total. Dead-pixel strength defaults to standard; the sensitive level is for users sure their CCD is cleaned comparatively clean.
 
 ## Related projects
 
