@@ -45,6 +45,9 @@ Drop all 9 DNGs into the tool page. It sorts dark and white frames, finds defect
 **Step 5: Write back**
 Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, power off. Delete the two files on a computer and empty the trash; do not format in camera. Reinsert, power on, wait for the red LED to finish, power off and on again so the new defect table loads, then shoot normally.
 
+**Table alignment**
+The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
+
 **Verify**
 Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
 

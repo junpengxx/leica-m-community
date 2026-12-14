@@ -45,6 +45,9 @@ Arrastra los 9 DNG a la página. Clasifica, detecta defectos, separa el polvo y 
 **Paso 5: Escribir en la cámara**
 Descarga el paquete, pon los dos archivos en la raíz, inserta, enciende, espera el segundo sonido más 5 segundos y apaga. Borra los dos archivos en un ordenador y vacía la papelera; no formatees en la cámara. Vuelve a insertar, enciende, espera a que el LED rojo termine, apaga y enciende de nuevo para que cargue la nueva tabla, y dispara normal.
 
+**Alineación de la tabla**
+La longitud de la tabla de defectos debe ser múltiplo de 4; si no, las secciones siguientes se desplazan, la cámara no puede generar imágenes y muestra error de tarjeta SD. Ocurre con un número impar de líneas verticales nuevas; la herramienta divide un segmento al generar para restaurar la alineación, sin cambiar la cobertura.
+
 **Verificar**
 Repite las fotos y elige «solo comprobar». Si queda algo, usa «verificar / reforzar».
 
