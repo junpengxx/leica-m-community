@@ -5,7 +5,7 @@
 | Repository | https://github.com/junpengxx/leica-m9-hotpixel-repair |
 | Download | [Releases](https://github.com/junpengxx/leica-m9-hotpixel-repair/releases) |
 | Licence | See repository |
-| Models | M9 / M9-P / M-E |
+| Models | M9 (M9-P / M-E share the platform, not yet verified) |
 
 Inspired by @Dabuliuxiansen (Xiaohongshu).
 
