@@ -22,7 +22,7 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 ## What it repairs
 
 - **Hot pixels**: bright pixels in dark areas
-- **Black pixels**: fixed dark pixels on walls and sky, including defect clusters (clusters of 3+ pixels are written as factory section-E cluster records; verified on camera 2026-12-15, large-cluster residuals eliminated: standard dead pixels 521 to 1, colour dots 39 to 1, visible lines 5 to 0)
+- **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
 - **Colour dots**: fixed red/green/blue bright pixels on walls and grey backgrounds (Lightroom hides them; camera JPEGs show them)
 - **Bad lines**: whole columns that run dark or bright; selector "visible lines only (recommended) / weak lines too"
 
@@ -34,22 +34,22 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
 
 **Step 2: Dark frames (hot pixels and lines)**
-Shoot dark frames first with the camera cold, review off, waiting for the red light to go out after each frame. Lens cap on, viewfinder covered, smallest aperture, 1 second: ISO 2500 x2 to screen for high-ISO lines, then ISO 800 x2 (4 frames; ISO 1600 is not needed). Dark frames are grouped by ISO, so a line visible only at high ISO is repaired too. More frames are more precise; portrait or landscape both fine.
+Shoot dark frames first on a cold camera. Lens cap on, viewfinder covered. ISO 2500, 1 second, 2 shots; ISO 800, 1 second, 2 shots; 4 in all. Compensation at zero, playback off, wait for the red LED to go out before each next shot.
 
 **Step 3: White frames (black pixels, white and colour dots)**
-Point at an even white wall; out of focus is fine, parallel to the wall, shifting slightly between frames. ISO 160: normal exposure and +1 EV, each at the widest and smallest aperture, 2 frames per combination (8 in total). At normal exposure the wall lands at neutral grey, which makes white and colour dots visible; at +1 EV black pixels show more strongly. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed. More frames are more precise.
+White frames after dark frames. Point at an even white wall; out of focus is fine. ISO 160: normal exposure, two shots wide open and two at smallest aperture; then +1 EV, two each again. Eight frames in all, same position. More shots are more accurate; two per group minimum. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
 
 **Step 4: Upload**
 Drop all 12 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
 
 **Step 5: Write back**
-Flashing checklist: 1) format the card (copy photos off first) and charge fully; 2) unzip the repair package, put only eeprom.bin + M9DbgCmd.ini in the SD root, power on, wait for the tune to finish plus 5 seconds; 3) format the card in the camera, then power off; 4) power on until the red LED goes out, power off; 5) power on again (this boot loads the new table) and shoot normally.
+Format the card and fully charge the camera. Unzip the repair package, put only eeprom.bin + M9DbgCmd.ini in the SD root, power on, wait for the chime plus 5 seconds. Format the card in camera, then power off. Power on, wait for the red LED to go out, power off and on again — this loads the new table — then shoot normally.
 
 **Table alignment**
 The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
 
 **Verify**
-Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round; residue keeps being topped up, with no cap on the total. Dead-pixel strength defaults to standard; the sensitive level is for users sure their CCD is cleaned comparatively clean.
+Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
 
 ## Related projects
 
