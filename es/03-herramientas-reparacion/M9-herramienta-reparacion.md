@@ -43,7 +43,7 @@ Apunta a una pared blanca uniforme; desenfocado vale, paralelo a la pared, movi�
 Arrastra los 12 DNG a la página. Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación.
 
 **Paso 5: Escribir en la cámara**
-Descarga el paquete, pon los dos archivos en la raíz, inserta, enciende, espera el segundo sonido más 5 segundos y formatea la tarjeta en la cámara (Menu; copia antes las fotos) y apaga un momento. Enciende, espera a que el LED rojo se apague, apaga y enciende de nuevo para que cargue la nueva tabla, y dispara normal.
+Lista de escritura: 1) formatea la tarjeta (copia antes las fotos) y carga la batería al completo; 2) descomprime el paquete, pon solo eeprom.bin + M9DbgCmd.ini en la raíz, enciende, espera a que termine la melodía más 5 segundos; 3) formatea la tarjeta en la cámara y apaga; 4) enciende hasta que el LED rojo se apague y apaga; 5) enciende de nuevo (este arranque carga la nueva tabla) y dispara normal. Los clústeres de 3+ píxeles se escriben como registros de clúster de la sección E de fábrica; verificado en cámara el 2026-12-15, residuos de clústeres grandes eliminados (píxeles muertos estándar 521 a 1, puntos de color 39 a 1, líneas visibles 5 a 0).
 
 **Alineación de la tabla**
 La longitud de la tabla de defectos debe ser múltiplo de 4; si no, las secciones siguientes se desplazan, la cámara no puede generar imágenes y muestra error de tarjeta SD. Ocurre con un número impar de líneas verticales nuevas; la herramienta divide un segmento al generar para restaurar la alineación, sin cambiar la cobertura.

@@ -22,7 +22,7 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 ## What it repairs
 
 - **Hot pixels**: bright pixels in dark areas
-- **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
+- **Black pixels**: fixed dark pixels on walls and sky, including defect clusters (clusters of 3+ pixels are written as factory section-E cluster records; verified on camera 2026-12-15, large-cluster residuals eliminated: standard dead pixels 521 to 1, colour dots 39 to 1, visible lines 5 to 0)
 - **Colour dots**: fixed red/green/blue bright pixels on walls and grey backgrounds (Lightroom hides them; camera JPEGs show them)
 - **Bad lines**: whole columns that run dark or bright; selector "visible lines only (recommended) / weak lines too"
 
@@ -43,7 +43,7 @@ Point at an even white wall; out of focus is fine, parallel to the wall, shiftin
 Drop all 12 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result.
 
 **Step 5: Write back**
-Download the repair package, put its two files in the SD root, insert, power on, wait for the second chime plus 5 seconds, then format the card in the camera (Menu; copy any photos off first) and power off for a moment. Power on, wait for the red LED to go out, power off and on again so the new defect table loads, then shoot normally.
+Flashing checklist: 1) format the card (copy photos off first) and charge fully; 2) unzip the repair package, put only eeprom.bin + M9DbgCmd.ini in the SD root, power on, wait for the tune to finish plus 5 seconds; 3) format the card in the camera, then power off; 4) power on until the red LED goes out, power off; 5) power on again (this boot loads the new table) and shoot normally.
 
 **Table alignment**
 The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
