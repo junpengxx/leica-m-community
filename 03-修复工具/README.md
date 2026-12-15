@@ -23,8 +23,9 @@
 | 工具 | 作者 | 类型 | 适用系统 | 下载 | 状态 |
 |---|---|---|---|---|---|
 | [机内坏点修复：两种方法（总览）](机内坏点修复两种方法.md) | 社区整理 | 机内屏蔽两条路线对比：固定表写入 vs 卡上坏点表+增强固件 | — | 见两法详情页 | 已收录 |
-| [方法一：M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | @达不溜先森（小红书） | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | 已收录 |
-| [方法二：卡上坏点表 + 增强固件](卡上坏点表增强固件.md) | 社区整理 | 机内屏蔽（卡上坏点表，不动校准档案） | 增强固件机内菜单 | 见详情页说明 | 已收录 |
+| ⭐ [板载法：M9 亮点、黑点、坏线修复工具](M9亮点黑点坏线修复工具.md) | @junpengxx | 机内屏蔽（写坏点表：亮点/黑点/彩点/竖线/横线，高风险） | Win/macOS/Linux 浏览器本地运行 | [GitHub Releases](https://github.com/junpengxx/leica-m9-hotpixel-repair/releases) | 已收录 |
+| [板载法：M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | @达不溜先森（小红书） | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | 已收录 |
+| [卡载法：卡上坏点表 + 增强固件](卡上坏点表增强固件.md) | 社区整理 | 机内屏蔽（卡上坏点表，不动校准档案） | 增强固件机内菜单 | 见详情页说明 | 已收录 |
 | [FixBadPixels 后期坏点修复](FixBadPixels后期修复.md) | Eric Chan | 后期修复（修已拍 DNG，低风险） | 仅 Mac（Intel 64 位，老系统时代测试，现代 macOS 待核） | 作者原链接：[文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | 已收录 |
 | [libgphoto2 联机库](libgphoto2联机库.md) | gphoto 项目 | 联机库（USB/PTP 传图遥控，支持 M9） | Unix 类系统（主要 Linux） | [GitHub 原仓库](https://github.com/gphoto/libgphoto2/) | 已收录 |
 | [M9 USB-Tethertool 联机工具](M9-USB-Tethertool联机工具.md) | Tobias Spranger | 联机拍摄（Windows + Lightroom 组件） | Windows 11 | [作者原页面](https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether) | 已收录 |

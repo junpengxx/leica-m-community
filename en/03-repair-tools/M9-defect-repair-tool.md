@@ -24,7 +24,7 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 - **Hot pixels**: bright pixels in dark areas
 - **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
 - **Colour dots**: fixed red/green/blue bright pixels on walls and grey backgrounds (Lightroom hides them; camera JPEGs show them)
-- **Bad lines**: vertical and horizontal lines that run dark or bright; selector "visible lines only (recommended) / weak lines too". Horizontal lines are written over the measured faulty range; long segments are not yet verified on a camera with a real horizontal line, so keep the restore package
+- **Bad lines**: whole columns (vertical) or rows (horizontal) that run dark or bright, written over the measured faulty range only; selector "visible lines only (recommended) / weak lines too". Adjacent double lines use a far reference, and lines at the frame edge are detected too. **Note: long horizontal-line segments are not yet verified on a camera with a real horizontal line; keep the restore package.**
 
 ## Usage in detail
 
@@ -40,7 +40,7 @@ Shoot dark frames first on a cold camera. Lens cap on, viewfinder covered. ISO 2
 White frames after dark frames. Point at an even white wall; out of focus is fine. ISO 160: normal exposure, two shots wide open and two at smallest aperture; then +1 EV, two each again. Eight frames in all, same position. More shots are more accurate; two per group minimum. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
 
 **Step 4: Upload**
-Drop all 12 DNGs into the tool page. It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result. Frames are checked first: locally saturated, non-flat or light-leaked waste frames are only marked, delete them from the list before detecting; exposure departing from the recipe is warned about, not blocked, and shooting off-recipe may cause false positives.
+Drop all 12 DNGs into the tool page (uncompressed DNG only; compressed files are flagged in red with an error). It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result. The photo gate only marks suspect frames (locally saturated, non-flat, light-leaked, size-mismatched) for you to delete, never auto-rejects; exposure departing from the recipe warns only and may cause false positives. An abnormal baseline is refused at import, and several .bin files at once are refused (import one at a time, latest wins); coordinates are fixed for the Leica M9 (model selector). "Detect only" cannot build a package; the flashing checklist resets for every new package.
 
 **Step 5: Write back**
 Format the card and fully charge the camera. Unzip the repair package, put only eeprom.bin + M9DbgCmd.ini in the SD root, power on, wait for the chime plus 5 seconds. Format the card in camera, then power off. Power on, wait for the red LED to go out, power off and on again — this loads the new table — then shoot normally.
@@ -54,4 +54,5 @@ Shoot the same set again and choose "check only" in the tool. If anything remain
 ## Related projects
 
 - [In-camera defect repair: two methods](in-camera-defect-repair.md)
+- [On-board method: M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md)
 - [Card method: defect table on card](card-defect-table-enhanced-firmware.md)

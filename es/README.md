@@ -131,7 +131,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 
 - **[01-firmware](01-firmware/README.md)**: tabla completa de versiones del firmware oficial de Leica (1.002–1.216), notas de versión y enlaces de descarga
 - **[02-firmware-comunitario](02-firmware-comunitario/README.md)**: firmware modificado por autores de la comunidad (aspectos de película, etc.), presentaciones + enlaces a los repositorios de los autores
-- **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos: Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9 / FixBadPixels, reparación en posproducción / libgphoto2, biblioteca de conexión / M9 USB-Tethertool / CornerFix, corrección de color en gran angular / uncoded, corrección de metadatos de objetivo
+- **[03-herramientas-reparacion](03-herramientas-reparacion/README.md)**: pequeñas herramientas para píxeles calientes / muertos / líneas defectuosas, con notas de copyright y permisos: ⭐ Reparación de píxeles brillantes / muertos y líneas defectuosas de la M9 (@junpengxx) / reparación de defectos en cámara: dos métodos / herramienta de reparación de píxeles calientes / líneas defectuosas de la M9 / tabla de defectos en tarjeta + firmware mejorado / FixBadPixels, reparación en posproducción / libgphoto2, biblioteca de conexión / M9 USB-Tethertool / CornerFix, corrección de color en gran angular / uncoded, corrección de metadatos de objetivo
 - **[04-guias](04-guias/README.md)**: pasos para actualizar el firmware / elegir tarjeta SD / batería y cargador / lista de segunda mano / M9 / M9-P / M-E / detección de objetivo 6-bit / limpieza del sensor / número de serie / M8 o M9 / exposición y medición / guía de la M Monochrom / adaptadores y objetivos de terceros / almacenamiento y humedad / canales de reparación
 - **[05-diagnostico](05-diagnostico/README.md)**: comprobación de corrosión del CCD / contador de disparos / comprobación del telémetro / borde rojo / errores comunes
 - **[06-investigacion](06-investigacion/README.md)**: proyectos de investigación sobre la M9 (ingeniería inversa del firmware, investigación del color, etc.): leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
@@ -145,6 +145,7 @@ Archivo comunitario para usuarios de la Leica M9 / M9-P / M-E / M Monochrom / M8
 Obras y autores recogidos en este archivo:
 
 - Firmware con aspecto de película Leica-M-FilmLab: @shanleiguang
+- ⭐ Reparación de píxeles brillantes / muertos y líneas defectuosas de la M9: @junpengxx (inspirada por @Dabuliuxiansen, Xiaohongshu)
 - Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9: @Dabuliuxiansen (Xiaohongshu)
 - FixBadPixels, reparación en posproducción: Eric Chan
 - Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx

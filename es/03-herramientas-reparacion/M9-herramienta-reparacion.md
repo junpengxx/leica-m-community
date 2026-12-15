@@ -24,7 +24,7 @@ La detección usa dos series: las fotos oscuras buscan píxeles calientes y lín
 - **Píxeles calientes**: píxeles brillantes en zonas oscuras
 - **Píxeles negros**: píxeles oscuros fijos, incluidos grupos de defectos
 - **Puntos de color**: píxeles brillantes rojos/verdes/azules fijos (Lightroom los oculta; el JPEG de la cámara los muestra)
-- **Líneas defectuosas**: líneas verticales y horizontales oscuras o brillantes; selector «solo líneas visibles (recomendado) / también las débiles». Las horizontales se escriben sobre el rango defectuoso medido; los segmentos largos aún no están verificados en una cámara con una línea horizontal real, guarda el paquete de restauración
+- **Líneas defectuosas**: columnas enteras (verticales) o filas enteras (horizontales) oscuras o brillantes, escritas solo sobre el rango defectuoso medido; selector «solo líneas visibles (recomendado) / también las débiles». Las líneas dobles adyacentes usan una referencia lejana y también se detectan líneas en el borde del encuadre. **Nota: los segmentos horizontales largos aún no están verificados en una cámara con una línea horizontal real; guarda el paquete de restauración.**
 
 ## Uso en detalle
 
@@ -40,7 +40,7 @@ Primero las fotos oscuras con la cámara fría. Tapa puesta, visor cubierto. ISO
 Después las blancas. Apunta a una pared blanca uniforme; desenfocado vale. ISO 160: exposición normal, dos fotos a máxima apertura y dos a la mínima; luego +1 EV, dos de cada una. Ocho fotos en total, misma posición. Más fotos, más precisión; mínimo dos por grupo. Todas entran en una detección conjunta; la exposición solo mueve el gris y no se descarta ninguna. La M9 no registra el diafragma; la herramienta separa por velocidad.
 
 **Paso 4: Subir**
-Arrastra los 12 DNG a la página. Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación. Las fotos se revisan primero: las saturadas localmente, no planas o con fuga de luz solo se marcan, elimínalas de la lista antes de detectar; la exposición fuera de la receta solo se avisa, no se bloquea, y disparar fuera de la receta puede causar falsos positivos.
+Arrastra los 12 DNG a la página (solo DNG sin comprimir; los comprimidos se marcan en rojo con error). Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación. La revisión de fotos solo marca las sospechosas (saturadas localmente, no planas, con fuga de luz, tamaño distinto) para que las borres tú, nunca las rechaza automáticamente; la exposición que se aparta de la receta solo avisa y puede causar falsos positivos. Una base anormal se rechaza al importar, y varios archivos .bin a la vez se rechazan (importa de uno en uno, vale el último); las coordenadas están fijas para la Leica M9 (selector de modelo). «Solo detectar» no puede generar paquete; la lista de escritura se reinicia con cada paquete nuevo.
 
 **Paso 5: Escribir en la cámara**
 Formatea la tarjeta y carga la cámara al máximo. Descomprime el paquete, pon solo eeprom.bin + M9DbgCmd.ini en la raíz, enciende, espera el sonido más 5 segundos. Formatea la tarjeta en la cámara y apaga. Enciende, espera a que el LED rojo se apague, apaga y enciende de nuevo — así carga la nueva tabla — y dispara normal.
@@ -54,4 +54,5 @@ Repite las fotos y elige «solo comprobar». Si queda algo, usa «verificar / re
 ## Proyectos relacionados
 
 - [Reparación en cámara: dos métodos](reparacion-defectos-en-camara.md)
+- [Método en cámara: herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](M9-reparacion-pixeles.md)
 - [Método en tarjeta](tabla-defectos-tarjeta-firmware-mejorado.md)
