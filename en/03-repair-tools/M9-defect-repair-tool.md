@@ -34,10 +34,10 @@ Detection uses two sets of shots: dark frames with the cap on find hot pixels an
 Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
 
 **Step 2: Dark frames (hot pixels and lines)**
-Shoot dark frames first on a cold camera. Lens cap on, viewfinder covered. ISO 2500, 1 second, 2 shots; ISO 800, 1 second, 2 shots; 4 in all. Compensation at zero, playback off, wait for the red LED to go out before each next shot.
+Dark frames first, lens cap tight. Uncompressed DNG, smallest aperture, 1 second; ISO 2500 x2, then ISO 800 x2, 4 in all. Compensation at zero, playback off, wait for the red LED to go out before each next shot.
 
 **Step 3: White frames (black pixels, white and colour dots)**
-White frames after dark frames. Point at an even white wall; out of focus is fine. ISO 160: normal exposure, two shots wide open and two at smallest aperture; then +1 EV, two each again. Eight frames in all, same position. More shots are more accurate; two per group minimum. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
+White frames after: face a white wall, focus at infinity, within 1 m of the wall; shift slightly or turn the tripod a little between frames. Uncompressed DNG, ISO 160: normal exposure, two wide open and two at smallest aperture; +1 EV, two each again. Eight in all. More shots are more accurate; two per group minimum. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
 
 **Step 4: Upload**
 Drop all 12 DNGs into the tool page (uncompressed DNG only; compressed files are flagged in red with an error). It sorts dark and white frames, finds defects, separates dust, and shows a marked map plus a simulated result. The photo gate only marks suspect frames (locally saturated, non-flat, light-leaked, size-mismatched) for you to delete, never auto-rejects; exposure departing from the recipe warns only and may cause false positives. An abnormal baseline is refused at import, and several .bin files at once are refused (import one at a time, latest wins); coordinates are fixed for the Leica M9 (model selector). "Detect only" cannot build a package; the flashing checklist resets for every new package.
@@ -49,7 +49,7 @@ Format the card and fully charge the camera. Unzip the repair package, put only 
 The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
 
 **Verify**
-Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
+Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round. Each round keeps its own page, earlier rounds stay in colour for review; on the verify page, hold the small button to see the previous round's defect map (same continuous session only), release to return. Same-round re-detection overwrites the old result. The weak-line toggle does not re-run detection.
 
 ## Related projects
 
