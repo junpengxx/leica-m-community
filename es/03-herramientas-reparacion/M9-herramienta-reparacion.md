@@ -24,7 +24,7 @@ La detección usa dos series: las fotos oscuras buscan píxeles calientes y lín
 - **Píxeles calientes**: píxeles brillantes en zonas oscuras
 - **Píxeles negros**: píxeles oscuros fijos, incluidos grupos de defectos
 - **Puntos de color**: píxeles brillantes rojos/verdes/azules fijos (Lightroom los oculta; el JPEG de la cámara los muestra)
-- **Líneas defectuosas**: columnas enteras oscuras o brillantes; selector «solo líneas visibles (recomendado) / también las débiles»
+- **Líneas defectuosas**: líneas verticales y horizontales oscuras o brillantes; selector «solo líneas visibles (recomendado) / también las débiles». Las horizontales se escriben sobre el rango defectuoso medido; los segmentos largos aún no están verificados en una cámara con una línea horizontal real, guarda el paquete de restauración
 
 ## Uso en detalle
 
@@ -40,7 +40,7 @@ Primero las fotos oscuras con la cámara fría. Tapa puesta, visor cubierto. ISO
 Después las blancas. Apunta a una pared blanca uniforme; desenfocado vale. ISO 160: exposición normal, dos fotos a máxima apertura y dos a la mínima; luego +1 EV, dos de cada una. Ocho fotos en total, misma posición. Más fotos, más precisión; mínimo dos por grupo. Todas entran en una detección conjunta; la exposición solo mueve el gris y no se descarta ninguna. La M9 no registra el diafragma; la herramienta separa por velocidad.
 
 **Paso 4: Subir**
-Arrastra los 12 DNG a la página. Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación.
+Arrastra los 12 DNG a la página. Clasifica, detecta defectos, separa el polvo y muestra el mapa y la simulación. Las fotos se revisan primero: las saturadas localmente, no planas o con fuga de luz solo se marcan, elimínalas de la lista antes de detectar; la exposición fuera de la receta solo se avisa, no se bloquea, y disparar fuera de la receta puede causar falsos positivos.
 
 **Paso 5: Escribir en la cámara**
 Formatea la tarjeta y carga la cámara al máximo. Descomprime el paquete, pon solo eeprom.bin + M9DbgCmd.ini en la raíz, enciende, espera el sonido más 5 segundos. Formatea la tarjeta en la cámara y apaga. Enciende, espera a que el LED rojo se apague, apaga y enciende de nuevo — así carga la nueva tabla — y dispara normal.
