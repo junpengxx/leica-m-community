@@ -20,7 +20,7 @@ and where the risk lies.
 - **[Method 1: write a fixed table into the camera](M9-hot-pixel-repair.md)** —
   detect on a computer and write new defects back into the sensor board
   calibration archive's defect table; afterwards it works under the factory
-  firmware with any SD card. The original tool (@Dabuliuxiansen (Xiaohongshu)) repairs hot pixels and bad lines only; the @junpengxx tool, inspired by that research, adds flat-field dark-pixel and colour-dot detection, covering hot pixels, dark pixels, colour dots and lines, publicly downloadable. About 16,300 records, multi-pass coverage for strong points.
+  firmware with any SD card. The original tool (@Dabuliuxiansen (Xiaohongshu)) repairs hot pixels and bad lines only; the @junpengxx tool, inspired by that research, has been taken down; contact the author for a free repair.
   The cost: erasing/rewriting the whole calibration archive, the highest
   risk, and the original baseline must be backed up first.
 - **[Method 2: defect table on the card + enhanced firmware](card-defect-table-enhanced-firmware.md)** —
@@ -37,8 +37,8 @@ and where the risk lies.
 |---|---|---|
 | Detection | Computer: dark + flat-field frames, multi-frame consistency, grouped | In-camera: 3 flat-field DNGs, single threshold, 2 of 3 |
 | Repairs | Original: hot pixels, vertical lines (full segments); @junpengxx version adds dark pixels and colour dots | Hot and dark pixels (single points only) |
-| Capacity | About 16,300 records | Capped at 4,096 points |
-| Strong points | Multi-pass coverage, two rounds to below noise | Single interpolation, about 19.5% residual |
+| Capacity | — | Capped at 4,096 points |
+| Strong points | — | Single interpolation, about 19.5% residual |
 | Transient hot pixels | Not repaired (fixed coordinate table) | Per-shot repair can fix them, risking stars |
 | Depends on | Factory firmware is enough; computer for detection/generation | Enhanced firmware required; table travels with the card |
 | Risk | High: whole-archive erase/write; missing erase or power loss corrupts (baseline recovers) | Low: calibration untouched, deleting the file disables it |

@@ -99,7 +99,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
 | **In-camera defect repair** ([overview of the two methods: compare, then choose](03-repair-tools/in-camera-defect-repair.md)) | [M9 tool] | Two routes for the same problem; start with the overview | Community | — |
-| └ On-board: ⭐ [M9 hot pixel, black pixel, colour dot and line repair tool](03-repair-tools/M9-defect-repair-tool.md) | [M9 tool] | Inspired by @Dabuliuxiansen (Xiaohongshu); also written into the in-camera calibration area, repairs hot pixels, black pixels, colour dots and lines | @junpengxx | [GitHub repository](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
+| └ On-board: ⭐ [M9 hot pixel, black pixel, colour dot and line repair tool](03-repair-tools/M9-defect-repair-tool.md) | [M9 tool] | Taken down; contact the author for a free repair | @junpengxx | [GitHub repository](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
 | └ On-board: [M9 hot-pixel / bad-line repair tool](03-repair-tools/M9-hot-pixel-repair.md) | [M9 tool] | Defect table written into the camera, survives card swaps; original repairs hot pixels/lines | @Dabuliuxiansen (Xiaohongshu) | 🔴 Download paused (author maintenance) |
 | └ On-card: [Card defect table + enhanced firmware](03-repair-tools/card-defect-table-enhanced-firmware.md) | [M9 tool] | In-camera detection, table on SD card, plus per-shot hot-pixel scan | — | See detail page |
 | [FixBadPixels post-processing repair](03-repair-tools/fixbadpixels.md) | [M9 tool] | Repairs dead pixels/bad lines in already-shot photos, never touches the camera | Eric Chan | [Author's PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
@@ -131,7 +131,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
-- **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes: ⭐ M9 bright / dead pixel & bad-line repair (@junpengxx) / in-camera defect repair: two methods / M9 hot-pixel / bad-line repair tool / card defect table + enhanced firmware / FixBadPixels post-processing repair / libgphoto2 tethering library / M9 USB-Tethertool / CornerFix wide-angle colour-shift correction / uncoded lens-metadata fixer
+- **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes: M9 hot-pixel / bad-line repair tool / FixBadPixels post-processing repair / libgphoto2 tethering library / M9 USB-Tethertool / CornerFix wide-angle colour-shift correction / uncoded lens-metadata fixer
 - **[04-guides](04-guides/README.md)**: firmware update steps / choosing an SD card / battery and charger / used-buying checklist / M9 vs M9-P vs M-E / lens detection and 6-bit coding / sensor cleaning / serial number lookup / M8 or M9 / exposure and metering / M Monochrom guide / lens adapters and third-party lenses / storage and humidity / repair channels
 - **[05-troubleshooting](05-troubleshooting/README.md)**: CCD corrosion check / shutter count / rangefinder check / red edge / common errors
 - **[06-research](06-research/README.md)**: M9 research projects (firmware reverse engineering, colour research, etc.): leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
@@ -145,7 +145,6 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 Works and authors listed in this archive:
 
 - Film-look firmware Leica-M-FilmLab: @shanleiguang
-- ⭐ M9 bright / dead pixel & bad-line repair: @junpengxx (inspired by @Dabuliuxiansen, Xiaohongshu)
 - M9 hot-pixel / bad-line repair tool: @Dabuliuxiansen (Xiaohongshu)
 - FixBadPixels post-processing repair: Eric Chan
 - Firmware reverse-engineering research: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx

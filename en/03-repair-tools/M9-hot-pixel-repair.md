@@ -111,17 +111,9 @@ root, keep the ini as `ep l 0 0`, and power on to restore.
 - **Rollback**: archived baseline renamed eeprom.bin in card root, ini `ep l 0 0`.
 - **Local only**: single HTML file, no network, no install, no uploads; about
   1 GB RAM peak for four 36 MB DNGs. Do not open/save it in a rich-text editor.
-## Personal fork (in progress, not public)
+## @junpengxx tool (taken down)
 
-The original tool repairs hot pixels and bad lines only. A personal
-fork by @junpengxx, inspired by @Dabuliuxiansen (Xiaohongshu)'s research and built on
-top of it, adds flat-field (white-wall)
-dark-pixel detection, so hot pixels, dark pixels and lines are all
-repaired, plus a fixed write flow (erase + write; skipping the erase
-corrupts the calibration archive). Its repository is private for now
-and still being refined, not public and with no download yet; the link will be added
-here once it goes public.
-
+Inspired by @Dabuliuxiansen (Xiaohongshu)'s research. It has been taken down; contact the author for a free repair: [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)
 ## Related projects
 
 - [FixBadPixels post-processing repair](fixbadpixels.md): Fix the camera vs fix the photo: this one covers future shots, that one covers shots already taken
