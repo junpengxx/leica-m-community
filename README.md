@@ -83,7 +83,7 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| [官方固件 1.216 / 1.210 / 1.202](01-固件下载/README.md) | [M9 固件] | 最新 1.216，三版存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件下载/README.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod 胶片外观](06-研究工具/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
