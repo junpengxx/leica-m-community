@@ -1,57 +1,18 @@
-# ⭐ On-board method: M9 hot pixel, black pixel and line repair tool
+# ⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool
 
 | Author | @junpengxx |
 |---|---|
 | Repository | https://github.com/junpengxx/leica-m9-hotpixel-repair |
-| Download | [Releases](https://github.com/junpengxx/leica-m9-hotpixel-repair/releases) |
-| Licence | See repository |
-| Models | M9 (M9-P / M-E share the platform, not yet verified) |
+| Status | Taken down; no longer downloadable |
+
+**This tool has been taken down. M9 owners who need the repair: contact the author and he will do it for free: [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)**
+
+Documentation for this camera is scattered across decade-old forum posts, fragments in several languages and long-dead links; there were no ready-made answers. Getting this repair right took a great deal of research, repeated test shoots and item-by-item checking, overturning earlier conclusions and starting over more than once, with plenty of dead ends along the way. Much of it was worked out slowly on a real camera. The method and its conclusions are no longer published — people have started selling this free work for money. The tool was free and stays free; contact the author and he will do the repair for free.
 
 Inspired by @Dabuliuxiansen (Xiaohongshu).
-
-## What it is
-
-A single-file tool that runs in your browser, no installation. Take a few test shots, upload them, and it finds the sensor defects, builds a repair package, and writes it back to the camera so future photos come out clean.
-
-## How it works (briefly)
-
-The M9 already carries a factory defect table inside: for every shot the camera patches those pixels from their neighbours. New defects from ageing are not in the table, so they show up in photos. This tool finds the new defects, adds them to the table, and writes it back to the in-camera calibration area. It survives card swaps and factory resets.
-
-Detection uses two sets of shots: dark frames with the cap on find hot pixels and bad lines; white frames of a plain wall find black pixels, white dots and red/green/blue colour dots in one pass. Dust is separated automatically — dust shows at small apertures and vanishes wide open. Strong colour dots that appear only wide open are judged separately; wall reflections move and fail the same-position repeat test.
-
-## What it repairs
-
-- **Hot pixels**: bright pixels in dark areas
-- **Black pixels**: fixed dark pixels on walls and sky, including defect clusters
-- **Colour dots**: fixed red/green/blue bright pixels on walls and grey backgrounds (Lightroom hides them; camera JPEGs show them)
-- **Bad lines**: whole columns that run dark or bright; selector "visible lines only (recommended) / weak lines too"
-
-## Usage in detail
-
-**Back up your SD card first**: keep no other photos or files on the card; back everything up before you start.
-
-**Step 1: Backup (once only)**
-Download the guide package in the tool, put its two files in the SD card root, insert the card, power on, wait for the chime, power off. The card now holds the original calibration file; upload it back to the tool to make a restore package and keep it safe.
-
-**Step 2: Dark frames (hot pixels and lines)**
-Shoot dark frames first on a cold camera. Lens cap on, viewfinder covered. ISO 2500, 1 second, 2 shots; ISO 800, 1 second, 2 shots; 4 in all. Compensation at zero, playback off, wait for the red LED to go out before each next shot.
-
-**Step 3: White frames (black pixels, white and colour dots)**
-White frames after dark frames. Point at an even white wall; out of focus is fine. ISO 160: normal exposure, two shots wide open and two at smallest aperture; then +1 EV, two each again. Eight frames in all, same position. More shots are more accurate; two per group minimum. All frames enter one pooled detection; exposure only moves the grey level and no frame is dropped. The M9 does not record aperture; the tool separates the groups by shutter speed.
-
-**Step 4: Upload**
-Drop all 12 DNGs into the tool page. It sorts dark and white frames (the file list groups them as dark, then flat), finds defects, separates dust, and shows a marked map plus a simulated result; a "Hide dust" toggle sits beside the map, and the principle notes are always visible at the bottom.
-
-**Step 5: Write back**
-Format the card and fully charge the camera. Unzip the repair package, put only eeprom.bin + M9DbgCmd.ini in the SD root, power on, wait for the chime plus 5 seconds. Format the card in camera, then power off. Power on, wait for the red LED to go out, power off and on again — this loads the new table — then shoot normally.
-
-**Table alignment**
-The defect table length must be a multiple of 4; otherwise the following data sections shift, the camera cannot generate images and reports an SD card error. An odd number of new vertical lines triggers this; the tool splits a line segment when generating to restore alignment, coverage unchanged.
-
-**Verify**
-Shoot the same set again and choose "check only" in the tool. If anything remains, run "verify / strengthen" for another round.
 
 ## Related projects
 
 - [In-camera defect repair: two methods](in-camera-defect-repair.md)
-- [Card method: defect table on card](card-defect-table-enhanced-firmware.md)
+- [On-board method: M9 hot pixel and bad-line repair tool](M9-hot-pixel-repair.md)
+- [Card method: defect-table enhanced firmware](card-defect-table-enhanced-firmware.md)
