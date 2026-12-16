@@ -21,7 +21,7 @@
 
 > **Los archivos de firmware están archivados en este repositorio** (Releases,
 > archivos originales obtenidos de leica-camera.com el 2026-12-11):
-> [1.216](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd).
+> [1.216](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) · [1.196](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_196.upd) · [MM 1.022](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/Mm-1_022.upm) · [M8 2.024](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_024.upd) · [M8 2.014](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_014.upd).
 > Firmware © Leica; archivo comunitario, se retirará si lo solicita el titular.
 > Comprueba el SHA-256 de la tabla tras descargar.
 
@@ -35,7 +35,7 @@
 | 1.162 | 2011-06-15 | Uniformidad de color con objetivos gran angular, estabilidad del sistema | Ninguno |
 | 1.174 | 2011-11-08 | Corrige la compatibilidad con algunas tarjetas de memoria más nuevas (algunas SanDisk UHS-I seguían sin recomendarse en aquel momento) | Ninguno |
 | 1.176 | 2011-12-06 | Todas las tarjetas SanDisk entonces a la venta, probadas (sin garantía para tarjetas posteriores del mismo nombre) | Ninguno |
-| 1.196 | 2012-07-23 | Más compatibilidad con tarjetas SD, detección del objetivo APO-Summicron-M 50 f/2 ASPH, gestión de energía | Ninguno |
+| 1.196 | 2012-07-23 | Más compatibilidad con tarjetas SD, detección del objetivo APO-Summicron-M 50 f/2 ASPH, gestión de energía | [m9-1_196.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_196.upd) 9.231.320 bytes<br>SHA-256 `f659a72709b9cf259522e3b1f829a2410bf15417820dc15d6c9b1d6eed3719a5` |
 | 1.202 | 2014-11-15 | Detección de los objetivos Summarit-M 35/50/75/90 f/2.4 | [m9-1_202.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) 9.228.516 bytes<br>SHA-256 `7f7bc56cc8444da507823b101afd682d40a8f612a049f99f5657900b7ebb2628` |
 | 1.210 | 2016-11 | Detección del objetivo Summaron-M 28 f/5.6 | [m9-1_210.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) 9.377.664 bytes<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
 | **1.216** | **2017-11-29** | **Detección de los objetivos Thambar-M 90 f/2.2 y Noctilux-M 75 f/1.25 ASPH (versión más reciente)** | [m9-1_216.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) 9.407.124 bytes<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
@@ -50,14 +50,14 @@ oficial de descargas de Leica sigue ofreciendo los archivos .upm 1.008,
 [Zona de descargas de Leica (sistema M)](https://leica-camera.com/en-GB/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_language=984&page=3)
 Busca en esa página la entrada «Firmware Leica M Monochrom (Firmware
 1.022)». Mientras la web oficial los siga teniendo, descarga primero desde
-Leica; este archivo solo enlaza a Leica y **no realoja archivos .upm**.
+Leica; el archivo 1.022 también está archivado en Releases de este repositorio (ver tabla); firmware © Leica, se retirará si lo solicita el titular.
 
 | Versión | Fecha | Qué cambió (en una línea) | Archivo |
 |---|---|---|---|
 | 1.002 | 2013-06 | Estabilidad del modo Discreet, correcciones de menús en francés/italiano, estabilidad de la conexión USB | Ninguno |
 | 1.008 | 2014-11-15 | Detección de los objetivos Summarit-M 35/50/75/90 f/2.4 (misma tanda que la 1.202 de la M9) | Zona de descargas de Leica |
 | 1.016 | 2016-11 | Detección del objetivo Summaron-M 28 f/5.6 (misma tanda que la 1.210 de la M9) | Zona de descargas de Leica |
-| **1.022** | **2017-11-29** | **Detección de los objetivos Thambar-M 90 f/2.2 y Noctilux-M 75 f/1.25 ASPH (versión más reciente)** | Zona de descargas de Leica, archivo `Mm-1_022.upm` |
+| **1.022** | **2017-11-29** | **Detección de los objetivos Thambar-M 90 f/2.2 y Noctilux-M 75 f/1.25 ASPH (versión más reciente)** | [Mm-1_022.upm](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/Mm-1_022.upm) 6.001.180 bytes<br>SHA-256 `53330385edfbfb9beeffa06645bffa2789e27dda614869107698919464f80ad8` |
 
 Tres cosas a tener en cuenta:
 
@@ -72,6 +72,15 @@ Tres cosas a tener en cuenta:
    1.022: descarga primero el 1.022 oficial desde Leica y consérvalo para
    poder volver atrás, ver
    [Leica-M-FilmLab](../02-firmware-comunitario/Leica-M-FilmLab.md).
+
+## Firmware de la M8
+
+La M8 tiene su propia línea de firmware, última versión **2.024**, no intercambiable con los .upd de la M9 (mismo sufijo .upd: comprueba el modelo). Los archivos están en Releases de este repositorio; firmware © Leica, se retirarán si lo solicita el titular.
+
+| Versión | Archivo |
+|---|---|
+| 2.014 | [m8-2_014.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_014.upd) 5.017.486 bytes<br>SHA-256 `99f5254847a92c68086f37b1a4140c359379801b479df12052136abb73f09ed0` |
+| **2.024 (más reciente)** | [m8-2_024.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_024.upd) 5.011.306 bytes<br>SHA-256 `95dbb319ba6b2d675437853402a8bbabe8e96796b74a52ed325fa5c8b3f68acb` |
 
 ## Dos confusiones frecuentes
 
