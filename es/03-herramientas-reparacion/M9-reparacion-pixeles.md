@@ -117,19 +117,9 @@ restaurar.
 - **Vuelta atrás**: base archivada como eeprom.bin en la raíz, ini `ep l 0 0`.
 - **Solo local**: un HTML, sin red ni instalación ni subidas; ~1 GB de RAM con
   cuatro DNG de 36 MB. No lo abras/guardes con un editor de texto enriquecido.
-## Fork personal (en curso, no público)
+## Herramienta de @junpengxx (retirada)
 
-La herramienta original repara solo píxeles calientes y líneas. Un
-fork personal de @junpengxx, inspirado en la investigación de
-@Dabuliuxiansen (Xiaohongshu) y construido sobre ella, añade
-detección de píxeles oscuros
-en campo plano (pared blanca), de modo que se reparan píxeles
-calientes, oscuros y líneas, además de un flujo de escritura corregido
-(borrar + escribir; omitir el borrado corrompe el archivo de
-calibración). Su repositorio es privado por ahora y sigue en
-refinamiento, no público y sin descarga todavía; el enlace se añadirá aquí cuando
-se haga público.
-
+Inspirada por la investigación de @Dabuliuxiansen (Xiaohongshu). Ha sido retirada; contacta con el autor para una reparación gratuita: [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)
 ## Proyectos relacionados
 
 - [FixBadPixels, reparación en posproducción](fixbadpixels.md): Arreglar la cámara o la foto: esta cubre las fotos futuras, aquella las ya hechas
