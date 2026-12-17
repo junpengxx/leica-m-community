@@ -31,7 +31,7 @@
   <a href="08-preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
 </p>
 
-Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen. El material existente de la M9 se queda donde está, con los enlaces intactos; la M240 acaba de abrirse, la M10 ya tiene su primer proyecto archivado y se buscan aportaciones de M11.
+Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen. El material existente de la M9 se queda donde está, con los enlaces intactos; la M240 acaba de abrirse y ya hay proyectos M10/M11 archivados.
 
 > [!IMPORTANT]
 > Archivo comunitario no oficial, no es la web de Leica. El firmware oficial más reciente de cada modelo está en [Descarga de firmware](01-firmware/README.md) (M9 más reciente: **1.216**).
@@ -48,8 +48,8 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | Familia M8 (M8 / M8.2) | Ya recopilado | [Entrar en M8](modelos/M8.md) |
 | Familia M9 (M9 / M9-P / M-E / M Monochrom) | Lo más completo | [Entrar en M9](modelos/M9.md) |
 | Familia M240 (M240 / M-P / M262 / M-D / M Monochrom) | Recién abierto, en construcción | [Entrar en M240](modelos/M240.md) |
-| Familia M10 (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Se buscan aportaciones | [Entrar en M10](modelos/M10.md) |
-| Familia M11 (M11 / M11-P / M11-D / M11 Monochrom) | Se buscan aportaciones | [Entrar en M11](modelos/M11.md) |
+| Familia M10 (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Proyectos archivados | [Entrar en M10](modelos/M10.md) |
+| Familia M11 (M11 / M11-P / M11-D / M11 Monochrom) | Proyectos archivados | [Entrar en M11](modelos/M11.md) |
 | Común a todos los modelos (codificación de objetivos, adaptadores, cuidado, etc.) | Material compartido | [Entrar en lo común](modelos/comun.md) |
 
 </details>
@@ -146,6 +146,12 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [m9-simulation, LUT de simulación del color](06-investigacion/m9-simulation.md) | [color M9] | LUT de simulación del color M9 con demo web | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
 | [rangefinder investigación](06-investigacion/rangefinder.md) | [investigación M8] | Colección de investigación M8 y M de película | @yaakovgamliel | [GitHub](https://github.com/yaakovgamliel/rangefinder) |
 | [leica-m10-toolkit](06-investigacion/leica-m10-toolkit.md) | [investigación M10] | Análisis de firmware M10 de solo lectura: XPan, filtros ASC/de película, táctil; sin flasheo | @Issue421 | [GitHub](https://github.com/Issue421/leica-m10-toolkit) |
+| [leica-m10-shutter-counter](06-investigacion/leica-m10-shutter-counter.md) | [herramienta M10] | Contador por Wi-Fi de solo lectura, sin acciones Live View | @diogodh | [GitHub](https://github.com/diogodh/leica-m10-shutter-counter) |
+| [leica-m240-shutter-counter](06-investigacion/leica-m240-shutter-counter.md) | [herramienta M240] | Contador USB de solo lectura, sin prueba en hardware | @diogodh | [GitHub](https://github.com/diogodh/leica-m240-shutter-counter) |
+| [m11-firmware-notes](06-investigacion/m11-firmware-notes.md) | [investigación M11] | Ingeniería inversa de firmware, sin binarios | @matnetik | [GitHub](https://github.com/matnetik/m11-firmware-notes) |
+| [msetter](06-investigacion/msetter.md) | [herramienta M11] | Perfiles en pantalla grande; copia antes de importar | @timoarnall | [GitHub](https://github.com/timoarnall/msetter) |
+| [M11ShutterCount](06-investigacion/m11-shutter-count.md) | [herramienta M11] | Contadores USB-C de solo lectura | @halftruths | [GitHub](https://github.com/halftruths/M11ShutterCount) |
+| [leica-m8-atelier](06-investigacion/leica-m8-atelier.md) | [firmware M8] | Preajustes de película + estadísticas; solo enlace | @Metalheadache | [GitHub](https://github.com/Metalheadache/leica-m8-atelier) |
 | [ChromaSoft, perfil de cámara M9](https://sites.google.com/site/chromasoft/referenceimages) | [color M9] | Perfil DCP gratuito temprano para la M9 y DNG sintético de carta de color | ChromaSoft | [Página del autor](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## Directorio completo
@@ -172,7 +178,10 @@ Obras y autores recogidos en este archivo:
 - Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - Investigación del color de la M9: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
 - Modelo hermano M8: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
-- Investigación M10: @Issue421 (leica-m10-toolkit)
+- Investigación M10: @Issue421 (leica-m10-toolkit), @diogodh (contador)
+- Herramientas M240: @diogodh (contador)
+- Investigación y herramientas M11: @matnetik (ingeniería inversa), @timoarnall (msetter), @halftruths (contador)
+- Integración de firmware M8: @Metalheadache (leica-m8-atelier)
 - Herramientas de conexión y corrección: proyecto gphoto (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
 - Autores de referencia: La Vida Leica (códigos de objetivos), yukosteel (plantilla de codificación 6-bit), foolbirdcn (hilo M9 de Chiphell), ChromaSoft (perfil de cámara M9), 8 Camera (desmontaje y corrosión)
 

@@ -19,3 +19,4 @@
 - [Adaptadores y objetivos de terceros](adaptadores-objetivos-terceros.md): tipos de anillo LTM, selección manual
 - [Almacenamiento y humedad](almacenamiento-humedad.md): batería fuera, humedad 40–50 %, revisión de hongos
 - [Canales y proceso de reparación](reparacion-servicio.md): sin cambio oficial de CCD; cristal por terceros
+- [Menú de servicio: mirar, no tocar](menu-servicio.md): menú de diagnóstico oculto M240/M10/M11 para el contador — solo mirar

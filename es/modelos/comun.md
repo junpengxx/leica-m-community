@@ -15,6 +15,7 @@ Modelos incluidos: cámaras M digitales en general (manda el rango de modelos in
 | Números de serie | [Consulta de número de serie (cuerpo y objetivo)](../04-guias/numero-de-serie.md) |
 | Limpieza del sensor | [Limpieza del sensor](../04-guias/limpieza-sensor.md) |
 | Compra y servicio | [Lista de comprobación de segunda mano](../04-guias/comprar-de-segunda-mano.md) · [Canales de reparación y cómo enviar la cámara](../04-guias/reparacion-servicio.md) |
+| Menú de servicio | [Menú de servicio: mirar, no tocar (M240/M10/M11)](../04-guias/menu-servicio.md) |
 | Uso general | [Elegir una tarjeta SD](../04-guias/tarjetas-sd.md) · [Revelado DNG para principiantes](../04-guias/revelado-dng.md) · [Almacenamiento prolongado y humedad](../04-guias/almacenamiento-humedad.md) |
 
 ## Estado de la cobertura

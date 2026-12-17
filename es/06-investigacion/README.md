@@ -33,11 +33,27 @@ autor.
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
 | <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](leica-m10-toolkit.md) | @Issue421 | Kit de análisis de firmware M10 | Análisis de solo lectura: códec de paquetes e inspección offline, formato XPan, filtros ASC/de película, investigación táctil; sin escritor de firmware ni flasheo (MIT) |
+| <a id="leica-m10-shutter-counter"></a>[leica-m10-shutter-counter](leica-m10-shutter-counter.md) | @diogodh | Contador de disparos M10 | Por Wi-Fi, solo lectura: disparos/serie/firmware/batería; excluye acciones en Live View (MIT) |
+
+## Investigación M240
+
+| Proyecto | Autor | Qué es | Qué hace |
+| --- | --- | --- | --- |
+| <a id="leica-m240-shutter-counter"></a>[leica-m240-shutter-counter](leica-m240-shutter-counter.md) | @diogodh | Contador de disparos M240 | USB de solo lectura; el autor indica sin prueba en hardware (MIT) |
+
+## Investigación M11
+
+| Proyecto | Autor | Qué es | Qué hace |
+| --- | --- | --- | --- |
+| <a id="m11-firmware-notes"></a>[m11-firmware-notes](m11-firmware-notes.md) | @matnetik | Ingeniería inversa de firmware M11 | Contenedor .FW, integridad, tablas de color JPEG y reconstrucción; sin binarios, flashear modificado arriesga cámara y garantía (MIT) |
+| <a id="msetter"></a>[msetter](msetter.md) | @timoarnall | Herramienta de perfiles M11 | Perfiles en pantalla grande exportados como settings.lcse; copia de seguridad antes de importar (MIT) |
+| <a id="m11-shutter-count"></a>[M11ShutterCount](m11-shutter-count.md) | @halftruths | Contador de disparos M11 | USB-C de solo lectura, disparos y uso; alcance probado limitado (MIT) |
 
 ## Modelo hermano M8 (métodos que vale la pena tomar prestados)
 
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
+| <a id="leica-m8-atelier"></a>[leica-m8-atelier](leica-m8-atelier.md) | @Metalheadache | Integración de firmware M8 | Preajustes INFO, tres modos de WB automático, estadísticas, Quick RAW, EV/ISO en dial; solo enlace, UPD completo no espejado (MIT) |
 | <a id="leicam8-mod"></a>[LeicaM8-mod](leicam8-mod.md) | @lukebaze | Firmware película M8 | Aspectos de película Kodachrome 64 / Portra 160 para el proceso JPG de la M8 (modelados desde hojas de datos de Kodak), combinables con el parche DNG de 14 bits al flashear |
 | <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | Parche de firmware M8 | Parches comunitarios de firmware para la M8: DNG de 14 bits, estadísticas INFO, EV/ISO con el dial, etc.; su modelo de no incluir el firmware de Leica y hacer que los usuarios parcheen su propio archivo de fábrica vale la pena tomarlo prestado para la M9 |
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](m8-firmware-refresh.md) | @WarsawYing | Parche combinado M8 | Parches integrados para M8 2.014: ISO con flechas / desplazamiento de balance de blancos, cambio de looks JPG A/B, DNG de 14 bits, combinando el trabajo de gasdevmco y lukebaze (docs bilingües) |

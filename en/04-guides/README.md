@@ -19,3 +19,4 @@
 - [Lens adapters and third-party lenses](lens-adapters-third-party.md): LTM ring frameline types, manual lens selection
 - [Long-term storage and humidity](storage-humidity.md): battery out, 40–50% humidity, fungus checks
 - [Repair channels and process](repair-service.md): no official CCD swaps; third-party cover glass
+- [Service menu: look, don't touch](service-menu.md): hidden M240/M10/M11 diagnostic menu for shutter count — look only

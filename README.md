@@ -31,7 +31,7 @@
   <a href="08-常见问题.md"><strong>常见问题</strong></a>
 </p>
 
-给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10 已收录首个项目，M11 征集中。
+给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10/M11 已有收录。
 
 > [!IMPORTANT]
 > 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件下载/README.md)（M9 最新 **1.216**）。
@@ -48,8 +48,8 @@
 | M8 家族（M8 / M8.2） | 已有收录 | [进入 M8](机型/M8.md) |
 | M9 家族（M9 / M9-P / M-E / M Monochrom） | 资料最全 | [进入 M9](机型/M9.md) |
 | M240 家族（M240 / M-P / M262 / M-D / M Monochrom） | 新开，建设中 | [进入 M240](机型/M240.md) |
-| M10 家族（M10 / M10-P / M10-D / M10-R / M10 Monochrom） | 征集中 | [进入 M10](机型/M10.md) |
-| M11 家族（M11 / M11-P / M11-D / M11 Monochrom） | 征集中 | [进入 M11](机型/M11.md) |
+| M10 家族（M10 / M10-P / M10-D / M10-R / M10 Monochrom） | 已有收录 | [进入 M10](机型/M10.md) |
+| M11 家族（M11 / M11-P / M11-D / M11 Monochrom） | 已有收录 | [进入 M11](机型/M11.md) |
 | 跨机型公共（镜头编码、转接、保养等通用资料） | 通用资料 | [进入跨机型公共](机型/跨机型公共.md) |
 
 </details>
@@ -146,6 +146,12 @@
 | [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
 | [rangefinder 研究资料](06-研究工具/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
 | [leica-m10-toolkit](06-研究工具/leica-m10-toolkit.md) | [M10 研究] | 只读 M10 固件分析：XPan、ASC/胶片滤镜、触控研究，不刷机 | @Issue421 | [GitHub 原仓库](https://github.com/Issue421/leica-m10-toolkit) |
+| [leica-m10-shutter-counter](06-研究工具/leica-m10-shutter-counter.md) | [M10 工具] | Wi-Fi 只读快门数，不含 Live View 动作 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m10-shutter-counter) |
+| [leica-m240-shutter-counter](06-研究工具/leica-m240-shutter-counter.md) | [M240 工具] | USB 只读快门数，未真机测试 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m240-shutter-counter) |
+| [m11-firmware-notes](06-研究工具/m11-firmware-notes.md) | [M11 研究] | 固件逆向笔记与工具，不含固件二进制 | @matnetik | [GitHub 原仓库](https://github.com/matnetik/m11-firmware-notes) |
+| [msetter](06-研究工具/msetter.md) | [M11 工具] | 大屏配置用户预设，导入前备份 | @timoarnall | [GitHub 原仓库](https://github.com/timoarnall/msetter) |
+| [M11ShutterCount](06-研究工具/m11-shutter-count.md) | [M11 工具] | USB-C 只读快门与使用计数 | @halftruths | [GitHub 原仓库](https://github.com/halftruths/M11ShutterCount) |
+| [leica-m8-atelier](06-研究工具/leica-m8-atelier.md) | [M8 固件] | 胶片预设+机身统计整合版，只链接不镜像 | @Metalheadache | [GitHub 原仓库](https://github.com/Metalheadache/leica-m8-atelier) |
 | [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## 全部目录
@@ -172,7 +178,10 @@
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art、@DujDDx
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
 - M8 姊妹机型：@lukebaze、@gasdevmco、@WarsawYing、@botrx555、@BlackCursive
-- M10 研究：@Issue421（leica-m10-toolkit）
+- M10 研究：@Issue421（leica-m10-toolkit）、@diogodh（快门计数）
+- M240 工具：@diogodh（快门计数）
+- M11 研究与工具：@matnetik（固件逆向）、@timoarnall（msetter）、@halftruths（快门计数）
+- M8 固件整合：@Metalheadache（leica-m8-atelier）
 - 联机与校正工具：gphoto 项目（libgphoto2）、Tobias Spranger（M9 USB-Tethertool）、Sandy（CornerFix）、@arthursoares（uncoded）
 - 资料作者：La Vida Leica（镜头编码表）、yukosteel（6-bit 编码模板）、foolbirdcn（Chiphell M9 长帖）、ChromaSoft（M9 相机配置文件）、8 Camera（腐蚀拆解）
 

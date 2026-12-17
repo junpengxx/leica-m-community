@@ -32,11 +32,27 @@
 | 项目 | 作者 | 是什么 | 做什么 |
 | --- | --- | --- | --- |
 | <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](leica-m10-toolkit.md) | @Issue421 | M10 固件分析工具链 | 只读分析：固件包编解码与离线检查、XPan 画幅、ASC/胶片滤镜、屏幕触控研究；没有固件写入器、不刷机（MIT） |
+| <a id="leica-m10-shutter-counter"></a>[leica-m10-shutter-counter](leica-m10-shutter-counter.md) | @diogodh | M10 快门计数工具 | Wi-Fi 只读快门数/序列号/固件/电量；计数不含 Live View 快门动作（MIT） |
+
+## M240 研究
+
+| 项目 | 作者 | 是什么 | 做什么 |
+| --- | --- | --- | --- |
+| <a id="leica-m240-shutter-counter"></a>[leica-m240-shutter-counter](leica-m240-shutter-counter.md) | @diogodh | M240 快门计数工具 | USB 只读快门数；作者自述未真机测试（MIT） |
+
+## M11 研究
+
+| 项目 | 作者 | 是什么 | 做什么 |
+| --- | --- | --- | --- |
+| <a id="m11-firmware-notes"></a>[m11-firmware-notes](m11-firmware-notes.md) | @matnetik | M11 固件逆向 | .FW 容器、完整性校验、JPEG 色彩管线表与重打包工具；不含固件二进制，改版刷机有变砖/保修风险（MIT） |
+| <a id="msetter"></a>[msetter](msetter.md) | @timoarnall | M11 配置工具 | 大屏配置用户预设并导出 settings.lcse；导入前备份原配置（MIT） |
+| <a id="m11-shutter-count"></a>[M11ShutterCount](m11-shutter-count.md) | @halftruths | M11 快门计数工具 | USB-C 只读快门与使用计数；作者实测范围有限（MIT） |
 
 ## 姊妹机型 M8（方法可借鉴）
 
 | 项目 | 作者 | 是什么 | 做什么 |
 | --- | --- | --- | --- |
+| <a id="leica-m8-atelier"></a>[leica-m8-atelier](leica-m8-atelier.md) | @Metalheadache | M8 固件整合版 | INFO 胶片预设、自动白平衡三档、机身统计、Quick RAW、拨轮 EV/ISO；只链接仓库不镜像完整 UPD（MIT） |
 | <a id="leicam8-mod"></a>[LeicaM8-mod](leicam8-mod.md) | @lukebaze | M8 胶片固件 | 给 M8 JPG 管线做 Kodachrome 64 / Portra 160 胶片外观（柯达数据表建模），可与 14-bit DNG 补丁合并刷入 |
 | <a id="leica-m8-firmware"></a>[leica-m8-firmware](leica-m8-firmware.md) | @gasdevmco | M8 固件补丁 | M8 社区固件补丁：14-bit DNG、INFO 机身统计、拨轮 EV/ISO 等；不附带徕卡固件、用户自备原厂文件打补丁的模式值得 M9 借鉴 |
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](m8-firmware-refresh.md) | @WarsawYing | M8 整合补丁 | M8 2.014 整合补丁：方向键 ISO/白平衡偏移、A/B 双 JPG 外观切换、14-bit DNG，整合 gasdevmco 与 lukebaze 的工作（中英双语文档） |

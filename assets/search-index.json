@@ -198,6 +198,12 @@
     "model": "all"
   },
   {
+    "title": "Service menu (M240 / M10 / M11): look, don't touch [cross-model guide]",
+    "path": "en/04-guides/service-menu.md",
+    "lang": "en",
+    "model": "all"
+  },
+  {
     "title": "Long-term storage and humidity",
     "path": "en/04-guides/storage-humidity.md",
     "lang": "en",
@@ -276,10 +282,28 @@
     "model": "m9"
   },
   {
+    "title": "leica-m10-shutter-counter [M10 tool]",
+    "path": "en/06-research/leica-m10-shutter-counter.md",
+    "lang": "en",
+    "model": "m10"
+  },
+  {
     "title": "leica-m10-toolkit [M10 research]",
     "path": "en/06-research/leica-m10-toolkit.md",
     "lang": "en",
     "model": "m10"
+  },
+  {
+    "title": "leica-m240-shutter-counter [M240 tool]",
+    "path": "en/06-research/leica-m240-shutter-counter.md",
+    "lang": "en",
+    "model": "m240"
+  },
+  {
+    "title": "leica-m8-atelier [M8 firmware]",
+    "path": "en/06-research/leica-m8-atelier.md",
+    "lang": "en",
+    "model": "m8"
   },
   {
     "title": "leica-m8-firmware [M8 firmware]",
@@ -318,6 +342,18 @@
     "model": "m8"
   },
   {
+    "title": "m11-firmware-notes [M11 research]",
+    "path": "en/06-research/m11-firmware-notes.md",
+    "lang": "en",
+    "model": "m11"
+  },
+  {
+    "title": "M11ShutterCount [M11 tool]",
+    "path": "en/06-research/m11-shutter-count.md",
+    "lang": "en",
+    "model": "m11"
+  },
+  {
     "title": "m8-firmware-refresh [M8 firmware]",
     "path": "en/06-research/m8-firmware-refresh.md",
     "lang": "en",
@@ -340,6 +376,12 @@
     "path": "en/06-research/m9-simulation.md",
     "lang": "en",
     "model": "m9"
+  },
+  {
+    "title": "msetter [M11 tool]",
+    "path": "en/06-research/msetter.md",
+    "lang": "en",
+    "model": "m11"
   },
   {
     "title": "rangefinder M8 research sources",
@@ -600,6 +642,12 @@
     "model": "m9"
   },
   {
+    "title": "Menú de servicio (M240 / M10 / M11): mirar, no tocar [guía común]",
+    "path": "es/04-guias/menu-servicio.md",
+    "lang": "es",
+    "model": "all"
+  },
+  {
     "title": "Consulta de número de serie (cuerpo y objetivo)",
     "path": "es/04-guias/numero-de-serie.md",
     "lang": "es",
@@ -696,10 +744,28 @@
     "model": "m9"
   },
   {
+    "title": "leica-m10-shutter-counter [herramienta M10]",
+    "path": "es/06-investigacion/leica-m10-shutter-counter.md",
+    "lang": "es",
+    "model": "m10"
+  },
+  {
     "title": "leica-m10-toolkit [investigación M10]",
     "path": "es/06-investigacion/leica-m10-toolkit.md",
     "lang": "es",
     "model": "m10"
+  },
+  {
+    "title": "leica-m240-shutter-counter [herramienta M240]",
+    "path": "es/06-investigacion/leica-m240-shutter-counter.md",
+    "lang": "es",
+    "model": "m240"
+  },
+  {
+    "title": "leica-m8-atelier [firmware M8]",
+    "path": "es/06-investigacion/leica-m8-atelier.md",
+    "lang": "es",
+    "model": "m8"
   },
   {
     "title": "leica-m8-firmware [Firmware M8]",
@@ -738,6 +804,18 @@
     "model": "m8"
   },
   {
+    "title": "m11-firmware-notes [investigación M11]",
+    "path": "es/06-investigacion/m11-firmware-notes.md",
+    "lang": "es",
+    "model": "m11"
+  },
+  {
+    "title": "M11ShutterCount [herramienta M11]",
+    "path": "es/06-investigacion/m11-shutter-count.md",
+    "lang": "es",
+    "model": "m11"
+  },
+  {
     "title": "m8-firmware-refresh [Firmware M8]",
     "path": "es/06-investigacion/m8-firmware-refresh.md",
     "lang": "es",
@@ -760,6 +838,12 @@
     "path": "es/06-investigacion/m9-simulation.md",
     "lang": "es",
     "model": "m9"
+  },
+  {
+    "title": "msetter [herramienta M11]",
+    "path": "es/06-investigacion/msetter.md",
+    "lang": "es",
+    "model": "m11"
   },
   {
     "title": "rangefinder fuentes M8",
@@ -1008,6 +1092,12 @@
     "model": "m9"
   },
   {
+    "title": "服务菜单（M240 / M10 / M11）：只看不改 [跨机型指南]",
+    "path": "04-新手指南/服务菜单只看不改.md",
+    "lang": "zh",
+    "model": "all"
+  },
+  {
     "title": "电池与充电器",
     "path": "04-新手指南/电池与充电器.md",
     "lang": "zh",
@@ -1116,10 +1206,28 @@
     "model": "m9"
   },
   {
+    "title": "leica-m10-shutter-counter [M10 工具]",
+    "path": "06-研究工具/leica-m10-shutter-counter.md",
+    "lang": "zh",
+    "model": "m10"
+  },
+  {
     "title": "leica-m10-toolkit [M10 研究]",
     "path": "06-研究工具/leica-m10-toolkit.md",
     "lang": "zh",
     "model": "m10"
+  },
+  {
+    "title": "leica-m240-shutter-counter [M240 工具]",
+    "path": "06-研究工具/leica-m240-shutter-counter.md",
+    "lang": "zh",
+    "model": "m240"
+  },
+  {
+    "title": "leica-m8-atelier [M8 固件]",
+    "path": "06-研究工具/leica-m8-atelier.md",
+    "lang": "zh",
+    "model": "m8"
   },
   {
     "title": "leica-m8-firmware [M8 固件]",
@@ -1158,6 +1266,18 @@
     "model": "m8"
   },
   {
+    "title": "m11-firmware-notes [M11 研究]",
+    "path": "06-研究工具/m11-firmware-notes.md",
+    "lang": "zh",
+    "model": "m11"
+  },
+  {
+    "title": "M11ShutterCount [M11 工具]",
+    "path": "06-研究工具/m11-shutter-count.md",
+    "lang": "zh",
+    "model": "m11"
+  },
+  {
     "title": "m8-firmware-refresh [M8 固件]",
     "path": "06-研究工具/m8-firmware-refresh.md",
     "lang": "zh",
@@ -1180,6 +1300,12 @@
     "path": "06-研究工具/m9-simulation.md",
     "lang": "zh",
     "model": "m9"
+  },
+  {
+    "title": "msetter [M11 工具]",
+    "path": "06-研究工具/msetter.md",
+    "lang": "zh",
+    "model": "m11"
   },
   {
     "title": "rangefinder M8 研究资料",
