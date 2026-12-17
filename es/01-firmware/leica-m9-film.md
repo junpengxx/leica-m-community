@@ -29,7 +29,7 @@ El autor añade filtros externos sobre la base Pro Max: película positiva GR (v
 ## Proyectos relacionados
 
 - [Firmware mejorado Leica M9 Pro Max](Leica-M9-Pro-Max.md)
-- [Firmware con aspecto de película Leica-M-FilmLab](Leica-M-FilmLab.md)
+- [Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]](Leica-M-FilmLab.md)
 
 ---
 

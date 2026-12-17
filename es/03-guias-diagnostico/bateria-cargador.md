@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/电池与充电器.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/battery-charger.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Batería y cargador
+# Familia M9: batería y cargador
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 
@@ -123,7 +123,7 @@ principal en la cámara un año sin vigilancia (descarga profunda).
   larga; la cámara avisa con carga baja (Leica no publica el umbral):
   si aparece el aviso, no sigas.
 - El modo de limpieza del sensor necesita al menos un 60 % de carga
-  (ver [Limpieza del sensor](limpieza-sensor.md)).
+  (ver [Familia M9: limpieza del sensor](limpieza-sensor.md)).
 - Un ligero calor al cargar es normal. Si la batería o el cargador
   queman al tacto, huelen o la batería se hincha, desenchufa y deja de
   usarlos.

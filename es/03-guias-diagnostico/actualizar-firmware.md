@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/固件升级步骤.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/firmware-update.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Pasos para actualizar el firmware
+# Pasos para actualizar el firmware de la M9 / M Monochrom
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： M9 / M Monochrom ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | [Descargas de firmware](../01-firmware/firmware-oficial.md)
 Palabras clave: actualización de firmware, flasheo, upd, 1.216
@@ -31,7 +31,7 @@ Cambios principales de las versiones recientes (notas oficiales):
 
 | Versión | Cambios principales |
 | --- | --- |
-| 1.174 / 1.176 / 1.196 | Correcciones sucesivas de compatibilidad con tarjetas SD (ver [Elegir una tarjeta SD](tarjetas-sd.md)); la 1.196 también mejoró la gestión de energía, apagando la cámara automáticamente si una batería vieja es inestable |
+| 1.174 / 1.176 / 1.196 | Correcciones sucesivas de compatibilidad con tarjetas SD (ver [Elegir una tarjeta SD para la familia M9](tarjetas-sd.md)); la 1.196 también mejoró la gestión de energía, apagando la cámara automáticamente si una batería vieja es inestable |
 | 1.202 | Detección de los Summarit-M 35/50/75/90mm f/2.4 |
 | 1.210 | Detección del Summaron-M 28mm f/5.6 |
 | 1.216 | Detección del Thambar-M 90mm f/2.2 y del Noctilux-M 75mm f/1.25 ASPH. |
@@ -51,11 +51,11 @@ sensor (experiencia de la comunidad).
 
 ## Antes de empezar
 
-- **Una batería totalmente cargada** (ver [Batería y cargador](bateria-cargador.md)).
+- **Una batería totalmente cargada** (ver [Familia M9: batería y cargador](bateria-cargador.md)).
   Las instrucciones de Leica solo dicen que la cámara muestra un aviso
   si la carga es insuficiente (sin publicar el umbral); si aparece, para
   y carga del todo. Las baterías viejas pueden indicar mal la carga.
-- Una tarjeta SD/SDHC (máximo 32 GB, ver [Elegir una tarjeta SD](tarjetas-sd.md)).
+- Una tarjeta SD/SDHC (máximo 32 GB, ver [Elegir una tarjeta SD para la familia M9](tarjetas-sd.md)).
   Copia antes las fotos importantes: la tarjeta se formatea en la
   cámara antes de actualizar.
 - Un lector de tarjetas y un ordenador.

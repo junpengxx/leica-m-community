@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/常见问题.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/faq.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# 08 · Preguntas frecuentes
+# 08 · Preguntas frecuentes de la M9
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： Familia M9 ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | Palabras clave: preguntas frecuentes, dudas comunes, firmware más reciente, SDXC, corrosión
 

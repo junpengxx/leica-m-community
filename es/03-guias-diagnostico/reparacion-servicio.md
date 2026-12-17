@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/维修渠道与送修流程.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/repair-service.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Canales de reparación y cómo enviar la cámara
+# Familia M9: canales de reparación y cómo enviar la cámara
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： Familia M9 ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | Palabras clave: reparación Leica, CCD descatalogado, envío, reparación de terceros, cristal de cobertura
 

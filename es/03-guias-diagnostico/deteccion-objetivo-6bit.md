@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/镜头识别与6bit编码.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/lens-detection-6bit.md">🇬🇧 English</a> | 🇪🇸 Español</a></p>
 
-# Detección de objetivo y codificación 6-bit
+# Familia M9: detección de objetivo y codificación 6-bit
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 
@@ -77,7 +77,7 @@ otras versiones (11 890, 11 894) quedan cubiertas por el mismo ajuste.
   y teñidas.
 - Modelo más cerrado u Off: queda el viñeteo y aparece dominante
   roja/cian en los bordes (ver
-  [Borde rojo y dominante en gran angular](borde-rojo.md)).
+  [M9 / M9-P / M-E: borde rojo y dominante en gran angular](borde-rojo.md)).
 - La focal del EXIF también queda mal, lo que lía la clasificación
   posterior.
 
@@ -132,7 +132,7 @@ usarlo o no en la M9 es preferencia personal.
   pintura del código está intacta; si se pela, puede identificar mal.
 - El firmware más nuevo reconoce objetivos más nuevos (ver la tabla de
   versiones en
-  [Pasos para actualizar el firmware](actualizar-firmware.md)). Si un
+  [Pasos para actualizar el firmware de la M9 / M Monochrom](actualizar-firmware.md)). Si un
   objetivo nuevo codificado no se reconoce en Auto, sospecha primero de
   un firmware viejo.
 

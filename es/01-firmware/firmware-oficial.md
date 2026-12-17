@@ -13,7 +13,7 @@
   **1.022** (2017-11-29), con archivos .upm no intercambiables con los .upd
   de la M9; ver «Firmware de la M Monochrom» más abajo.
 - Para el procedimiento de actualización, consulta
-  [Pasos para actualizar el firmware](../03-guias-diagnostico/actualizar-firmware.md)
+  [Pasos para actualizar el firmware de la M9 / M Monochrom](../03-guias-diagnostico/actualizar-firmware.md)
   y síguelos tal cual.
 - Comprobado el 2026-12-11: la zona oficial de descargas de Leica **sigue
   ofreciendo los archivos de firmware 1.202, 1.210 y 1.216** (.upd, unos
@@ -68,7 +68,7 @@ Tres cosas a tener en cuenta:
    tampoco flashees nunca firmware de la M Monochrom (Typ 246)
    (1.0.x.x / 1.1.0.0) en el cuerpo CCD.
 2. El procedimiento de actualización es el mismo que el de la M9, ver
-   [Pasos para actualizar el firmware](../03-guias-diagnostico/actualizar-firmware.md);
+   [Pasos para actualizar el firmware de la M9 / M Monochrom](../03-guias-diagnostico/actualizar-firmware.md);
    para usar la cámara, ver [Guía de la M Monochrom](../03-guias-diagnostico/guia-m-monochrom.md).
 3. La versión MM del firmware comunitario FilmLab se basa en el oficial
    1.022: descarga primero el 1.022 oficial desde Leica y consérvalo para
@@ -91,7 +91,7 @@ La M8 tiene su propia línea de firmware, última versión **2.024**, no interca
    descarga pública y no está confirmado oficialmente (por verificar).
 2. Una versión de firmware más alta o más baja **no puede** demostrar si el
    sensor ha sido sustituido. Para juzgar la corrosión, consulta la
-   [Comprobación de corrosión del CCD](../03-guias-diagnostico/corrosion-ccd.md).
+   [Familia M9: comprobación de corrosión del CCD](../03-guias-diagnostico/corrosion-ccd.md).
 
 ## Fuentes
 

@@ -1,6 +1,6 @@
-# Banda magenta en la foto: ¿qué hacer?
+# M9: banda magenta en la foto, ¿qué hacer?
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： M9 ｜ Tipo：Guías y diagnóstico
 
 Una banda magenta/púrpura recta en superficies uniformes (pared blanca, cielo) suele ser problema del sensor, no del objetivo.
 

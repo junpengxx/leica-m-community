@@ -1,8 +1,8 @@
 <p align="center"><a href="../../01-固件/Leica-M-FilmLab-胶片固件.md">🇨🇳 中文</a> | <a href="../../en/01-firmware/Leica-M-FilmLab.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Firmware con aspecto de película Leica-M-FilmLab
+# Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]
 
-> Modelo：跨机型 ｜ Tipo：Firmware ｜ Etiquetas：color、comunitario
+> Modelo： M9 / M Monochrom ｜ Tipo：Firmware ｜ Etiquetas：color、comunitario
 
 [Volver a la lista de firmware comunitario](README.md) | [Volver al inicio](../README.md)
 Palabras clave: simulación de película, aspectos de película, directo de cámara, blanco y negro, color, TMax, Tri-X, Portra, Ektar, Gold200

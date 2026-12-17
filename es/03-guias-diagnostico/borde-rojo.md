@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/红移与广角偏色.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/red-edge.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Borde rojo y dominante en gran angular
+# M9 / M9-P / M-E: borde rojo y dominante en gran angular
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 

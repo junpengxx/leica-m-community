@@ -2,9 +2,9 @@
 
 > **Esta página se ha fusionado en [Exposición y medición](exposicion-medicion.md) y ya no se actualiza.** Para los rasgos ISO/DNG propios de la M9, ver «Rango ISO utilizable y rasgos del DNG» allí.
 
-# Revelado DNG para principiantes
+# Revelado DNG de la M9 para principiantes
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： M9 ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | Palabras clave: DNG, Lightroom, Capture One, balance de blancos, color CCD
 

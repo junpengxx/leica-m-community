@@ -18,8 +18,8 @@
 | [M9 USB-Tethertool, herramienta de conexión herramienta M9](m9-usb-tethertool.md) | M9 | Herramientas y reparación |
 | [msetter herramienta M11](msetter.md) | M11 | Herramientas y reparación |
 | [(Nombre de la herramienta)](plantilla-herramienta.md) | 跨机型 | Herramientas y reparación |
-| [Reparación de defectos en cámara: dos métodos](reparacion-defectos-en-camara.md) | 跨机型 | Herramientas y reparación |
-| [Tabla de defectos en la tarjeta + firmware mejorado (método 2)](tabla-defectos-tarjeta-firmware-mejorado.md) | 跨机型 | Herramientas y reparación |
+| [Reparación de defectos en cámara M9: dos métodos](reparacion-defectos-en-camara.md) | 跨机型 | Herramientas y reparación |
+| [Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)](tabla-defectos-tarjeta-firmware-mejorado.md) | 跨机型 | Herramientas y reparación |
 | [uncoded, corrección de metadatos de objetivo herramienta M9](uncoded.md) | M9 | Herramientas y reparación |
 
 ---
@@ -40,7 +40,7 @@ con estos problemas.
 | Herramientas de enmascarado en cámara | Escriben las coordenadas de los píxeles muertos en la cámara/firmware para que las fotos futuras los eviten automáticamente | Alto: modifica datos internos de la cámara; lee antes con atención las instrucciones y el método de vuelta atrás |
 
 ¿No sabes qué problema tienes? Consulta primero la
-[Comprobación de corrosión del CCD](../03-guias-diagnostico/corrosion-ccd.md)
+[Familia M9: comprobación de corrosión del CCD](../03-guias-diagnostico/corrosion-ccd.md)
 para distinguir las manchas de corrosión de los píxeles muertos; los puntos
 rojos/blancos brillantes en posiciones fijas, más evidentes con ISO alto y
 a veces alargados en una línea vertical, se parecen más a píxeles muertos /

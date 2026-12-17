@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/二手验机清单.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/used-buying-checklist.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Lista de comprobación de segunda mano
+# Familia M9: lista de comprobación de segunda mano
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： Familia M9 ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | Palabras clave: Leica M9 de segunda mano, comprobación, corrosión CCD, contador de disparos, telémetro, píxeles calientes
 

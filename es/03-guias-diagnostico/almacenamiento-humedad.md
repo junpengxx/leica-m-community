@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/长期存放与防潮.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/storage-humidity.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Almacenamiento prolongado y humedad
+# Familia M9: almacenamiento prolongado y humedad
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 

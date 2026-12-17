@@ -10,13 +10,11 @@ Applies to: digital M cameras in general (each page's stated model range governs
 
 | Topic | Entry |
 |---|---|
-| Lens detection and 6-bit coding | [Lens Detection and 6-bit Coding](../03-guides-troubleshooting/lens-detection-6bit.md) · [Full 6-bit lens code table](../03-guides-troubleshooting/full-6bit-code-table.md) · [Lens adapters and third-party lenses](../03-guides-troubleshooting/lens-adapters-third-party.md) |
-| Rangefinder focus | [Rangefinder (Patch) Focus Check](../03-guides-troubleshooting/rangefinder-check.md) |
+| 6-bit code table and adapters | [Full 6-bit lens code table](../03-guides-troubleshooting/full-6bit-code-table.md) · [Lens adapters and third-party lenses](../03-guides-troubleshooting/lens-adapters-third-party.md) |
 | Serial numbers | [Body and lens serial number lookup](../03-guides-troubleshooting/serial-number-lookup.md) |
-| Sensor cleaning | [Sensor Cleaning](../03-guides-troubleshooting/sensor-cleaning.md) |
-| Buying and service | [Used-buying checklist](../03-guides-troubleshooting/used-buying-checklist.md) · [Repair channels and how to send a camera in](../03-guides-troubleshooting/repair-service.md) |
-| Service menu | [Service menu: look, don't touch (M240/M10/M11)](../03-guides-troubleshooting/service-menu.md) |
-| General use | [Choosing an SD Card](../03-guides-troubleshooting/sd-cards.md) · [DNG processing basics](../03-guides-troubleshooting/dng-processing.md) · [Long-term storage and humidity](../03-guides-troubleshooting/storage-humidity.md) |
+| Service menu (M240 / M10 / M11) | [Service menu: look, don't touch (M240/M10/M11)](../03-guides-troubleshooting/service-menu.md) |
+
+The following are M9-family only and do not apply to other models; see the [M9 page](M9.md): [M9 family lens detection and 6-bit coding](../03-guides-troubleshooting/lens-detection-6bit.md), [M9 family rangefinder (patch) focus check](../03-guides-troubleshooting/rangefinder-check.md), [M9 family sensor cleaning](../03-guides-troubleshooting/sensor-cleaning.md), [M9 family used-buying checklist](../03-guides-troubleshooting/used-buying-checklist.md), [Choosing an SD card for the M9 family](../03-guides-troubleshooting/sd-cards.md).
 
 ## Coverage status
 

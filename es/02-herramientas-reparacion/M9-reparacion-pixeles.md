@@ -8,7 +8,7 @@
 
 [Volver a la lista de herramientas de reparación](README.md) | [Volver al inicio](../README.md)
 
-> Esta página detalla el método 1 (tabla fija escrita en la cámara). Para la otra ruta (tabla en tarjeta + firmware mejorado) y la comparación, ver la página general: [Reparación de defectos en cámara: dos métodos](reparacion-defectos-en-camara.md).
+> Esta página detalla el método 1 (tabla fija escrita en la cámara). Para la otra ruta (tabla en tarjeta + firmware mejorado) y la comparación, ver la página general: [Reparación de defectos en cámara M9: dos métodos](reparacion-defectos-en-camara.md).
 
 Palabras clave: reparación de píxeles calientes, línea defectuosa, tabla de defectos, fotograma oscuro, eeprom, enmascarado en cámara
 

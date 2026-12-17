@@ -2,9 +2,9 @@
 
 > **Esta página se ha fusionado en [Exposición y medición](exposicion-medicion.md) y ya no se actualiza.** Para los rasgos ISO/DNG propios de la M9, ver «Rango ISO utilizable y rasgos del DNG» allí.
 
-# Ruido a ISO alto y rango utilizable
+# M9: ruido a ISO alto y rango utilizable
 
-> Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
+> Modelo： M9 ｜ Tipo：Guías y diagnóstico
 
 [Volver al inicio](../README.md) | Palabras clave: ISO, ruido, bandas, límite utilizable, forzar subexposición
 

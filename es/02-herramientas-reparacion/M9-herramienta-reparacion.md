@@ -15,6 +15,6 @@ Inspirada por @Dabuliuxiansen (Xiaohongshu).
 
 ## Proyectos relacionados
 
-- [Reparación de defectos en cámara: dos métodos](reparacion-defectos-en-camara.md)
+- [Reparación de defectos en cámara M9: dos métodos](reparacion-defectos-en-camara.md)
 - [Método en placa: herramienta de reparación de píxeles calientes y líneas M9](M9-reparacion-pixeles.md)
 - [Método en tarjeta: firmware mejorado con tabla de defectos](tabla-defectos-tarjeta-firmware-mejorado.md)

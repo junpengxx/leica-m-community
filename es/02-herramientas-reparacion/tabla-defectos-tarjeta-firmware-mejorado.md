@@ -1,8 +1,8 @@
 <p align="center"><a href="../../02-工具与修复/卡上坏点表增强固件.md">🇨🇳 中文</a> | <a href="../../en/02-tools-repair/card-defect-table-enhanced-firmware.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Tabla de defectos en la tarjeta + firmware mejorado (método 2)
+# Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)
 
-> Modelo：跨机型 ｜ Tipo：Herramientas y reparación
+> Modelo： M9 ｜ Tipo：Herramientas y reparación
 
 [Volver a la página general: dos métodos](reparacion-defectos-en-camara.md) | [Volver a la lista de herramientas de reparación](README.md) | [Volver al inicio](../README.md)
 Palabras clave: enmascarado de defectos, firmware mejorado, tabla en tarjeta, detección en cámara, píxeles calientes transitorios

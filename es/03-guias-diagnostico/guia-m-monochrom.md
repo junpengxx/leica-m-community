@@ -12,7 +12,7 @@
 
 Presentada el 10 de mayo de 2012, la M Monochrom es la versión en blanco y negro de la plataforma M9: mismo cuerpo, mismo CCD de formato completo de 18 MP (5212×3468), mismo visor y controles, n.º de pedido 10760 (negra). El nombre oficial de Leica es simplemente «M Monochrom», sin número Typ como los modelos posteriores; en anuncios de segunda mano y en la comunidad se escribe M9 Monochrom o MM, y algunos la etiquetan Typ 220 (la idea de que comparte el número de tipo con la M-E no está confirmada en documentos oficiales: por verificar). No la confundas con la M Monochrom (Typ 246) de 2015: es una cámara CMOS de 24 MP con Live View, otra máquina.
 
-El riesgo de corrosión es el mismo que en la M9: haz la prueba del cielo antes de comprar de segunda mano, ver [Comprobación de corrosión del CCD](corrosion-ccd.md). El firmware es una línea propia (archivos .upm, última versión 1.022); los .upd de la M9 no sirven, ver [Descargas de firmware](../01-firmware/firmware-oficial.md).
+El riesgo de corrosión es el mismo que en la M9: haz la prueba del cielo antes de comprar de segunda mano, ver [Familia M9: comprobación de corrosión del CCD](corrosion-ccd.md). El firmware es una línea propia (archivos .upm, última versión 1.022); los .upd de la M9 no sirven, ver [Descargas de firmware](../01-firmware/firmware-oficial.md).
 
 ## Sin matriz Bayer: qué significa
 

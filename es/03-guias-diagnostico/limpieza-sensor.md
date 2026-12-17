@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/传感器清洁.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/sensor-cleaning.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Limpieza del sensor
+# Familia M9: limpieza del sensor
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 
@@ -57,7 +57,7 @@ te saltes pasos.
 ### Paso 0: abrir el obturador
 
 1. Carga la batería del todo (al menos el 60 %; ver
-   [Batería y cargador](bateria-cargador.md)).
+   [Familia M9: batería y cargador](bateria-cargador.md)).
 2. Entra en **MENU → Sensor cleaning**, confirma y pulsa el disparador;
    el obturador queda abierto y el sensor expuesto.
 3. Por debajo del 40 % durante la limpieza salta un aviso, y si la

@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/快门数怎么看.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/shutter-count.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Cómo consultar el contador de disparos
+# Cómo consultar el contador de disparos de la familia M9
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 

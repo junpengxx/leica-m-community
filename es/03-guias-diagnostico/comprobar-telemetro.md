@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/黄斑对焦自查.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/rangefinder-check.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Comprobación de enfoque del telémetro (parche)
+# Familia M9: comprobación de enfoque del telémetro (parche)
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 

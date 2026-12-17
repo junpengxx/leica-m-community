@@ -1,8 +1,8 @@
 <p align="center"><a href="../../02-工具与修复/机内坏点修复两种方法.md">🇨🇳 中文</a> | <a href="../../en/02-tools-repair/in-camera-defect-repair.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Reparación de defectos en cámara: dos métodos
+# Reparación de defectos en cámara M9: dos métodos
 
-> Modelo：跨机型 ｜ Tipo：Herramientas y reparación
+> Modelo： M9 ｜ Tipo：Herramientas y reparación
 
 [Volver a la lista de herramientas de reparación](README.md) | [Volver al inicio](../README.md)
 Palabras clave: reparación de defectos, píxel caliente, píxel oscuro, línea defectuosa, tabla de defectos, enmascarado en cámara

@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/SD卡怎么选.md">🇨🇳 中文</a> | <a href="../../en/03-guides-troubleshooting/sd-cards.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-# Elegir una tarjeta SD
+# Elegir una tarjeta SD para la familia M9
 
 > Modelo：跨机型 ｜ Tipo：Guías y diagnóstico
 
@@ -127,7 +127,7 @@ confiarle nada importante.
   guardan».
 - La tarjeta para actualizar el firmware también debe cumplir los
   límites anteriores (ver
-  [Pasos para actualizar el firmware](actualizar-firmware.md)).
+  [Pasos para actualizar el firmware de la M9 / M Monochrom](actualizar-firmware.md)).
 
 ## Errores frecuentes
 
