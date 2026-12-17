@@ -19,7 +19,7 @@
 
 > **Firmware files are archived in this repository** (Releases, original files
 > obtained from leica-camera.com on 2026-12-11):
-> [1.216](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) · [1.196](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_196.upd) · [MM 1.022](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/Mm-1_022.upm) · [M8 2.024](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_024.upd) · [M8 2.014](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_014.upd).
+> [1.216](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_202.upd) · [1.196](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_196.upd) · [MM 1.022](https://github.com/junpengxx/leica-m-community/releases/download/firmware/Mm-1_022.upm) · [M8 2.024](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_024.upd) · [M8 2.014](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_014.upd).
 > Firmware © Leica; archived here for the community, will be removed on request.
 > Verify the SHA-256 in the table after downloading.
 
@@ -33,10 +33,10 @@
 | 1.162 | 2011-06-15 | Wide-angle lens colour uniformity, system stability | None |
 | 1.174 | 2011-11-08 | Fixes compatibility with some newer memory cards (some SanDisk UHS-I cards still not recommended at the time) | None |
 | 1.176 | 2011-12-06 | All SanDisk cards then on sale compatibility-tested (no guarantee for later cards of the same name) | None |
-| 1.196 | 2012-07-23 | Further SD card compatibility, APO-Summicron-M 50 f/2 ASPH lens detection, power management | [m9-1_196.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_196.upd) 9,231,320 bytes<br>SHA-256 `f659a72709b9cf259522e3b1f829a2410bf15417820dc15d6c9b1d6eed3719a5` |
-| 1.202 | 2014-11-15 | Summarit-M 35/50/75/90 f/2.4 lens detection | [m9-1_202.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_202.upd) 9,228,516 bytes<br>SHA-256 `7f7bc56cc8444da507823b101afd682d40a8f612a049f99f5657900b7ebb2628` |
-| 1.210 | 2016-11 | Summaron-M 28 f/5.6 lens detection | [m9-1_210.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_210.upd) 9,377,664 bytes<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
-| **1.216** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | [m9-1_216.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m9-1_216.upd) 9,407,124 bytes<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
+| 1.196 | 2012-07-23 | Further SD card compatibility, APO-Summicron-M 50 f/2 ASPH lens detection, power management | [m9-1_196.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_196.upd) 9,231,320 bytes<br>SHA-256 `f659a72709b9cf259522e3b1f829a2410bf15417820dc15d6c9b1d6eed3719a5` |
+| 1.202 | 2014-11-15 | Summarit-M 35/50/75/90 f/2.4 lens detection | [m9-1_202.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_202.upd) 9,228,516 bytes<br>SHA-256 `7f7bc56cc8444da507823b101afd682d40a8f612a049f99f5657900b7ebb2628` |
+| 1.210 | 2016-11 | Summaron-M 28 f/5.6 lens detection | [m9-1_210.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_210.upd) 9,377,664 bytes<br>SHA-256 `4eb7b87f6820a2539facad40327744355687bd5a77936acfb3d7773336d98535` |
+| **1.216** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | [m9-1_216.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_216.upd) 9,407,124 bytes<br>SHA-256 `c3d30d7124abe6a3674cf2095719c178454b8773b1454cb70cf54ae468024da4` |
 
 ## M Monochrom firmware (CCD original)
 
@@ -55,7 +55,7 @@ the 1.022 file is also archived in this repository's Releases (see table); firmw
 | 1.002 | 2013-06 | Discreet-mode stability, French/Italian menu fixes, USB connection stability | None |
 | 1.008 | 2014-11-15 | Summarit-M 35/50/75/90 f/2.4 lens detection (same batch as M9 1.202) | Leica downloads area |
 | 1.016 | 2016-11 | Summaron-M 28 f/5.6 lens detection (same batch as M9 1.210) | Leica downloads area |
-| **1.022** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | [Mm-1_022.upm](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/Mm-1_022.upm) 6,001,180 bytes<br>SHA-256 `53330385edfbfb9beeffa06645bffa2789e27dda614869107698919464f80ad8` |
+| **1.022** | **2017-11-29** | **Thambar-M 90 f/2.2 and Noctilux-M 75 f/1.25 ASPH lens detection (latest version)** | [Mm-1_022.upm](https://github.com/junpengxx/leica-m-community/releases/download/firmware/Mm-1_022.upm) 6,001,180 bytes<br>SHA-256 `53330385edfbfb9beeffa06645bffa2789e27dda614869107698919464f80ad8` |
 
 Three things to note:
 
@@ -75,8 +75,8 @@ The M8 has its own firmware line, latest **2.024**, not interchangeable with M9 
 
 | Version | File |
 |---|---|
-| 2.014 | [m8-2_014.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_014.upd) 5,017,486 bytes<br>SHA-256 `99f5254847a92c68086f37b1a4140c359379801b479df12052136abb73f09ed0` |
-| **2.024 (latest)** | [m8-2_024.upd](https://github.com/junpengxx/leica-m9-community/releases/download/firmware/m8-2_024.upd) 5,011,306 bytes<br>SHA-256 `95dbb319ba6b2d675437853402a8bbabe8e96796b74a52ed325fa5c8b3f68acb` |
+| 2.014 | [m8-2_014.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_014.upd) 5,017,486 bytes<br>SHA-256 `99f5254847a92c68086f37b1a4140c359379801b479df12052136abb73f09ed0` |
+| **2.024 (latest)** | [m8-2_024.upd](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_024.upd) 5,011,306 bytes<br>SHA-256 `95dbb319ba6b2d675437853402a8bbabe8e96796b74a52ed325fa5c8b3f68acb` |
 
 ## Two common points of confusion
 

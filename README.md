@@ -1,26 +1,27 @@
 <p align="center">🇨🇳 中文 | <a href="en/README.md">🇬🇧 English</a> | <a href="es/README.md">🇪🇸 Español</a></p>
 
-<h1 align="center">徕卡 M9 社区存档</h1>
+<h1 align="center">徕卡 M 系列社区存档</h1>
 
 <p align="center">
-  <strong>Leica M9 / M9-P / M-E / M Monochrom 一站式资料库</strong><br>
-  官方固件 firmware · 社区胶片固件 · 亮点修复 · CCD 脱膜/腐蚀自查 · 快门数 · 新手指南 · 联机 · 色彩研究 · 维修资源
+  <strong>徕卡数码 M 全系一站式资料库：M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族</strong><br>
+  官方固件 firmware · 社区胶片风格固件 · 坏点修复 · CCD 脱膜/腐蚀自查 · 快门数 · 新手指南 · 联机 · 色彩研究 · 维修资源（胶片 M 不收录）
 </p>
 
-<p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m9-community/">junpengxx.github.io/leica-m9-community</a></strong></p>
+<p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m-community/">junpengxx.github.io/leica-m-community</a></strong></p>
 
 <p align="center">
-  <img src="assets/banner-v5.png" alt="Leica M9 Community Archive 徕卡 M9 社区存档 — firmware 固件、film firmware 胶片固件、hot pixel repair 亮点修复、CCD corrosion 脱膜腐蚀" width="100%">
+  <img src="assets/banner-v5.png" alt="Leica M Series Community Archive 徕卡 M 系列社区存档 — 数码 M 全系 M8 M9 M240 M10 M11，firmware 固件、hot pixel repair 坏点修复、CCD corrosion 脱膜腐蚀" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/firmware-1.216-red" alt="Latest official firmware 1.216">
-  <img src="https://img.shields.io/badge/models-M9%20%7C%20M9--P%20%7C%20M--E%20%7C%20M%20Monochrom-black" alt="Leica M9, M9-P, M-E, M Monochrom">
+  <img src="https://img.shields.io/badge/M9_firmware-1.216-red" alt="Latest official M9 firmware 1.216">
+  <img src="https://img.shields.io/badge/models-M8%20%7C%20M9%20%7C%20M240%20%7C%20M10%20%7C%20M11-black" alt="Leica digital M: M8, M9, M240, M10, M11 families">
   <img src="https://img.shields.io/badge/languages-%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20Espa%C3%B1ol-blue" alt="中文 English Español">
   <img src="https://img.shields.io/badge/community-unofficial-grey" alt="Unofficial community archive">
 </p>
 
 <p align="center">
+  <a href="#选你的机型"><strong>选机型</strong></a> ·
   <a href="01-固件下载/README.md"><strong>固件下载</strong></a> ·
   <a href="02-社区固件/README.md"><strong>胶片固件</strong></a> ·
   <a href="03-修复工具/README.md"><strong>修复工具</strong></a> ·
@@ -30,13 +31,34 @@
   <a href="08-常见问题.md"><strong>常见问题</strong></a>
 </p>
 
-给 M9 / M9-P / M-E / M Monochrom / M8 用户的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。
+给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10 / M11 征集中。
 
 > [!IMPORTANT]
-> 这是社区存档，不是徕卡官方网站。官方最新固件是 **1.216**。
+> 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件下载/README.md)（M9 最新 **1.216**）。
+
+## 选你的机型
+
+> GitHub 页面不支持真下拉菜单，这里用展开区模拟；[展示主页](https://junpengxx.github.io/leica-m-community/)有真下拉菜单选机型。
+
+<details>
+<summary><strong>展开选机型</strong>（点这里选你的机型）</summary>
+
+| 机型 | 资料状态 | 入口 |
+| --- | --- | --- |
+| M8 家族（M8 / M8.2） | 已有收录 | [进入 M8](机型/M8.md) |
+| M9 家族（M9 / M9-P / M-E / M Monochrom） | 资料最全 | [进入 M9](机型/M9.md) |
+| M240 家族（M240 / M-P / M262 / M-D / M Monochrom） | 新开，建设中 | [进入 M240](机型/M240.md) |
+| M10 家族（M10 / M10-P / M10-D / M10-R / M10 Monochrom） | 征集中 | [进入 M10](机型/M10.md) |
+| M11 家族（M11 / M11-P / M11-D / M11 Monochrom） | 征集中 | [进入 M11](机型/M11.md) |
+| 跨机型公共（镜头编码、转接、保养等通用资料） | 通用资料 | [进入跨机型公共](机型/跨机型公共.md) |
+
+</details>
+
+**常用问题快捷入口：** [坏点怎么办](03-修复工具/机内坏点修复两种方法.md) · [CCD 脱膜自查](05-故障自查/CCD脱膜自查.md) · [固件下载](01-固件下载/README.md) · [快门数怎么看](05-故障自查/快门数怎么看.md)
 
 ## 目录
 
+- [选你的机型](#选你的机型)
 - [指南与自查](#指南与自查)
 - [固件](#固件)
 - [工具](#工具)
@@ -83,7 +105,7 @@
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件下载/README.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件下载/README.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod 胶片外观](06-研究工具/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
@@ -127,6 +149,7 @@
 
 ## 全部目录
 
+- **[机型](机型/README.md)**：按机型进入——[M8](机型/M8.md) / [M9](机型/M9.md) / [M240](机型/M240.md) / [M10](机型/M10.md) / [M11](机型/M11.md) / [跨机型公共](机型/跨机型公共.md)，或见上方「选你的机型」
 - **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
 - **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
 - **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：M9 亮点, 坏线简单修复工具 / FixBadPixels 后期坏点修复 / libgphoto2 联机库 / M9 USB-Tethertool 联机工具 / CornerFix 广角偏色校正 / uncoded 镜头元数据修正
@@ -158,7 +181,7 @@
 
 ## 关键词
 
-徕卡 M9、M9-P、M-E、M Monochrom、固件、1.216、胶片滤镜、胶片固件、亮点修复、坏点、坏线、CCD 脱膜、CCD 腐蚀、快门数、SD 卡、电池、BP-SCL1、14470、黄斑对焦；
+徕卡 M 系列、数码 M、M8、M9、M9-P、M-E、M Monochrom、M240、M10、M11、固件、1.216、胶片滤镜、胶片固件、亮点修复、坏点、坏线、CCD 脱膜、CCD 腐蚀、快门数、SD 卡、电池、BP-SCL1、14470、黄斑对焦；
 Leica M9 firmware download, Leica M9 firmware update, film simulation firmware, hot pixel repair, dead pixel, bad line, CCD corrosion, CCD delamination, shutter count, rangefinder calibration, Leica M9 battery, Leica M9 charger;
 actualizar firmware Leica M9, descargar firmware Leica M9, reparación píxeles calientes, corrosión CCD, contador de disparos, batería Leica M9, cargador Leica M9
 
@@ -172,7 +195,7 @@ actualizar firmware Leica M9, descargar firmware Leica M9, reparación píxeles 
 
 更何况，在如今这个时代，有了 AI 的辅助，很多技术门槛早已不再像过去那样高不可攀。只要能找到正确的源头和底层的逆向资料，每个愿意动手折腾的玩家，其实都有机会去尝试修改、去做出属于自己的东西，完全没有必要花799，去买一份本就源于开源的现成货。
 
-既然我自己已经把全网能找到的资料翻了个底朝天，不如就顺手把它们拢到一处。于是便有了 leica-m9-community。
+既然我自己已经把全网能找到的资料翻了个底朝天，不如就顺手把它们拢到一处。于是便有了 leica-m9-community（现已升级为徕卡 M 系列社区，仓库改名为 leica-m-community）。
 
 我建这个仓库的念头很简单：如果可以把散落的珍珠串起来，标清每一份心血的出处，就能让后来的人不必再在沉帖里大海捞针，也不必再为信息差买单。
 
@@ -185,6 +208,6 @@ actualizar firmware Leica M9, descargar firmware Leica M9, reparación píxeles 
 ---
 
 <p align="center">
-  ⭐ 觉得有用请点 <strong>Star</strong> 支持，让更多 M9 用户搜到这里 ·
+  ⭐ 觉得有用请点 <strong>Star</strong> 支持，让更多数码 M 用户搜到这里 ·
   <a href="CONTRIBUTING.md">参与贡献 / 纠错 / 作者认领</a>
 </p>

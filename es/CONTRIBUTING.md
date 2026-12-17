@@ -13,6 +13,18 @@ SD, talleres de reparación, precios), enlaces adicionales a recursos e
 información de firmware (versión, fecha, tamaño de archivo, suma de
 comprobación, fuente).
 
+## Alcance
+
+Este es el Archivo comunitario Leica Serie M. Solo recopila material
+**sobre las propias cámaras M digitales**, en toda la línea M digital:
+familia M8, familia M9 (M9 / M9-P / M-E / M Monochrom), familia M240,
+familia M10 y familia M11: firmware, herramientas, guías, diagnóstico,
+investigación y recursos de reparación. **Los cuerpos M de película
+(M3 / M6 / MP / MA, etc.) no se incluyen**, ni tampoco el material ajeno
+a las cámaras en sí (obra fotográfica, tutoriales generales de
+posproducción, etc.). Se buscan activamente aportaciones de M10 / M11;
+indica a qué modelo o modelos se aplica tu aportación.
+
 Algunas reglas:
 
 1. **Los hechos necesitan fuentes**: documentos oficiales, publicaciones en
@@ -32,11 +44,12 @@ Algunas reglas:
    tres versiones: cambia un sitio, cambia los tres. Las contribuciones
    pueden enviarse en un solo idioma; el mantenedor añadirá las otras dos
    versiones.
-7. **Las guías cubren solo lo que hace distinta a la M9 de otras cámaras**:
-   comportamiento de la medición, rasgos del CCD, diferencias de menú y
-   manejo. El conocimiento general de fotografía y posproducción
+7. **Las guías cubren solo lo que hace distinto a cada modelo M digital de
+   otras cámaras**: comportamiento de la medición, rasgos del sensor,
+   diferencias de menú y manejo, indicando a qué modelo o modelos se
+   aplican. El conocimiento general de fotografía y posproducción
    (composición, flujo básico de Lightroom, etc.) se da por sabido entre
-   usuarios de M9 y queda fuera de este archivo.
+   usuarios de la M digital y queda fuera de este archivo.
 
 ## Aportar una herramienta / firmware comunitario
 

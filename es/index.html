@@ -6,8 +6,8 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leica M9 Community Archive · Archivo comunitario Leica M9</title>
-<meta name="description" content="Archivo comunitario para M9 / M9-P / M-E / M Monochrom / M8: firmware, herramientas de reparación, guías e investigación.">
+<title>Archivo comunitario Leica M · Serie M digital</title>
+<meta name="description" content="Archivo comunitario de la línea Leica M digital — M8 / M9 / M240 / M10 / M11: firmware, herramientas de reparación, guías e investigación, más completo para la M9.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -57,94 +57,157 @@ nav .links a{margin-left:14px}}
 .hero::after{content:"";position:absolute;left:50%;top:228px;transform:translateX(-50%);width:min(920px,94%);height:420px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55) 0%,rgba(0,0,0,.38) 45%,rgba(0,0,0,0) 72%);opacity:0;transition:opacity 1.4s ease;pointer-events:none;z-index:0}.hero.intro-in::after{opacity:1}.hero>*{position:relative;z-index:1}section,.final{opacity:0;transform:translateY(24px);transition:opacity 1.2s ease .25s,transform 1.2s ease .25s}body.intro-in section,body.intro-in .final{opacity:1;transform:none}
 .hero::before{z-index:-1}
 .hero-img{-webkit-mask-image:linear-gradient(120deg,#000 0%,#000 100%);mask-image:linear-gradient(120deg,#000 0%,#000 100%)}
+
+/* model filter + site search (M-series upgrade) */
+nav{flex-wrap:wrap;gap:10px}
+nav .links{display:flex;align-items:center;flex-wrap:wrap}
+.model-select{background:#111;color:#e3c98f;border:1px solid #4a4234;border-radius:999px;padding:7px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+.model-select:hover,.model-select:focus{border-color:#c9a45c;outline:none}
+.hero .search-wrap{opacity:0;transform:translateY(36px);transition:opacity 1.1s ease .58s,transform 1.1s ease .58s}
+.hero.intro-in .search-wrap{opacity:1;transform:none}
+.search-wrap{max-width:640px;margin:34px auto 0;text-align:left;position:relative}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid #3a3a3a;border-radius:999px;padding:12px 20px;background:rgba(10,10,10,.78)}
+.search-box:focus-within{border-color:#c9a45c}
+.search-box svg{flex:none;color:#c9a45c}
+#siteSearch{flex:1;background:none;border:none;outline:none;color:#f5f0e6;font-size:16px;font-family:inherit;min-width:0}
+#siteSearch::placeholder{color:#8a8578}
+.search-results{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#101010;border:1px solid #2c2c2c;border-radius:16px;z-index:20;box-shadow:0 18px 44px rgba(0,0,0,.6);display:none;max-height:380px;overflow-y:auto}
+.search-results.open{display:block}
+.search-results>a{display:block;padding:12px 18px;border-bottom:1px solid #1c1c1c}
+.search-results>a:last-child{border-bottom:none}
+.search-results>a:hover{background:#181510}
+.search-results .r-title{color:#f5f0e6;font-size:15px}
+.search-results .r-meta{color:#8a8578;font-size:12.5px;margin-top:2px;word-break:break-all}
+.search-results .r-tag{color:#c9a45c;letter-spacing:1px}
+.search-note{padding:14px 18px;color:#9a958a;font-size:14px}
+.search-note a{color:#c9a45c}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.chip{border:1px solid #2c2c2c;border-radius:999px;padding:7px 16px;font-size:13.5px;color:#d8d2c4;background:rgba(0,0,0,.6);cursor:pointer;font-family:inherit}
+.chip:hover{border-color:#c9a45c;color:#c9a45c}
+.empty-note{border:1px dashed #4a4234;border-radius:18px;padding:26px;color:#c7c1b4;text-align:center;font-weight:300}
+.empty-note a{color:#c9a45c}
+.card[hidden]{display:none}
 </style>
 </head>
 <body>
 <nav>
-  <a class="brand" href="./"><span class="dot"></span>LEICA M9 COMMUNITY ARCHIVE</a>
+  <a class="brand" href="./"><span class="dot"></span>LEICA M COMMUNITY ARCHIVE</a>
   <div class="links">
+    <select class="model-select" id="modelFilter" aria-label="Filtrar por modelo">
+      <option value="all">Todos los modelos</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option>
+    </select>
     <a href="../en/">English</a><a href="../">中文</a>
-    <a href="https://github.com/junpengxx/leica-m9-community">GitHub</a>
+    <a href="https://github.com/junpengxx/leica-m-community">GitHub</a>
   </div>
 </nav>
 
 <header class="hero">
   <img class="hero-img" src="../assets/m9-lineart-transparent.png" alt="Leica M9">
   <span class="badge">Archivo comunitario · 中文 / English / Español</span>
-  <h1>Todo sobre la Leica M9<br><span class="gold">en un solo archivo</span></h1>
-  <p class="sub">Firmware oficial archivado, reparación de píxeles, corrosión CCD, firmware de película e ingeniería inversa: el conocimiento M9 disperso, recopilado con autoría en un solo lugar.</p>
+  <h1>Toda la Leica M digital<br><span class="gold">en un solo archivo</span></h1>
+  <p class="sub">Archivo comunitario de toda la línea M digital (M8 / M9 / M240 / M10 / M11): firmware oficial, reparación de píxeles, corrosión CCD e ingeniería inversa: el conocimiento disperso, recopilado con autoría en un solo lugar. Más completo para la M9; investigación M240 en curso; se busca material M10 / M11.</p>
   <div class="cta">
-    <a class="btn primary" href="https://github.com/junpengxx/leica-m9-community">Entrar al archivo</a>
-    <a class="btn ghost" href="https://github.com/junpengxx/leica-m9-community/releases/tag/firmware">Descargar firmware 1.216</a>
+    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community">Entrar al archivo</a>
+    <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/releases/tag/firmware">Descargar firmware M9 1.216</a>
+  </div>
+  <div class="search-wrap" data-lang="es" data-index-url="../assets/search-index.json" data-contrib="https://github.com/junpengxx/leica-m-community/blob/main/es/CONTRIBUTING.md">
+    <div class="search-box">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="siteSearch" type="search" placeholder="Buscar en el archivo: píxeles, corrosión, firmware, disparos…" aria-label="Buscar en el sitio" autocomplete="off">
+    </div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="chips">
+      <button class="chip" type="button" data-q="píxeles calientes">Píxeles calientes</button>
+      <button class="chip" type="button" data-q="corrosión">Corrosión del CCD</button>
+      <button class="chip" type="button" data-q="firmware">Descargas de firmware</button>
+      <button class="chip" type="button" data-q="contador de disparos">Contador de disparos</button>
+    </div>
   </div>
 </header>
 
-<section>
-  <h2>Cinco modelos CCD</h2>
-  <p class="lead">Todos CCD, mucho en común: comparativas y detalles técnicos incluidos.</p>
-  <div class="models">
-    <span class="model">M9</span><span class="model">M9-P</span><span class="model">M-E</span>
-    <span class="model">M Monochrom</span><span class="model">M8</span>
+<section id="models">
+  <h2>Entradas por modelo M digital</h2>
+  <p class="lead">Entra en la página de cada modelo; el desplegable superior también filtra los destacados y las categorías.</p>
+  <div class="grid">
+    <a class="card" data-model="m8" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M8.md">
+      <span class="tag">CCD · 2006</span><h3>M8</h3>
+      <p>Archivo de firmware, ingeniería inversa e investigación de la M8 / M8.2.</p></a>
+    <a class="card" data-model="m9" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M9.md">
+      <span class="tag">CCD · 2009</span><h3>M9</h3>
+      <p>M9 / M9-P / M-E / M Monochrom: firmware, reparación de defectos, corrosión CCD: la cobertura más completa.</p></a>
+    <a class="card" data-model="m240" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M240.md">
+      <span class="tag">CMOS · 2012</span><h3>M240</h3>
+      <p>M240 / M-P / M Monochrom (Typ 246): ingeniería inversa de la tabla de defectos en curso.</p></a>
+    <a class="card" data-model="m10" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M10.md">
+      <span class="tag">CMOS · 2017</span><h3>M10</h3>
+      <p>M10 / M10-P / M10-R / M10 Monochrom: se busca material, contribuciones bienvenidas.</p></a>
+    <a class="card" data-model="m11" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M11.md">
+      <span class="tag">CMOS · 2022</span><h3>M11</h3>
+      <p>M11 / M11-P / M11 Monochrom: se busca material, contribuciones bienvenidas.</p></a>
   </div>
 </section>
 
 <section>
   <h2>Qué contiene</h2>
-  <p class="lead">Cuatro secciones, directo a cada categoría.</p>
+  <p class="lead">Directo a cada categoría; elige un modelo arriba para filtrar.</p>
   <div class="grid">
-    <a class="card" href="https://github.com/junpengxx/leica-m9-community#Guías y diagnóstico">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#Guías y diagnóstico">
       <span class="tag">GUIDES</span><h3>Guías y diagnóstico</h3>
       <p>Inspección de segunda mano, corrosión CCD, contador de disparos, telémetro, comparativa de cinco modelos.</p></a>
-    <a class="card" href="https://github.com/junpengxx/leica-m9-community#固件">
+    <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m-community#固件">
       <span class="tag">FIRMWARE</span><h3>Firmware</h3>
       <p>Descargas directas 1.216 / 1.210 / 1.202, firmware de película FilmLab.</p></a>
-    <a class="card" href="https://github.com/junpengxx/leica-m9-community#工具">
+    <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m-community#工具">
       <span class="tag">TOOLS</span><h3>Herramientas</h3>
       <p>Reparación de píxeles, captura conectada, limpieza del sensor, codificación 6-bit y color.</p></a>
-    <a class="card" href="https://github.com/junpengxx/leica-m9-community#Color e investigación">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#Color e investigación">
       <span class="tag">RESEARCH</span><h3>Color e investigación</h3>
       <p>Ingeniería inversa completa del firmware M9, emulador con firmware original, LUT de color.</p></a>
+    <a class="card filterable" data-model="m240" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M240.md">
+      <span class="tag">M240 RESEARCH</span><h3>Investigación de defectos M240</h3>
+      <p>Avances de ingeniería inversa sobre el canal de lectura/escritura y la codificación de la tabla de defectos de la M240.</p></a>
   </div>
 </section>
 
-<section>
+<section id="featured">
   <h2>Destacados</h2>
-  <p class="lead">Cada autor acreditado: visita su repositorio para apoyarlo.</p>
+  <p class="lead">Cada autor acreditado: visita su repositorio para apoyarlo. Los destacados actuales son proyectos M9 marcados.</p>
   <div class="grid">
-    <a class="card" href="https://github.com/LiJianle/leica-m9">
+    <a class="card filterable" data-model="m9" href="https://github.com/LiJianle/leica-m9">
       <span class="tag">⭐ FIRMWARE MEJORADO</span><h3>Leica M9 Pro Max</h3>
       <p>Firmware mejorado de @LiJianle basado en 1.216.</p></a>
-    <a class="card" href="https://github.com/jacobjuul/leica-m9-firmware">
+    <a class="card filterable" data-model="m9" href="https://github.com/jacobjuul/leica-m9-firmware">
       <span class="tag">⭐ INGENIERÍA INVERSA</span><h3>leica-m9-firmware</h3>
       <p>@jacobjuul Ingeniería inversa completa: matrices de color, tablas de objetivos, consola de servicio.</p></a>
-    <a class="card" href="https://github.com/DujDDx/leica-bedrock">
+    <a class="card filterable" data-model="m9" href="https://github.com/DujDDx/leica-bedrock">
       <span class="tag">⭐ EMULADOR M9</span><h3>leica-bedrock</h3>
       <p>@DujDDx Emula el procesador principal de la M9 con firmware original 1.216.</p></a>
-    <a class="card" href="https://github.com/junpengxx/leica-m9-hotpixel-repair">
+    <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m9-hotpixel-repair">
       <span class="tag">⭐ REPARACIÓN DE PÍXELES</span><h3>Herramienta de reparación M9</h3>
       <p>La herramienta de reparación en placa de @junpengxx ha sido retirada; contacta con el autor para una reparación gratuita.</p></a>
   </div>
+  <div class="empty-note" id="filterEmpty" hidden style="margin-top:16px"></div>
 </section>
 
 <section>
   <div class="stats">
-    <div class="stat"><b>165</b><span>páginas trilingües</span></div>
-    <div class="stat"><b>5</b><span>modelos CCD</span></div>
+    <div class="stat"><b>207</b><span>páginas trilingües</span></div>
+    <div class="stat"><b>5</b><span>modelos M digitales</span></div>
     <div class="stat"><b>20+</b><span>proyectos</span></div>
     <div class="stat"><b>3</b><span>idiomas sincronizados</span></div>
   </div>
 </section>
 
 <div class="final">
-  <h2>¿Tienes una herramienta o investigación M9?</h2>
-  <p class="lead">Contribuciones, correcciones y reclamaciones de autoría bienvenidas.</p>
+  <h2>¿Tienes una herramienta o investigación de la serie M?</h2>
+  <p class="lead">Contribuciones, correcciones y reclamaciones de autoría bienvenidas: se busca especialmente material M10 / M11.</p>
   <div class="cta">
-    <a class="btn primary" href="https://github.com/junpengxx/leica-m9-community">Ir al archivo en GitHub</a>
-    <a class="btn ghost" href="https://github.com/junpengxx/leica-m9-community/blob/main/CONTRIBUTING.md">Cómo contribuir</a>
+    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community">Ir al archivo en GitHub</a>
+    <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/blob/main/es/CONTRIBUTING.md">Cómo contribuir</a>
   </div>
 </div>
 
-<footer>Leica M9 Community Archive · Docs CC BY 4.0 · Archivo comunitario, no es el sitio oficial de Leica · Firmware oficial más reciente 1.216</footer>
+<footer>Archivo comunitario Leica M · Docs CC BY 4.0 · Archivo comunitario, no es el sitio oficial de Leica · Firmware oficial M9 más reciente 1.216</footer>
 <script>
 (function(){var img=document.querySelector('.hero-img');if(!img)return;
 var hero=document.querySelector('.hero');var blurMax=window.innerWidth<=640?1.2:2.4;
@@ -171,6 +234,70 @@ hero.style.paddingTop=(308-Math.min(y,300)*0.20)+'px';
 if(document.body.classList.contains('intro-in'))
 img.style.filter='blur('+(blurMax+p*blurMax)+'px) brightness('+(0.45-p*0.10)+')';}
 window.addEventListener('scroll',onScroll,{passive:true});})();
+</script>
+<noscript><style>.hero .badge,.hero h1,.hero .sub,.hero .cta,.hero .search-wrap,section,.final{opacity:1!important;transform:none!important}</style></noscript>
+<script>
+(function(){
+var REPO='https://github.com/junpengxx/leica-m-community';
+var wrap=document.querySelector('.search-wrap');if(!wrap)return;
+var lang=wrap.dataset.lang,input=document.getElementById('siteSearch'),
+    box=document.getElementById('searchResults'),
+    select=document.getElementById('modelFilter'),
+    empty=document.getElementById('filterEmpty');
+var T={
+zh:{loading:'索引加载中…',none:'没有找到相关页面，换个关键词试试。',
+ failed:'搜索索引加载失败（本地以 file:// 打开时浏览器会拦截读取）。请通过网站地址访问，或',github:'去 GitHub 搜索',
+ collecting:'该机型的资料正在征集中——欢迎投稿、纠错与作者认领收录，<a href="{c}">参与方式</a>。',
+ noFeatured:'该机型暂无精选收录，先看上方机型入口与分类内容；资料征集中，欢迎<a href="{c}">投稿</a>。'},
+en:{loading:'Loading index…',none:'No matching pages — try another keyword.',
+ failed:'Search index failed to load (browsers block it when opened via file://). Visit via the website address, or',github:'search on GitHub',
+ collecting:'Material for this model is being collected — contributions, corrections and author claims welcome: <a href="{c}">how to contribute</a>.',
+ noFeatured:'No featured projects for this model yet — see the model entries and categories above; material wanted, <a href="{c}">contribute</a>.'},
+es:{loading:'Cargando índice…',none:'Sin resultados: prueba otra palabra clave.',
+ failed:'No se pudo cargar el índice de búsqueda (el navegador lo bloquea al abrir con file://). Entra desde la dirección web, o',github:'busca en GitHub',
+ collecting:'El material de este modelo se está recopilando: contribuciones, correcciones y reclamaciones de autoría bienvenidas: <a href="{c}">cómo contribuir</a>.',
+ noFeatured:'Aún no hay destacados para este modelo: mira las entradas por modelo y las categorías; se busca material, <a href="{c}">contribuye</a>.'}
+}[lang];
+var index=null,indexFailed=false;
+fetch(wrap.dataset.indexUrl).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+ .then(function(d){index=d;if(input.value.trim())render();})
+ .catch(function(){indexFailed=true;if(input.value.trim())render();});
+function model(){return select?select.value:'all';}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function matches(e,q){var hay=(e.title+' '+e.path).toLowerCase();
+ return q.toLowerCase().split(/\s+/).filter(Boolean).every(function(t){return hay.indexOf(t)!==-1;});}
+function render(){var q=input.value.trim();
+ if(!q){box.className='search-results';box.innerHTML='';return;}
+ if(indexFailed){box.innerHTML='<div class="search-note">'+T.failed+' <a href="https://github.com/search?q='
+   +encodeURIComponent('repo:junpengxx/leica-m-community '+q)+'&type=code" target="_blank" rel="noopener">'+T.github+'</a></div>';
+  box.className='search-results open';return;}
+ if(!index){box.innerHTML='<div class="search-note">'+T.loading+'</div>';box.className='search-results open';return;}
+ var m=model();
+ var hits=index.filter(function(e){return e.lang===lang&&(m==='all'||e.model===m||e.model==='all')&&matches(e,q);}).slice(0,12);
+ box.innerHTML=hits.length?hits.map(function(e){
+   var url=REPO+'/blob/main/'+e.path.split('/').map(encodeURIComponent).join('/');
+   return '<a href="'+url+'"><span class="r-title">'+esc(e.title)+'</span><div class="r-meta"><span class="r-tag">'
+     +esc(e.model.toUpperCase())+'</span> · '+esc(e.path)+'</div></a>';}).join('')
+  :'<div class="search-note">'+T.none+'</div>';
+ box.className='search-results open';}
+input.addEventListener('input',render);
+input.addEventListener('focus',render);
+document.addEventListener('click',function(ev){if(!wrap.contains(ev.target))box.className='search-results';});
+document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+ input.value=c.dataset.q;input.focus();render();});});
+function applyFilter(){var m=model(),visibleFeatured=0;
+ document.querySelectorAll('.card.filterable').forEach(function(card){
+  var show=(m==='all'||card.dataset.model===m||card.dataset.model==='all');
+  card.hidden=!show;
+  if(show&&card.closest('#featured'))visibleFeatured++;});
+ if(empty){if(visibleFeatured===0&&m!=='all'){empty.hidden=false;
+   empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',wrap.dataset.contrib);}
+  else empty.hidden=true;}
+ if(input.value.trim())render();}
+if(select){var p=new URLSearchParams(location.search).get('model');
+ if(p&&['all','m8','m9','m240','m10','m11'].indexOf(p)!==-1)select.value=p;
+ select.addEventListener('change',applyFilter);applyFilter();}
+})();
 </script>
 </body>
 </html>

@@ -1,28 +1,27 @@
 <p align="center"><a href="../README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../es/README.md">🇪🇸 Español</a></p>
 
-<h1 align="center">Leica M9 Community Archive</h1>
+<h1 align="center">Leica M Series Community Archive</h1>
 
 <p align="center">
-  <strong>Leica M9 / M9-P / M-E / M Monochrom — everything in one place</strong><br>
-  Official firmware · community film firmware · hot pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources
+  <strong>All digital Leica M in one place: M8 / M9 family / M240 family / M10 family / M11 family</strong><br>
+  Official firmware · community film-look firmware · bad pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources (film M not included)
 </p>
 
-<p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m9-community/en/">junpengxx.github.io/leica-m9-community/en</a></strong></p>
-
-<p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m9-community/en/">junpengxx.github.io/leica-m9-community/en</a></strong></p>
+<p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m-community/en/">junpengxx.github.io/leica-m-community/en</a></strong></p>
 
 <p align="center">
-  <img src="../assets/banner-v5.png" alt="Leica M9 Community Archive — Leica M9 firmware download, film firmware, hot pixel repair, CCD corrosion, shutter count" width="100%">
+  <img src="../assets/banner-v5.png" alt="Leica M Series Community Archive — digital Leica M M8 M9 M240 M10 M11, firmware download, hot pixel repair, CCD corrosion, shutter count" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/firmware-1.216-red" alt="Latest official firmware 1.216">
-  <img src="https://img.shields.io/badge/models-M9%20%7C%20M9--P%20%7C%20M--E%20%7C%20M%20Monochrom-black" alt="Leica M9, M9-P, M-E, M Monochrom">
+  <img src="https://img.shields.io/badge/M9_firmware-1.216-red" alt="Latest official M9 firmware 1.216">
+  <img src="https://img.shields.io/badge/models-M8%20%7C%20M9%20%7C%20M240%20%7C%20M10%20%7C%20M11-black" alt="Leica digital M: M8, M9, M240, M10, M11 families">
   <img src="https://img.shields.io/badge/languages-%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20Espa%C3%B1ol-blue" alt="中文 English Español">
   <img src="https://img.shields.io/badge/community-unofficial-grey" alt="Unofficial community archive">
 </p>
 
 <p align="center">
+  <a href="#choose-your-model"><strong>Choose model</strong></a> ·
   <a href="01-firmware/README.md"><strong>Firmware</strong></a> ·
   <a href="02-community-firmware/README.md"><strong>Film firmware</strong></a> ·
   <a href="03-repair-tools/README.md"><strong>Repair tools</strong></a> ·
@@ -32,13 +31,34 @@
   <a href="08-faq.md"><strong>FAQ</strong></a>
 </p>
 
-A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Contributions and corrections welcome.
+A community archive for all digital Leica M owners (M8 / M9 family / M240 family / M10 family / M11 family): official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Film M bodies are not included. Existing M9 material stays where it is with links unchanged; M240 is newly opened, and M10 / M11 contributions are wanted.
 
 > [!IMPORTANT]
-> Unofficial community archive, not a Leica website. Latest official firmware: **1.216**.
+> Unofficial community archive, not a Leica website. For the latest official firmware of each model see [Firmware downloads](01-firmware/README.md) (M9 latest: **1.216**).
+
+## Choose your model
+
+> GitHub does not support a real dropdown menu, so this expandable section stands in for one; the [showcase homepage](https://junpengxx.github.io/leica-m-community/en/) has a real model dropdown.
+
+<details>
+<summary><strong>Expand to choose your model</strong> (click here)</summary>
+
+| Model | Coverage | Entry |
+| --- | --- | --- |
+| M8 family (M8 / M8.2) | Already collected | [Enter M8](models/M8.md) |
+| M9 family (M9 / M9-P / M-E / M Monochrom) | Most complete | [Enter M9](models/M9.md) |
+| M240 family (M240 / M-P / M262 / M-D / M Monochrom) | Newly opened, under construction | [Enter M240](models/M240.md) |
+| M10 family (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Contributions wanted | [Enter M10](models/M10.md) |
+| M11 family (M11 / M11-P / M11-D / M11 Monochrom) | Contributions wanted | [Enter M11](models/M11.md) |
+| Cross-model commons (lens coding, adapters, care, etc.) | Shared material | [Enter cross-model commons](models/common.md) |
+
+</details>
+
+**Common questions, quick entry:** [Bad pixels: what to do](03-repair-tools/in-camera-defect-repair.md) · [CCD corrosion check](05-troubleshooting/ccd-corrosion.md) · [Firmware downloads](01-firmware/README.md) · [Checking the shutter count](05-troubleshooting/shutter-count.md)
 
 ## Contents
 
+- [Choose your model](#choose-your-model)
 - [Guides & Checks](#guides--checks)
 - [Firmware](#firmware)
 - [Tools](#tools)
@@ -85,7 +105,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 | Name | Type | Highlights | Author | Original / Download |
 | --- | --- | --- | --- | --- |
-| [Official firmware M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-firmware/README.md) | [M9 firmware] [MM firmware] [M8 firmware] | Latest M9 is 1.216; seven firmware files archived, direct download | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m9-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Official firmware M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-firmware/README.md) | [M9 firmware] [MM firmware] [M8 firmware] | Latest M9 is 1.216; seven firmware files archived, direct download | Leica (official) | [Download from this archive's Releases](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [Leica downloads area](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab film-look firmware](02-community-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | Film colours straight from camera, B&W and colour | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max enhanced firmware](02-community-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, in-camera hot-pixel masking, WB shift | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [LeicaM8-mod film looks](06-research/leicam8-mod.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
@@ -129,6 +149,7 @@ A community archive for Leica M9 / M9-P / M-E / M Monochrom / M8 owners: officia
 
 ## Full directory
 
+- **[Models](models/README.md)**: enter by model — [M8](models/M8.md) / [M9](models/M9.md) / [M240](models/M240.md) / [M10](models/M10.md) / [M11](models/M11.md) / [Cross-model commons](models/common.md), or see "Choose your model" above
 - **[01-firmware](01-firmware/README.md)**: full table of official Leica firmware versions (1.002–1.216), release notes, download links
 - **[02-community-firmware](02-community-firmware/README.md)**: modified firmware by community authors (film looks etc.), introductions + links to the authors' own repositories
 - **[03-repair-tools](03-repair-tools/README.md)**: small tools for hot pixels / dead pixels / bad lines, with copyright and permission notes: M9 hot-pixel / bad-line repair tool / FixBadPixels post-processing repair / libgphoto2 tethering library / M9 USB-Tethertool / CornerFix wide-angle colour-shift correction / uncoded lens-metadata fixer
@@ -164,7 +185,7 @@ Spanish version: [../es/README.md](../es/README.md).
 
 ## Keywords
 
-Leica M9, M9-P, M-E, M Monochrom, firmware, 1.216, Leica M9 firmware download,
+Leica M series, digital Leica M, M8, M9, M9-P, M-E, M Monochrom, M240, M10, M11, firmware, 1.216, Leica M9 firmware download,
 Leica M9 firmware update, film simulation, film firmware, hot pixel repair,
 dead pixel, bad line, CCD corrosion, CCD delamination, cover glass corrosion,
 shutter count, SD card, battery, BP-SCL1, 14470, rangefinder calibration,
@@ -176,6 +197,6 @@ calientes, corrosión CCD, contador de disparos
 ---
 
 <p align="center">
-  ⭐ If this helped, please <strong>Star</strong> the repo so more M9 users can find it ·
+  ⭐ If this helped, please <strong>Star</strong> the repo so more digital M users can find it ·
   <a href="CONTRIBUTING.md">Contribute / correct / claim your work</a>
 </p>

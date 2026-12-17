@@ -12,6 +12,18 @@ Welcome: corrections, first-hand experience (SD card models, repair shops,
 prices), additional resource links, and firmware information (version, date,
 file size, checksum, source).
 
+## Scope
+
+This is the Leica M Series Community Archive. It collects only material
+**about the digital M cameras themselves**, across the full digital M line:
+the M8 family, M9 family (M9 / M9-P / M-E / M Monochrom), M240 family,
+M10 family and M11 family — firmware, tools, guides, troubleshooting,
+research and repair resources. **Film M bodies (M3 / M6 / MP / MA, etc.)
+are not included**, and neither is material unrelated to the cameras
+themselves (photography work, general post-processing tutorials, etc.).
+M10 / M11 material is actively wanted; please state which model(s) your
+contribution applies to.
+
 A few rules:
 
 1. **Facts need sources**: official documents, forum posts, or your own test
@@ -29,10 +41,11 @@ A few rules:
    Spanish in parallel. Any content change must update all three versions —
    change one place, change all three. Contributions may be submitted in one
    language only; the maintainer will add the other two versions.
-7. **Guides cover only what makes the M9 different from other cameras**:
-   metering behaviour, CCD traits, menu and handling differences. General
-   photography and post-processing knowledge (composition, basic Lightroom
-   workflow, etc.) is assumed known by M9 users and stays out of this archive.
+7. **Guides cover only what makes each digital M model different from other
+   cameras**: metering behaviour, sensor traits, menu and handling
+   differences — and state which model(s) they apply to. General photography
+   and post-processing knowledge (composition, basic Lightroom workflow,
+   etc.) is assumed known by digital M users and stays out of this archive.
 
 ## Contributing a tool / community firmware
 
