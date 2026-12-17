@@ -1,33 +1,4 @@
-<p align="center">🇨🇳 中文 | <a href="../en/02-community-firmware/README.md">🇬🇧 English</a> | <a href="../es/02-firmware-comunitario/README.md">🇪🇸 Español</a></p>
-
+<!-- redirect -->
 # 02 · 社区固件（胶片滤镜等改版固件）
 
-[返回首页](../README.md) ｜ 关键词：改版固件、胶片滤镜、胶片模拟、直出色彩、刷机、回滚
-
-这里收录社区作者做的改版固件，例如不同色彩的胶片滤镜固件。
-和 [01-固件下载](../01-固件下载/README.md) 的徕卡官方固件分开，避免搞混。
-
-> 风险等级：**刷机类**。刷改版固件有变砖风险。
-> 刷之前先备好一张官方固件卡用于回滚，满电操作，步骤看
-> [固件升级步骤](../04-新手指南/固件升级步骤.md)。
-
-## 收录原则
-
-- 作者已在 GitHub 开源的：本页只做中文介绍 + 链接到作者原仓库下载，
-  不搬运、不改名、不冒充。许可证以作者原仓库为准。
-- 每个固件一页，写清：作者、原仓库链接、基于哪个官方版本、
-  有哪些胶片色彩、效果样片、适用机型、刷入与回滚方法、已知问题。
-- 未经作者许可，不把别人的固件文件转存到本仓库。
-
-## 已收录
-
-| 固件 | 作者 | 色彩/功能 | 原仓库 | 状态 |
-|---|---|---|---|---|
-| [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
-| ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、白平衡偏移、机内坏点屏蔽、每张修复热点、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
-| [leica-m9-film 胶片滤镜固件](leica-m9-film.md) | @ZexinLiu725 | 基于 Pro Max 的外置胶片滤镜（GR 正/负片、Kodak 5207/TX400/UM400），滤镜放 SD 卡 FILM 文件夹 | https://github.com/ZexinLiu725/leica-m9-film | 只介绍+链接，不镜像固件；原仓库未说明许可、未见源码，待作者确认 |
-
-## 想投稿你的固件？
-
-看 [投稿与纠错](../CONTRIBUTING.md)，或按
-[模板-社区固件页](模板-社区固件页.md) 把信息发给维护者。
+此页已迁移：[02 · 社区固件（胶片滤镜等改版固件）](../01-固件/README.md)
