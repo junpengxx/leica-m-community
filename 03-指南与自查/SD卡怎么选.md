@@ -1,6 +1,6 @@
 <p align="center">🇨🇳 中文 | <a href="../en/03-guides-troubleshooting/sd-cards.md">🇬🇧 English</a> | <a href="../es/03-guias-diagnostico/tarjetas-sd.md">🇪🇸 Español</a></p>
 
-# SD 卡怎么选
+# M9 家族 SD 卡怎么选
 
 [返回首页](../README.md) ｜ 关键词：SD 卡、SDHC、SDXC、32GB、闪迪、存不上照片
 
@@ -98,7 +98,7 @@ UHS-I 和 Extreme HD Video SDHC I（当时测试有异常）；
 - 买卡认准正规渠道，假卡容量虚标、速度造假，是存不上照片的
   常见原因。
 - 升级固件用的卡也要符合上面的规格（见
-  [固件升级步骤](固件升级步骤.md)）。
+  [M9 / M Monochrom 固件升级步骤](固件升级步骤.md)）。
 
 ## 常见误区
 

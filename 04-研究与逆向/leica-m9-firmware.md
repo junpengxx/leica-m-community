@@ -36,7 +36,7 @@
 ## 相关项目
 
 - [leica-bedrock M9 模拟器](leica-bedrock.md)：拆解出固件结构后，在模拟器里验证理解对不对
-- [Leica-M-FilmLab 胶片风格固件](../01-固件/Leica-M-FilmLab-胶片固件.md)：改版胶片固件的理论基础：色彩矩阵与曲线在哪、怎么改
+- [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](../01-固件/Leica-M-FilmLab-胶片固件.md)：改版胶片固件的理论基础：色彩矩阵与曲线在哪、怎么改
 - [LeicaHacks 固件解包](leicahacks.md)：更早的固件解包工具，拆解的入门工具
 
 ---

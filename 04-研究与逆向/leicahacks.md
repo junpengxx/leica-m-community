@@ -36,7 +36,7 @@
 ## 相关项目
 
 - [leica-m9-firmware 完全逆向](leica-m9-firmware.md)：完整的固件拆解，解包之后看什么
-- [Leica-M-FilmLab 胶片风格固件](../01-固件/Leica-M-FilmLab-胶片固件.md)：解包是改版胶片固件的第一步
+- [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](../01-固件/Leica-M-FilmLab-胶片固件.md)：解包是改版胶片固件的第一步
 
 ---
 

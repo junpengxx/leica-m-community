@@ -4,7 +4,7 @@
 
 | 名称 | 机型 | 类型 |
 |---|---|---|
-| [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md) | 跨机型 | 固件 |
+| [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md) | 跨机型 | 固件 |
 | [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | M9 | 固件 |
 | [leica-m8-atelier M8 固件](leica-m8-atelier.md) | M8 | 固件 |
 | [leica-m8-firmware M8 固件](leica-m8-firmware.md) | M8 | 固件 |
@@ -24,7 +24,7 @@
 
 > 风险等级：**刷机类**。刷改版固件有变砖风险。
 > 刷之前先备好一张官方固件卡用于回滚，满电操作，步骤看
-> [固件升级步骤](../03-指南与自查/固件升级步骤.md)。
+> [M9 / M Monochrom 固件升级步骤](../03-指南与自查/固件升级步骤.md)。
 
 ## 收录原则
 
@@ -38,7 +38,7 @@
 
 | 固件 | 作者 | 色彩/功能 | 原仓库 | 状态 |
 |---|---|---|---|---|
-| [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
+| [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
 | ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、白平衡偏移、机内坏点屏蔽、每张修复热点、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
 | [leica-m9-film 胶片滤镜固件](leica-m9-film.md) | @ZexinLiu725 | 基于 Pro Max 的外置胶片滤镜（GR 正/负片、Kodak 5207/TX400/UM400），滤镜放 SD 卡 FILM 文件夹 | https://github.com/ZexinLiu725/leica-m9-film | 只介绍+链接，不镜像固件；原仓库未说明许可、未见源码，待作者确认 |
 

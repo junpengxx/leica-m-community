@@ -48,7 +48,7 @@ M8 直出的 JPG 颜色是徕卡原厂那一套。这个项目改的是相机内
 
 - [m8-firmware-refresh 整合补丁](m8-firmware-refresh.md)：整合补丁已把胶片外观等功能合到一起
 - [leica-m8-firmware 14-bit DNG 补丁](leica-m8-firmware.md)：14-bit DNG 补丁，可与胶片外观合并刷入
-- [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md)：M9 上的同类胶片风格固件
+- [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md)：M9 上的同类胶片风格固件
 
 ## 支持作者
 

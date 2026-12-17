@@ -20,7 +20,7 @@
 - 固件升级官方说明（中文 PDF）：
   https://leica-camera.com/sites/default/files/Instruction%20Firmware%20Update%20M8_M9_MM%20_ME_Chi.pdf
   —— 官方的升级操作步骤；照着做的简化版见
-  [固件升级步骤](../03-指南与自查/固件升级步骤.md)。
+  [M9 / M Monochrom 固件升级步骤](../03-指南与自查/固件升级步骤.md)。
 - [徕卡官方维修与保养页（Repair & Maintenance）](https://leica-camera.com/en-DK/repair-maintenance)：
   官方送修方式和联系方式都在这里；该页写明 M9 一代 CCD 已停产、
   坏传感器不能再换、改为置换新机优惠，其他维修暂仍受理
@@ -51,13 +51,13 @@
   国内维修情况、验机要点。社区经验，价格与政策以当时为准。
 - [8 Camera：M9 传感器腐蚀拆解（2026-11-30）](https://8camera.com/stories/leica-m9-sensor-corrosion)：
   伦敦维修店的拆解实录，讲腐蚀机理和买前自查，
-  配合本仓 [CCD 脱膜自查](../03-指南与自查/CCD脱膜自查.md) 看。
+  配合本仓 [M9 家族 CCD 脱膜自查](../03-指南与自查/CCD脱膜自查.md) 看。
 
 ## 镜头编码与色彩资料
 
 - [Leica Lens Codes（La Vida Leica）](https://lavidaleica.com/content/leica-lens-codes)：
   6-bit 编码全表 + 副厂镜头借码对照表，事实标准；
-  原理与用法见本仓 [镜头识别与 6-bit 编码](../03-指南与自查/镜头识别与6bit编码.md)。
+  原理与用法见本仓 [M9 家族镜头识别与 6-bit 编码](../03-指南与自查/镜头识别与6bit编码.md)。
 - [yukosteel 6-bit 编码模板](https://www.printables.com/model/857677-leica-m-mount-6bit-lens-coding-template/files)：
   3D 打印编码模板（STL）+ 编码原理综述，自己给老镜头涂码时用。
 - [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages)：
@@ -86,7 +86,7 @@
 - 送修前问清：换什么件、含不含黄斑重新校准、保修多久、
   总价含不含税和运费、周期多久。名录只是线索，不等于本仓背书。
 - 配件先认准型号再找渠道：电池 BP-SCL1（14464）、充电器 14470，
-  见 [电池与充电器](../03-指南与自查/电池与充电器.md)；
+  见 [M9 家族电池与充电器](../03-指南与自查/电池与充电器.md)；
   原装配件和备件可通过上面官方经销商查询找授权渠道。
 - 有实测维修经验欢迎投稿补充（注明城市、项目、价格、日期），
   见 [投稿与纠错](../CONTRIBUTING.md)。

@@ -1,8 +1,8 @@
 <p align="center">🇨🇳 中文 | <a href="../en/01-firmware/Leica-M-FilmLab.md">🇬🇧 English</a> | <a href="../es/01-firmware/Leica-M-FilmLab.md">🇪🇸 Español</a></p>
 
-# Leica-M-FilmLab 胶片风格固件
+# Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]
 
-> 机型：跨机型 ｜ 类型：固件 ｜ 标签：色彩、社区
+> 机型： M9 / M Monochrom ｜ 类型：固件 ｜ 标签：色彩、社区
 
 [返回社区固件列表](README.md) ｜ [返回首页](../README.md)
 关键词：胶片滤镜、胶片模拟、直出、黑白、彩色、TMax、Tri-X、Portra、Ektar、Gold200
