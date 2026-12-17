@@ -27,6 +27,12 @@
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | 色彩模拟 LUT | M9 色彩科学模拟：STD 33 点 .cube LUT（Rec.709）与网页演示 |
 | [rangefinder](rangefinder.md) | @yaakovgamliel | 研究资料 | M8 及其他 M 胶片机研究资料集 |
 
+## M10 研究
+
+| 项目 | 作者 | 是什么 | 做什么 |
+| --- | --- | --- | --- |
+| <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](leica-m10-toolkit.md) | @Issue421 | M10 固件分析工具链 | 只读分析：固件包编解码与离线检查、XPan 画幅、ASC/胶片滤镜、屏幕触控研究；没有固件写入器、不刷机（MIT） |
+
 ## 姊妹机型 M8（方法可借鉴）
 
 | 项目 | 作者 | 是什么 | 做什么 |

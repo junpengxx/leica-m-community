@@ -276,6 +276,12 @@
     "model": "m9"
   },
   {
+    "title": "leica-m10-toolkit [M10 research]",
+    "path": "en/06-research/leica-m10-toolkit.md",
+    "lang": "en",
+    "model": "m10"
+  },
+  {
     "title": "leica-m8-firmware [M8 firmware]",
     "path": "en/06-research/leica-m8-firmware.md",
     "lang": "en",
@@ -690,6 +696,12 @@
     "model": "m9"
   },
   {
+    "title": "leica-m10-toolkit [investigación M10]",
+    "path": "es/06-investigacion/leica-m10-toolkit.md",
+    "lang": "es",
+    "model": "m10"
+  },
+  {
     "title": "leica-m8-firmware [Firmware M8]",
     "path": "es/06-investigacion/leica-m8-firmware.md",
     "lang": "es",
@@ -1102,6 +1114,12 @@
     "path": "06-研究工具/leica-m-darkroom.md",
     "lang": "zh",
     "model": "m9"
+  },
+  {
+    "title": "leica-m10-toolkit [M10 研究]",
+    "path": "06-研究工具/leica-m10-toolkit.md",
+    "lang": "zh",
+    "model": "m10"
   },
   {
     "title": "leica-m8-firmware [M8 固件]",

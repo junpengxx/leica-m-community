@@ -27,6 +27,12 @@ original project — go there and star it to support the author.
 | <a id="leica-m-darkroom"></a>[leica-m-darkroom](leica-m-darkroom.md) | @marvinsir | Phone darkroom app | Offline Android darkroom app: M9 CCD colour model developing RAW locally on the phone, with film-negative development and LUTs |
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | Colour simulation LUT | M9 colour-science simulation: STD 33-point .cube LUT (Rec.709) and a web demo |
 
+## M10 research
+
+| Project | Author | What | Does what |
+| --- | --- | --- | --- |
+| <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](leica-m10-toolkit.md) | @Issue421 | M10 firmware analysis toolkit | Read-only analysis: package codec and offline inspection, XPan frame, ASC/film filters, touchscreen research; no firmware writer, no flashing (MIT) |
+
 ## Sibling model M8 (methods worth borrowing)
 
 | Project | Author | What it is | What it does |

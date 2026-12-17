@@ -31,7 +31,7 @@
   <a href="08-preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
 </p>
 
-Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen. El material existente de la M9 se queda donde está, con los enlaces intactos; la M240 acaba de abrirse y se buscan aportaciones de M10 / M11.
+Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen. El material existente de la M9 se queda donde está, con los enlaces intactos; la M240 acaba de abrirse, la M10 ya tiene su primer proyecto archivado y se buscan aportaciones de M11.
 
 > [!IMPORTANT]
 > Archivo comunitario no oficial, no es la web de Leica. El firmware oficial más reciente de cada modelo está en [Descarga de firmware](01-firmware/README.md) (M9 más reciente: **1.216**).
@@ -145,6 +145,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [leica-m9-style-lut](06-investigacion/leica-m9-style-lut.md) | [color M9] | LUT de color M9 extraído del firmware original | @LaowuENT | [Repositorio en GitHub](https://github.com/LaowuENT/leica-m9-style-lut) |
 | [m9-simulation, LUT de simulación del color](06-investigacion/m9-simulation.md) | [color M9] | LUT de simulación del color M9 con demo web | @Starship111-dyx | [Repositorio en GitHub](https://github.com/Starship111-dyx/m9-simulation) |
 | [rangefinder investigación](06-investigacion/rangefinder.md) | [investigación M8] | Colección de investigación M8 y M de película | @yaakovgamliel | [GitHub](https://github.com/yaakovgamliel/rangefinder) |
+| [leica-m10-toolkit](06-investigacion/leica-m10-toolkit.md) | [investigación M10] | Análisis de firmware M10 de solo lectura: XPan, filtros ASC/de película, táctil; sin flasheo | @Issue421 | [GitHub](https://github.com/Issue421/leica-m10-toolkit) |
 | [ChromaSoft, perfil de cámara M9](https://sites.google.com/site/chromasoft/referenceimages) | [color M9] | Perfil DCP gratuito temprano para la M9 y DNG sintético de carta de color | ChromaSoft | [Página del autor](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## Directorio completo
@@ -171,6 +172,7 @@ Obras y autores recogidos en este archivo:
 - Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - Investigación del color de la M9: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
 - Modelo hermano M8: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
+- Investigación M10: @Issue421 (leica-m10-toolkit)
 - Herramientas de conexión y corrección: proyecto gphoto (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
 - Autores de referencia: La Vida Leica (códigos de objetivos), yukosteel (plantilla de codificación 6-bit), foolbirdcn (hilo M9 de Chiphell), ChromaSoft (perfil de cámara M9), 8 Camera (desmontaje y corrosión)
 

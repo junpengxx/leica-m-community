@@ -31,7 +31,7 @@
   <a href="08-常见问题.md"><strong>常见问题</strong></a>
 </p>
 
-给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10 / M11 征集中。
+给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10 已收录首个项目，M11 征集中。
 
 > [!IMPORTANT]
 > 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件下载/README.md)（M9 最新 **1.216**）。
@@ -145,6 +145,7 @@
 | [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
 | [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
 | [rangefinder 研究资料](06-研究工具/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
+| [leica-m10-toolkit](06-研究工具/leica-m10-toolkit.md) | [M10 研究] | 只读 M10 固件分析：XPan、ASC/胶片滤镜、触控研究，不刷机 | @Issue421 | [GitHub 原仓库](https://github.com/Issue421/leica-m10-toolkit) |
 | [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
 
 ## 全部目录
@@ -171,6 +172,7 @@
 - 固件逆向研究：@jacobjuul、@alexhude、@saramhs5-art、@DujDDx
 - M9 色彩研究：@benbaobaoshigemi、@LaowuENT、@marvinsir、@Starship111-dyx
 - M8 姊妹机型：@lukebaze、@gasdevmco、@WarsawYing、@botrx555、@BlackCursive
+- M10 研究：@Issue421（leica-m10-toolkit）
 - 联机与校正工具：gphoto 项目（libgphoto2）、Tobias Spranger（M9 USB-Tethertool）、Sandy（CornerFix）、@arthursoares（uncoded）
 - 资料作者：La Vida Leica（镜头编码表）、yukosteel（6-bit 编码模板）、foolbirdcn（Chiphell M9 长帖）、ChromaSoft（M9 相机配置文件）、8 Camera（腐蚀拆解）
 

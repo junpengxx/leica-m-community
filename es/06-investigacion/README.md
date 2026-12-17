@@ -28,6 +28,12 @@ autor.
 | <a id="leica-m-darkroom"></a>[leica-m-darkroom](leica-m-darkroom.md) | @marvinsir | App de cuarto oscuro | App de cuarto oscuro sin conexión para Android: modelo de color CCD de la M9 que revela RAW localmente en el móvil, con revelado de negativos de película y LUT |
 | <a id="m9-simulation"></a>[m9-simulation](m9-simulation.md) | @Starship111-dyx | LUT de simulación de color | Simulación de la ciencia del color de la M9: LUT .cube STD de 33 puntos (Rec.709) y una demo web |
 
+## Investigación M10
+
+| Proyecto | Autor | Qué es | Qué hace |
+| --- | --- | --- | --- |
+| <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](leica-m10-toolkit.md) | @Issue421 | Kit de análisis de firmware M10 | Análisis de solo lectura: códec de paquetes e inspección offline, formato XPan, filtros ASC/de película, investigación táctil; sin escritor de firmware ni flasheo (MIT) |
+
 ## Modelo hermano M8 (métodos que vale la pena tomar prestados)
 
 | Proyecto | Autor | Qué es | Qué hace |
