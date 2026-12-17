@@ -36,7 +36,7 @@ original project — go there and star it to support the author.
 | <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](04-research/leica-m10-toolkit.md) | @Issue421 | M10 firmware analysis toolkit | Read-only analysis: package codec and offline inspection, XPan frame, ASC/film filters, touchscreen research; no firmware writer, no flashing (MIT) |
 | <a id="leica-m10-shutter-counter"></a>[leica-m10-shutter-counter](02-tools-repair/leica-m10-shutter-counter.md) | @diogodh | M10 shutter counter | Wi-Fi read-only shutter count/serial/firmware/battery; excludes Live View shutter actions (MIT) |
 
-## M240 research
+## M240 projects
 
 | Project | Author | What | Does |
 | --- | --- | --- | --- |

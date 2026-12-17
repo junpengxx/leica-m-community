@@ -37,7 +37,7 @@ autor.
 | <a id="leica-m10-toolkit"></a>[leica-m10-toolkit](04-investigacion/leica-m10-toolkit.md) | @Issue421 | Kit de análisis de firmware M10 | Análisis de solo lectura: códec de paquetes e inspección offline, formato XPan, filtros ASC/de película, investigación táctil; sin escritor de firmware ni flasheo (MIT) |
 | <a id="leica-m10-shutter-counter"></a>[leica-m10-shutter-counter](02-herramientas-reparacion/leica-m10-shutter-counter.md) | @diogodh | Contador de disparos M10 | Por Wi-Fi, solo lectura: disparos/serie/firmware/batería; excluye acciones en Live View (MIT) |
 
-## Investigación M240
+## Proyectos M240
 
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
