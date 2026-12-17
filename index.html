@@ -58,32 +58,11 @@ nav .links a{margin-left:14px}}
 .hero::before{z-index:-1}
 .hero-img{-webkit-mask-image:linear-gradient(120deg,#000 0%,#000 100%);mask-image:linear-gradient(120deg,#000 0%,#000 100%)}
 
-/* model filter + site search (M-series upgrade) */
+/* model filter (M-series) */
 nav{flex-wrap:wrap;gap:10px}
 nav .links{display:flex;align-items:center;flex-wrap:wrap}
 .model-select{background:#111;color:#e3c98f;border:1px solid #4a4234;border-radius:999px;padding:7px 12px;font-size:14px;font-family:inherit;cursor:pointer}
 .model-select:hover,.model-select:focus{border-color:#c9a45c;outline:none}
-.hero .search-wrap{opacity:0;transform:translateY(36px);transition:opacity 1.1s ease .58s,transform 1.1s ease .58s}
-.hero.intro-in .search-wrap{opacity:1;transform:none}
-.search-wrap{max-width:640px;margin:34px auto 0;text-align:left;position:relative}
-.search-box{display:flex;align-items:center;gap:10px;border:1px solid #3a3a3a;border-radius:999px;padding:12px 20px;background:rgba(10,10,10,.78)}
-.search-box:focus-within{border-color:#c9a45c}
-.search-box svg{flex:none;color:#c9a45c}
-#siteSearch{flex:1;background:none;border:none;outline:none;color:#f5f0e6;font-size:16px;font-family:inherit;min-width:0}
-#siteSearch::placeholder{color:#8a8578}
-.search-results{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#101010;border:1px solid #2c2c2c;border-radius:16px;z-index:20;box-shadow:0 18px 44px rgba(0,0,0,.6);display:none;max-height:380px;overflow-y:auto}
-.search-results.open{display:block}
-.search-results>a{display:block;padding:12px 18px;border-bottom:1px solid #1c1c1c}
-.search-results>a:last-child{border-bottom:none}
-.search-results>a:hover{background:#181510}
-.search-results .r-title{color:#f5f0e6;font-size:15px}
-.search-results .r-meta{color:#8a8578;font-size:12.5px;margin-top:2px;word-break:break-all}
-.search-results .r-tag{color:#c9a45c;letter-spacing:1px}
-.search-note{padding:14px 18px;color:#9a958a;font-size:14px}
-.search-note a{color:#c9a45c}
-.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
-.chip{border:1px solid #2c2c2c;border-radius:999px;padding:7px 16px;font-size:13.5px;color:#d8d2c4;background:rgba(0,0,0,.6);cursor:pointer;font-family:inherit}
-.chip:hover{border-color:#c9a45c;color:#c9a45c}
 .empty-note{border:1px dashed #4a4234;border-radius:18px;padding:26px;color:#c7c1b4;text-align:center;font-weight:300}
 .empty-note a{color:#c9a45c}
 .card[hidden]{display:none}
@@ -96,7 +75,6 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
     <select class="model-select" id="modelFilter" aria-label="按机型筛选">
       <option value="all">全部机型</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option>
     </select>
-    <select class="model-select" id="typeFilter" aria-label="按类型筛选"><option value="all">全部类型</option><option value="firmware">固件</option><option value="tools">工具与修复</option><option value="guides">指南与自查</option><option value="research">研究与逆向</option><option value="links">资料与链接</option></select>
     <a href="en">English</a><a href="es">Español</a>
     <a href="https://github.com/junpengxx/leica-m-community">GitHub</a>
   </div>
@@ -106,23 +84,10 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <img class="hero-img" src="./assets/m9-lineart-transparent.png" alt="Leica M9">
   <span class="badge">社区存档 · 中文 / English / Español</span>
   <h1>徕卡 M 系列的一切<br><span class="gold">都在这一个资料库</span></h1>
-  <p class="sub">数码 M 全系（M8 / M9 / M240 / M10 / M11）社区存档：官方固件、坏点修复、脱膜自查与逆向研究——散落在论坛和各个仓库里的资料，署名收录，一处查全。M9 资料最全，M240 研究进行中，M10/M11 已有收录。</p>
+  <p class="sub">数码 M 全系（M8 / M9 / M240 / M10 / M11）社区存档：原厂固件、坏点修复、脱膜自查与逆向研究——散落在论坛和各个仓库里的资料，署名收录，一处查全。M9 资料最全，M240 研究进行中，M10/M11 已有收录。</p>
   <div class="cta">
     <a class="btn primary" href="https://github.com/junpengxx/leica-m-community">进入资料库</a>
-    <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/releases/tag/firmware">下载 M9 官方固件 1.216</a>
-  </div>
-  <div class="search-wrap" data-lang="zh" data-index-url="./assets/search-index.json" data-contrib="https://github.com/junpengxx/leica-m-community/blob/main/CONTRIBUTING.md">
-    <div class="search-box">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-      <input id="siteSearch" type="search" placeholder="搜索资料：坏点、脱膜、固件、快门数…" aria-label="站内搜索" autocomplete="off">
-    </div>
-    <div class="search-results" id="searchResults"></div>
-    <div class="chips">
-      <button class="chip" type="button" data-q="坏点">坏点</button>
-      <button class="chip" type="button" data-q="脱膜">脱膜</button>
-      <button class="chip" type="button" data-q="固件">固件下载</button>
-      <button class="chip" type="button" data-q="快门数">快门数</button>
-    </div>
+    <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/releases/tag/firmware">下载原厂固件</a>
   </div>
 </header>
 
@@ -236,67 +201,22 @@ if(document.body.classList.contains('intro-in'))
 img.style.filter='blur('+(blurMax+p*blurMax)+'px) brightness('+(0.45-p*0.10)+')';}
 window.addEventListener('scroll',onScroll,{passive:true});})();
 </script>
-<noscript><style>.hero .badge,.hero h1,.hero .sub,.hero .cta,.hero .search-wrap,section,.final{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.hero .badge,.hero h1,.hero .sub,.hero .cta,section,.final{opacity:1!important;transform:none!important}</style></noscript>
 <script>
 (function(){
-var REPO='https://github.com/junpengxx/leica-m-community';
-var wrap=document.querySelector('.search-wrap');if(!wrap)return;
-var lang=wrap.dataset.lang,input=document.getElementById('siteSearch'),
-    box=document.getElementById('searchResults'),
-    select=document.getElementById('modelFilter'),typeSelect=document.getElementById('typeFilter'),
+var contrib='https://github.com/junpengxx/leica-m-community/blob/main/CONTRIBUTING.md';
+var select=document.getElementById('modelFilter'),
     empty=document.getElementById('filterEmpty');
-var T={
-zh:{loading:'索引加载中…',none:'没有找到相关页面，换个关键词试试。',
- failed:'搜索索引加载失败（本地以 file:// 打开时浏览器会拦截读取）。请通过网站地址访问，或',github:'去 GitHub 搜索',
- collecting:'该机型的资料正在征集中——欢迎投稿、纠错与作者认领收录，<a href="{c}">参与方式</a>。',
- noFeatured:'该机型暂无精选收录，先看上方机型入口与分类内容；资料征集中，欢迎<a href="{c}">投稿</a>。'},
-en:{loading:'Loading index…',none:'No matching pages — try another keyword.',
- failed:'Search index failed to load (browsers block it when opened via file://). Visit via the website address, or',github:'search on GitHub',
- collecting:'Material for this model is being collected — contributions, corrections and author claims welcome: <a href="{c}">how to contribute</a>.',
- noFeatured:'No featured projects for this model yet — see the model entries and categories above; material wanted, <a href="{c}">contribute</a>.'},
-es:{loading:'Cargando índice…',none:'Sin resultados: prueba otra palabra clave.',
- failed:'No se pudo cargar el índice de búsqueda (el navegador lo bloquea al abrir con file://). Entra desde la dirección web, o',github:'busca en GitHub',
- collecting:'El material de este modelo se está recopilando: contribuciones, correcciones y reclamaciones de autoría bienvenidas: <a href="{c}">cómo contribuir</a>.',
- noFeatured:'Aún no hay destacados para este modelo: mira las entradas por modelo y las categorías; se busca material, <a href="{c}">contribuye</a>.'}
-}[lang];
-var index=null,indexFailed=false;
-fetch(wrap.dataset.indexUrl).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
- .then(function(d){index=d;if(input.value.trim())render();})
- .catch(function(){indexFailed=true;if(input.value.trim())render();});
-function model(){return select?select.value:'all';}
-function typeF(){return typeSelect?typeSelect.value:'all';}
-function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-function matches(e,q){var hay=(e.title+' '+e.path).toLowerCase();
- return q.toLowerCase().split(/\s+/).filter(Boolean).every(function(t){return hay.indexOf(t)!==-1;});}
-function render(){var q=input.value.trim();
- if(!q){box.className='search-results';box.innerHTML='';return;}
- if(indexFailed){box.innerHTML='<div class="search-note">'+T.failed+' <a href="https://github.com/search?q='
-   +encodeURIComponent('repo:junpengxx/leica-m-community '+q)+'&type=code" target="_blank" rel="noopener">'+T.github+'</a></div>';
-  box.className='search-results open';return;}
- if(!index){box.innerHTML='<div class="search-note">'+T.loading+'</div>';box.className='search-results open';return;}
- var m=model(),ty=typeF();
- var hits=index.filter(function(e){return e.lang===lang&&(m==='all'||e.model===m||e.model==='all')&&(ty==='all'||e.type===ty)&&matches(e,q);}).slice(0,12);
- box.innerHTML=hits.length?hits.map(function(e){
-   var url=REPO+'/blob/main/'+e.path.split('/').map(encodeURIComponent).join('/');
-   return '<a href="'+url+'"><span class="r-title">'+esc(e.title)+'</span><div class="r-meta"><span class="r-tag">'
-     +esc(e.model.toUpperCase())+(e.type?' · '+esc(e.type):'')+'</span> · '+esc(e.path)+'</div></a>';}).join('')
-  :'<div class="search-note">'+T.none+'</div>';
- box.className='search-results open';}
-input.addEventListener('input',render);
-input.addEventListener('focus',render);
-document.addEventListener('click',function(ev){if(!wrap.contains(ev.target))box.className='search-results';});
-document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
- input.value=c.dataset.q;input.focus();render();});});
-function applyFilter(){var m=model(),visibleFeatured=0;
+var T={collecting:'该机型的资料正在征集中——欢迎投稿、纠错与作者认领收录，<a href="{c}">参与方式</a>。',
+ noFeatured:'该机型暂无精选收录，先看上方机型入口与分类内容；资料征集中，欢迎<a href="{c}">投稿</a>。'};
+function applyFilter(){var m=select?select.value:'all',visibleFeatured=0;
  document.querySelectorAll('.card.filterable').forEach(function(card){
   var show=(m==='all'||card.dataset.model===m||card.dataset.model==='all');
   card.hidden=!show;
   if(show&&card.closest('#featured'))visibleFeatured++;});
  if(empty){if(visibleFeatured===0&&m!=='all'){empty.hidden=false;
-   empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',wrap.dataset.contrib);}
-  else empty.hidden=true;}
- if(input.value.trim())render();}
-if(typeSelect)typeSelect.addEventListener('change',function(){if(input.value.trim())render();});
+   empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',contrib);}
+  else empty.hidden=true;}}
 if(select){var p=new URLSearchParams(location.search).get('model');
  if(p&&['all','m8','m9','m240','m10','m11'].indexOf(p)!==-1)select.value=p;
  select.addEventListener('change',applyFilter);applyFilter();}
