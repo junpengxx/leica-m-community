@@ -1,9 +1,4 @@
+<!-- redirect -->
 # rangefinder M8 research sources
 
-| Author | @yaakovgamliel |
-|---|---|
-| Repository | https://github.com/yaakovgamliel/rangefinder |
-| License | GPL-2.0 |
-| Models | M8 and other M film cameras |
-
-Research sources for the Leica M8 and other M film cameras. Unmaintained since 2020; listed as-is for reference.
+This page has moved：[rangefinder M8 research sources](../04-research/rangefinder.md)

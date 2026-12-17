@@ -50,9 +50,9 @@ A few rules:
 ## Contributing a tool / community firmware
 
 Each tool and each firmware gets its own page; templates are in the
-respective directories: `02-community-firmware/template-community-firmware.md`
-and `03-repair-tools/template-repair-tool.md` (Chinese templates:
-`02-社区固件/模板-社区固件页.md`, `03-修复工具/模板-修复工具页.md`).
+respective directories: `01-firmware/template-community-firmware.md`
+and `02-tools-repair/template-repair-tool.md` (Chinese templates:
+`01-固件/模板-社区固件页.md`, `02-工具与修复/模板-修复工具页.md`).
 When contributing, please provide everything: author, original release link,
 version, supported models/systems, usage steps, sample images, known issues.
 
