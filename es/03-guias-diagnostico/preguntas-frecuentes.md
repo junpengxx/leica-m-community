@@ -16,7 +16,7 @@ repositorio no ha confirmado: no las des por seguras.
 
 **¿Cuál es el firmware más reciente?**
 Hecho: el 1.216 (2017-11-29), para la M9 / M9-P / M-E; no hay una
-versión oficial posterior. Descargas y tabla completa de versiones:
+versión oficial posterior. Descargas y versiones de firmware de la M9:
 [01-firmware](../01-firmware/firmware-oficial.md).
 
 **¿Dónde descargo el firmware?**

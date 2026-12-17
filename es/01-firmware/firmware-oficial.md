@@ -2,13 +2,13 @@
 
 # 01 · Descargas de firmware
 
-> Modelo：跨机型 ｜ Tipo：Firmware ｜ Etiquetas：oficial
+> Modelo: Todos los modelos ｜ Tipo：Firmware ｜ Etiquetas：oficial
 
 [Volver al inicio](../README.md) | Palabras clave: descarga de firmware, 1.216, 1.210, 1.202, M Monochrom, 1.022, actualización, upd, upm
 
 ## Empieza aquí
 
-- La versión más reciente es la **1.216** (2017-11-29), para la M9 / M9-P / M-E.
+- La versión más reciente de la M9 es la **1.216** (2017-11-29), para la M9 / M9-P / M-E.
 - La M Monochrom (CCD original) usa un firmware aparte, última versión
   **1.022** (2017-11-29), con archivos .upm no intercambiables con los .upd
   de la M9; ver «Firmware de la M Monochrom» más abajo.
@@ -23,11 +23,11 @@
 
 > **Los archivos de firmware están archivados en este repositorio** (Releases,
 > archivos originales obtenidos de leica-camera.com el 2026-12-11):
-> [1.216](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_216.upd) · [1.210](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_210.upd) · [1.202](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_202.upd) · [1.196](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_196.upd) · [MM 1.022](https://github.com/junpengxx/leica-m-community/releases/download/firmware/Mm-1_022.upm) · [M8 2.024](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_024.upd) · [M8 2.014](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_014.upd).
+> [M9 1.216](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_216.upd) · [M9 1.210](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_210.upd) · [M9 1.202](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_202.upd) · [M9 1.196](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m9-1_196.upd) · [MM 1.022](https://github.com/junpengxx/leica-m-community/releases/download/firmware/Mm-1_022.upm) · [M8 2.024](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_024.upd) · [M8 2.014](https://github.com/junpengxx/leica-m-community/releases/download/firmware/m8-2_014.upd).
 > Firmware © Leica; archivo comunitario, se retirará si lo solicita el titular.
 > Comprueba el SHA-256 de la tabla tras descargar.
 
-## Tabla completa de versiones
+## Versiones de firmware de la M9
 
 | Versión | Fecha | Qué cambió (en una línea) | Archivo |
 |---|---|---|---|
