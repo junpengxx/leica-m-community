@@ -47,6 +47,7 @@ original project — go there and star it to support the author.
 | <a id="m11-firmware-notes"></a>[m11-firmware-notes](m11-firmware-notes.md) | @matnetik | M11 firmware reverse engineering | .FW container, integrity checks, JPEG color pipeline tables and rebuild tooling; no firmware binaries, modified flashing risks bricking/warranty (MIT) |
 | <a id="msetter"></a>[msetter](msetter.md) | @timoarnall | M11 profile setup tool | Big-screen user profiles exported as settings.lcse; back up before importing (MIT) |
 | <a id="m11-shutter-count"></a>[M11ShutterCount](m11-shutter-count.md) | @halftruths | M11 shutter counter | USB-C read-only shutter and usage counters; limited author-tested scope (MIT) |
+| <a id="leica-m11-ev-lock"></a>[leica-m11-ev-lock](leica-m11-ev-lock.md) | @diversario | M11 AE-lock patch research | M11-D exposure-lock timing analysis and patch record; 🔴 modified-firmware high risk, not recommended for ordinary users (MIT) |
 
 ## Sibling model M8 (methods worth borrowing)
 

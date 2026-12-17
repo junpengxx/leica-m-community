@@ -48,6 +48,7 @@ autor.
 | <a id="m11-firmware-notes"></a>[m11-firmware-notes](m11-firmware-notes.md) | @matnetik | Ingeniería inversa de firmware M11 | Contenedor .FW, integridad, tablas de color JPEG y reconstrucción; sin binarios, flashear modificado arriesga cámara y garantía (MIT) |
 | <a id="msetter"></a>[msetter](msetter.md) | @timoarnall | Herramienta de perfiles M11 | Perfiles en pantalla grande exportados como settings.lcse; copia de seguridad antes de importar (MIT) |
 | <a id="m11-shutter-count"></a>[M11ShutterCount](m11-shutter-count.md) | @halftruths | Contador de disparos M11 | USB-C de solo lectura, disparos y uso; alcance probado limitado (MIT) |
+| <a id="leica-m11-ev-lock"></a>[leica-m11-ev-lock](leica-m11-ev-lock.md) | @diversario | Investigación parche bloqueo AE M11 | Análisis de temporización del bloqueo de exposición M11-D y registro del parche; 🔴 riesgo alto, no recomendado a usuarios normales (MIT) |
 
 ## Modelo hermano M8 (métodos que vale la pena tomar prestados)
 

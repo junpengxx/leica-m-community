@@ -108,6 +108,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [Firmware oficial M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-firmware/README.md) | [firmware M9] [firmware MM] [firmware M8] | El M9 más reciente es 1.216; siete archivos de firmware archivados, descarga directa | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab, firmware con aspecto de película](02-firmware-comunitario/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | Color de película directo en cámara, B/N y color | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | [Firmware Leica M9 Pro Max](02-firmware-comunitario/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, píxeles calientes en cámara, WB | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
+| [leica-m9-film, filtros de película](02-firmware-comunitario/leica-m9-film.md) | [firmware M9] | Filtros externos sobre Pro Max, solo enlace, licencia sin confirmar | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
 | [LeicaM8-mod, aspectos de película](06-investigacion/leicam8-mod.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware, parches DNG de 14 bits](06-investigacion/leica-m8-firmware.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh, parches integrados](06-investigacion/m8-firmware-refresh.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -149,6 +150,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [leica-m10-shutter-counter](06-investigacion/leica-m10-shutter-counter.md) | [herramienta M10] | Contador por Wi-Fi de solo lectura, sin acciones Live View | @diogodh | [GitHub](https://github.com/diogodh/leica-m10-shutter-counter) |
 | [leica-m240-shutter-counter](06-investigacion/leica-m240-shutter-counter.md) | [herramienta M240] | Contador USB de solo lectura, sin prueba en hardware | @diogodh | [GitHub](https://github.com/diogodh/leica-m240-shutter-counter) |
 | [m11-firmware-notes](06-investigacion/m11-firmware-notes.md) | [investigación M11] | Ingeniería inversa de firmware, sin binarios | @matnetik | [GitHub](https://github.com/matnetik/m11-firmware-notes) |
+| [leica-m11-ev-lock](06-investigacion/leica-m11-ev-lock.md) | [investigación M11] | Parche bloqueo AE M11-D, 🔴 riesgo alto, no recomendado | @diversario | [GitHub](https://github.com/diversario/leica-m11-ev-lock) |
 | [msetter](06-investigacion/msetter.md) | [herramienta M11] | Perfiles en pantalla grande; copia antes de importar | @timoarnall | [GitHub](https://github.com/timoarnall/msetter) |
 | [M11ShutterCount](06-investigacion/m11-shutter-count.md) | [herramienta M11] | Contadores USB-C de solo lectura | @halftruths | [GitHub](https://github.com/halftruths/M11ShutterCount) |
 | [leica-m8-atelier](06-investigacion/leica-m8-atelier.md) | [firmware M8] | Preajustes de película + estadísticas; solo enlace | @Metalheadache | [GitHub](https://github.com/Metalheadache/leica-m8-atelier) |
@@ -180,7 +182,8 @@ Obras y autores recogidos en este archivo:
 - Modelo hermano M8: @lukebaze, @gasdevmco, @WarsawYing, @botrx555, @BlackCursive
 - Investigación M10: @Issue421 (leica-m10-toolkit), @diogodh (contador)
 - Herramientas M240: @diogodh (contador)
-- Investigación y herramientas M11: @matnetik (ingeniería inversa), @timoarnall (msetter), @halftruths (contador)
+- Investigación y herramientas M11: @matnetik (ingeniería inversa), @timoarnall (msetter), @halftruths (contador), @diversario (parche bloqueo AE)
+- Firmware filtros de película M9 leica-m9-film: @ZexinLiu725
 - Integración de firmware M8: @Metalheadache (leica-m8-atelier)
 - Herramientas de conexión y corrección: proyecto gphoto (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
 - Autores de referencia: La Vida Leica (códigos de objetivos), yukosteel (plantilla de codificación 6-bit), foolbirdcn (hilo M9 de Chiphell), ChromaSoft (perfil de cámara M9), 8 Camera (desmontaje y corrosión)

@@ -47,6 +47,7 @@
 | <a id="m11-firmware-notes"></a>[m11-firmware-notes](m11-firmware-notes.md) | @matnetik | M11 固件逆向 | .FW 容器、完整性校验、JPEG 色彩管线表与重打包工具；不含固件二进制，改版刷机有变砖/保修风险（MIT） |
 | <a id="msetter"></a>[msetter](msetter.md) | @timoarnall | M11 配置工具 | 大屏配置用户预设并导出 settings.lcse；导入前备份原配置（MIT） |
 | <a id="m11-shutter-count"></a>[M11ShutterCount](m11-shutter-count.md) | @halftruths | M11 快门计数工具 | USB-C 只读快门与使用计数；作者实测范围有限（MIT） |
+| <a id="leica-m11-ev-lock"></a>[leica-m11-ev-lock](leica-m11-ev-lock.md) | @diversario | M11 AE 锁定补丁研究 | M11-D 曝光锁定时序分析+补丁记录；🔴 改版固件强风险、不推荐普通用户尝试（MIT） |
 
 ## 姊妹机型 M8（方法可借鉴）
 

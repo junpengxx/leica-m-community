@@ -24,6 +24,12 @@
     "model": "m9"
   },
   {
+    "title": "leica-m9-film film-filter firmware [M9 firmware]",
+    "path": "en/02-community-firmware/leica-m9-film.md",
+    "lang": "en",
+    "model": "m9"
+  },
+  {
     "title": "(Firmware name)",
     "path": "en/02-community-firmware/template-community-firmware.md",
     "lang": "en",
@@ -294,6 +300,12 @@
     "model": "m10"
   },
   {
+    "title": "leica-m11-ev-lock [M11 research]",
+    "path": "en/06-research/leica-m11-ev-lock.md",
+    "lang": "en",
+    "model": "m11"
+  },
+  {
     "title": "leica-m240-shutter-counter [M240 tool]",
     "path": "en/06-research/leica-m240-shutter-counter.md",
     "lang": "en",
@@ -482,6 +494,12 @@
   {
     "title": "02 · Firmware comunitario (aspecto de película y otros firmware modificados)",
     "path": "es/02-firmware-comunitario/README.md",
+    "lang": "es",
+    "model": "m9"
+  },
+  {
+    "title": "leica-m9-film, firmware con filtros de película [firmware M9]",
+    "path": "es/02-firmware-comunitario/leica-m9-film.md",
     "lang": "es",
     "model": "m9"
   },
@@ -756,6 +774,12 @@
     "model": "m10"
   },
   {
+    "title": "leica-m11-ev-lock [investigación M11]",
+    "path": "es/06-investigacion/leica-m11-ev-lock.md",
+    "lang": "es",
+    "model": "m11"
+  },
+  {
     "title": "leica-m240-shutter-counter [herramienta M240]",
     "path": "es/06-investigacion/leica-m240-shutter-counter.md",
     "lang": "es",
@@ -944,6 +968,12 @@
   {
     "title": "02 · 社区固件（胶片滤镜等改版固件）",
     "path": "02-社区固件/README.md",
+    "lang": "zh",
+    "model": "m9"
+  },
+  {
+    "title": "leica-m9-film 胶片滤镜固件 [M9 固件]",
+    "path": "02-社区固件/leica-m9-film.md",
     "lang": "zh",
     "model": "m9"
   },
@@ -1216,6 +1246,12 @@
     "path": "06-研究工具/leica-m10-toolkit.md",
     "lang": "zh",
     "model": "m10"
+  },
+  {
+    "title": "leica-m11-ev-lock [M11 研究]",
+    "path": "06-研究工具/leica-m11-ev-lock.md",
+    "lang": "zh",
+    "model": "m11"
   },
   {
     "title": "leica-m240-shutter-counter [M240 工具]",

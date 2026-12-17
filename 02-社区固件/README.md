@@ -25,6 +25,7 @@
 |---|---|---|---|---|
 | [Leica-M-FilmLab 胶片风格固件](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
 | ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、白平衡偏移、机内坏点屏蔽、每张修复热点、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
+| [leica-m9-film 胶片滤镜固件](leica-m9-film.md) | @ZexinLiu725 | 基于 Pro Max 的外置胶片滤镜（GR 正/负片、Kodak 5207/TX400/UM400），滤镜放 SD 卡 FILM 文件夹 | https://github.com/ZexinLiu725/leica-m9-film | 只介绍+链接，不镜像固件；原仓库未说明许可、未见源码，待作者确认 |
 
 ## 想投稿你的固件？
 
