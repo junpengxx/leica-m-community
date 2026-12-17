@@ -83,7 +83,7 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 
 ### Firmware
 
-- [Firmware con aspecto de película Leica-M-FilmLab](01-firmware/Leica-M-FilmLab.md) · 跨机型
+- [Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]](01-firmware/Leica-M-FilmLab.md) · 跨机型
 - [Firmware mejorado Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) · M9
 - [01 · Descargas de firmware](01-firmware/firmware-oficial.md) · 跨机型
 - [leica-m8-atelier firmware M8](01-firmware/leica-m8-atelier.md) · M8
@@ -109,38 +109,38 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 - [M9 USB-Tethertool, herramienta de conexión herramienta M9](02-herramientas-reparacion/m9-usb-tethertool.md) · M9
 - [msetter herramienta M11](02-herramientas-reparacion/msetter.md) · M11
 - [(Nombre de la herramienta)](02-herramientas-reparacion/plantilla-herramienta.md) · 跨机型
-- [Reparación de defectos en cámara: dos métodos](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · 跨机型
-- [Tabla de defectos en la tarjeta + firmware mejorado (método 2)](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) · 跨机型
+- [Reparación de defectos en cámara M9: dos métodos](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · 跨机型
+- [Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) · 跨机型
 - [uncoded, corrección de metadatos de objetivo herramienta M9](02-herramientas-reparacion/uncoded.md) · M9
 
 ### Guías y diagnóstico
 
-- [Pasos para actualizar el firmware](03-guias-diagnostico/actualizar-firmware.md) · 跨机型
+- [Pasos para actualizar el firmware de la M9 / M Monochrom](03-guias-diagnostico/actualizar-firmware.md) · 跨机型
 - [Adaptadores y objetivos de terceros](03-guias-diagnostico/adaptadores-objetivos-terceros.md) · 跨机型
-- [Almacenamiento prolongado y humedad](03-guias-diagnostico/almacenamiento-humedad.md) · 跨机型
-- [Banda magenta en la foto: ¿qué hacer?](03-guias-diagnostico/banda-magenta.md) · 跨机型
-- [Batería y cargador](03-guias-diagnostico/bateria-cargador.md) · 跨机型
-- [Borde rojo y dominante en gran angular](03-guias-diagnostico/borde-rojo.md) · 跨机型
+- [Familia M9: almacenamiento prolongado y humedad](03-guias-diagnostico/almacenamiento-humedad.md) · 跨机型
+- [M9: banda magenta en la foto, ¿qué hacer?](03-guias-diagnostico/banda-magenta.md) · 跨机型
+- [Familia M9: batería y cargador](03-guias-diagnostico/bateria-cargador.md) · 跨机型
+- [M9 / M9-P / M-E: borde rojo y dominante en gran angular](03-guias-diagnostico/borde-rojo.md) · 跨机型
 - [Comparativa de los cinco modelos CCD: M9 / M9-P / M-E / M Monochrom / M8](03-guias-diagnostico/comparativa-cinco-modelos-ccd.md) · 跨机型
-- [Lista de comprobación de segunda mano](03-guias-diagnostico/comprar-de-segunda-mano.md) · 跨机型
-- [Comprobación de enfoque del telémetro (parche)](03-guias-diagnostico/comprobar-telemetro.md) · 跨机型
-- [Cómo consultar el contador de disparos](03-guias-diagnostico/contador-disparos.md) · 跨机型
-- [Comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · 跨机型
-- [Detección de objetivo y codificación 6-bit](03-guias-diagnostico/deteccion-objetivo-6bit.md) · 跨机型
-- [Errores comunes: primeras comprobaciones](03-guias-diagnostico/errores-comunes.md) · 跨机型
+- [Familia M9: lista de comprobación de segunda mano](03-guias-diagnostico/comprar-de-segunda-mano.md) · 跨机型
+- [Familia M9: comprobación de enfoque del telémetro (parche)](03-guias-diagnostico/comprobar-telemetro.md) · 跨机型
+- [Cómo consultar el contador de disparos de la familia M9](03-guias-diagnostico/contador-disparos.md) · 跨机型
+- [Familia M9: comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · 跨机型
+- [Familia M9: detección de objetivo y codificación 6-bit](03-guias-diagnostico/deteccion-objetivo-6bit.md) · 跨机型
+- [Familia M9: errores comunes, primeras comprobaciones](03-guias-diagnostico/errores-comunes.md) · 跨机型
 - [Exposición y medición en la M9](03-guias-diagnostico/exposicion-medicion.md) · M9
 - [M Monochrom (CCD original): qué la hace distinta](03-guias-diagnostico/guia-m-monochrom.md) · M9
-- [Ruido a ISO alto y rango utilizable](03-guias-diagnostico/iso-alto-ruido.md) · 跨机型
-- [Limpieza del sensor](03-guias-diagnostico/limpieza-sensor.md) · 跨机型
+- [M9: ruido a ISO alto y rango utilizable](03-guias-diagnostico/iso-alto-ruido.md) · 跨机型
+- [Familia M9: limpieza del sensor](03-guias-diagnostico/limpieza-sensor.md) · 跨机型
 - [M8 o M9: cuál elegir](03-guias-diagnostico/m8-o-m9.md) · 跨机型
 - [M9 / M9-P / M-E: cuál elegir](03-guias-diagnostico/m9-m9p-me.md) · M9
 - [Menú de servicio (M240 / M10 / M11): mirar, no tocar guía común](03-guias-diagnostico/menu-servicio.md) · 跨机型
 - [Consulta de número de serie (cuerpo y objetivo)](03-guias-diagnostico/numero-de-serie.md) · 跨机型
-- [08 · Preguntas frecuentes](03-guias-diagnostico/preguntas-frecuentes.md) · 跨机型
-- [Canales de reparación y cómo enviar la cámara](03-guias-diagnostico/reparacion-servicio.md) · 跨机型
-- [Revelado DNG para principiantes](03-guias-diagnostico/revelado-dng.md) · 跨机型
+- [08 · Preguntas frecuentes de la M9](03-guias-diagnostico/preguntas-frecuentes.md) · 跨机型
+- [Familia M9: canales de reparación y cómo enviar la cámara](03-guias-diagnostico/reparacion-servicio.md) · 跨机型
+- [Revelado DNG de la M9 para principiantes](03-guias-diagnostico/revelado-dng.md) · 跨机型
 - [Tabla completa de códigos 6-bit](03-guias-diagnostico/tabla-completa-codigos-6bit.md) · 跨机型
-- [Elegir una tarjeta SD](03-guias-diagnostico/tarjetas-sd.md) · 跨机型
+- [Elegir una tarjeta SD para la familia M9](03-guias-diagnostico/tarjetas-sd.md) · 跨机型
 
 ### Investigación e ingeniería inversa
 

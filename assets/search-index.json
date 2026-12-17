@@ -1,6 +1,6 @@
 [
   {
-    "title": "Leica-M-FilmLab Film-Look Firmware",
+    "title": "Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]",
     "path": "en/01-firmware/Leica-M-FilmLab.md",
     "lang": "en",
     "model": "m9",
@@ -91,7 +91,7 @@
     "type": "tools"
   },
   {
-    "title": "Defect table on the card + enhanced firmware (method 2)",
+    "title": "M9 defect table on the card + enhanced firmware (method 2)",
     "path": "en/02-tools-repair/card-defect-table-enhanced-firmware.md",
     "lang": "en",
     "model": "m9",
@@ -112,7 +112,7 @@
     "type": "tools"
   },
   {
-    "title": "In-camera defect repair: two methods",
+    "title": "M9 in-camera defect repair: two methods",
     "path": "en/02-tools-repair/in-camera-defect-repair.md",
     "lang": "en",
     "model": "m9",
@@ -203,31 +203,31 @@
     "type": "guides"
   },
   {
-    "title": "Battery and Charger",
+    "title": "M9 family battery and charger",
     "path": "en/03-guides-troubleshooting/battery-charger.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "CCD Corrosion Check",
+    "title": "M9 family CCD corrosion check",
     "path": "en/03-guides-troubleshooting/ccd-corrosion.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Common errors: first checks",
+    "title": "M9 family common errors: first checks",
     "path": "en/03-guides-troubleshooting/common-errors.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "DNG processing basics",
+    "title": "M9 DNG processing basics",
     "path": "en/03-guides-troubleshooting/dng-processing.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -238,14 +238,14 @@
     "type": "guides"
   },
   {
-    "title": "08 · Frequently Asked Questions",
+    "title": "08 · M9 frequently asked questions",
     "path": "en/03-guides-troubleshooting/faq.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Firmware Update Steps",
+    "title": "M9 / M Monochrom firmware update steps",
     "path": "en/03-guides-troubleshooting/firmware-update.md",
     "lang": "en",
     "model": "m9",
@@ -266,7 +266,7 @@
     "type": "guides"
   },
   {
-    "title": "High ISO noise and usable range",
+    "title": "M9 high ISO noise and usable range",
     "path": "en/03-guides-troubleshooting/high-iso-noise.md",
     "lang": "en",
     "model": "m9",
@@ -280,10 +280,10 @@
     "type": "guides"
   },
   {
-    "title": "Lens Detection and 6-bit Coding",
+    "title": "M9 family lens detection and 6-bit coding",
     "path": "en/03-guides-troubleshooting/lens-detection-6bit.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -308,45 +308,45 @@
     "type": "guides"
   },
   {
-    "title": "Magenta band in the frame: what to do?",
+    "title": "M9 magenta band in the frame: what to do?",
     "path": "en/03-guides-troubleshooting/magenta-band.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Rangefinder (Patch) Focus Check",
+    "title": "M9 family rangefinder (patch) focus check",
     "path": "en/03-guides-troubleshooting/rangefinder-check.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Red edge and wide-angle colour shift",
+    "title": "M9 / M9-P / M-E red edge and wide-angle colour shift",
     "path": "en/03-guides-troubleshooting/red-edge.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Repair channels and how to send a camera in",
+    "title": "M9 family repair channels and how to send a camera in",
     "path": "en/03-guides-troubleshooting/repair-service.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Choosing an SD Card",
+    "title": "Choosing an SD card for the M9 family",
     "path": "en/03-guides-troubleshooting/sd-cards.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Sensor Cleaning",
+    "title": "M9 family sensor cleaning",
     "path": "en/03-guides-troubleshooting/sensor-cleaning.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -364,24 +364,24 @@
     "type": "guides"
   },
   {
-    "title": "How to Check the Shutter Count",
+    "title": "How to check the M9 family shutter count",
     "path": "en/03-guides-troubleshooting/shutter-count.md",
     "lang": "en",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Long-term storage and humidity",
+    "title": "M9 family long-term storage and humidity",
     "path": "en/03-guides-troubleshooting/storage-humidity.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Used-buying checklist",
+    "title": "M9 family used-buying checklist",
     "path": "en/03-guides-troubleshooting/used-buying-checklist.md",
     "lang": "en",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -553,7 +553,7 @@
     "type": "other"
   },
   {
-    "title": "Firmware con aspecto de película Leica-M-FilmLab",
+    "title": "Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]",
     "path": "es/01-firmware/Leica-M-FilmLab.md",
     "lang": "es",
     "model": "m9",
@@ -728,14 +728,14 @@
     "type": "tools"
   },
   {
-    "title": "Reparación de defectos en cámara: dos métodos",
+    "title": "Reparación de defectos en cámara M9: dos métodos",
     "path": "es/02-herramientas-reparacion/reparacion-defectos-en-camara.md",
     "lang": "es",
     "model": "m9",
     "type": "tools"
   },
   {
-    "title": "Tabla de defectos en la tarjeta + firmware mejorado (método 2)",
+    "title": "Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)",
     "path": "es/02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md",
     "lang": "es",
     "model": "m9",
@@ -756,7 +756,7 @@
     "type": "guides"
   },
   {
-    "title": "Pasos para actualizar el firmware",
+    "title": "Pasos para actualizar el firmware de la M9 / M Monochrom",
     "path": "es/03-guias-diagnostico/actualizar-firmware.md",
     "lang": "es",
     "model": "m9",
@@ -770,28 +770,28 @@
     "type": "guides"
   },
   {
-    "title": "Almacenamiento prolongado y humedad",
+    "title": "Familia M9: almacenamiento prolongado y humedad",
     "path": "es/03-guias-diagnostico/almacenamiento-humedad.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Banda magenta en la foto: ¿qué hacer?",
+    "title": "M9: banda magenta en la foto, ¿qué hacer?",
     "path": "es/03-guias-diagnostico/banda-magenta.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Batería y cargador",
+    "title": "Familia M9: batería y cargador",
     "path": "es/03-guias-diagnostico/bateria-cargador.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Borde rojo y dominante en gran angular",
+    "title": "M9 / M9-P / M-E: borde rojo y dominante en gran angular",
     "path": "es/03-guias-diagnostico/borde-rojo.md",
     "lang": "es",
     "model": "m9",
@@ -805,42 +805,42 @@
     "type": "guides"
   },
   {
-    "title": "Lista de comprobación de segunda mano",
+    "title": "Familia M9: lista de comprobación de segunda mano",
     "path": "es/03-guias-diagnostico/comprar-de-segunda-mano.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Comprobación de enfoque del telémetro (parche)",
+    "title": "Familia M9: comprobación de enfoque del telémetro (parche)",
     "path": "es/03-guias-diagnostico/comprobar-telemetro.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Cómo consultar el contador de disparos",
+    "title": "Cómo consultar el contador de disparos de la familia M9",
     "path": "es/03-guias-diagnostico/contador-disparos.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Comprobación de corrosión del CCD",
+    "title": "Familia M9: comprobación de corrosión del CCD",
     "path": "es/03-guias-diagnostico/corrosion-ccd.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Detección de objetivo y codificación 6-bit",
+    "title": "Familia M9: detección de objetivo y codificación 6-bit",
     "path": "es/03-guias-diagnostico/deteccion-objetivo-6bit.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Errores comunes: primeras comprobaciones",
+    "title": "Familia M9: errores comunes, primeras comprobaciones",
     "path": "es/03-guias-diagnostico/errores-comunes.md",
     "lang": "es",
     "model": "m9",
@@ -861,17 +861,17 @@
     "type": "guides"
   },
   {
-    "title": "Ruido a ISO alto y rango utilizable",
+    "title": "M9: ruido a ISO alto y rango utilizable",
     "path": "es/03-guias-diagnostico/iso-alto-ruido.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Limpieza del sensor",
+    "title": "Familia M9: limpieza del sensor",
     "path": "es/03-guias-diagnostico/limpieza-sensor.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -903,24 +903,24 @@
     "type": "guides"
   },
   {
-    "title": "08 · Preguntas frecuentes",
+    "title": "08 · Preguntas frecuentes de la M9",
     "path": "es/03-guias-diagnostico/preguntas-frecuentes.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Canales de reparación y cómo enviar la cámara",
+    "title": "Familia M9: canales de reparación y cómo enviar la cámara",
     "path": "es/03-guias-diagnostico/reparacion-servicio.md",
     "lang": "es",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "Revelado DNG para principiantes",
+    "title": "Revelado DNG de la M9 para principiantes",
     "path": "es/03-guias-diagnostico/revelado-dng.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -931,10 +931,10 @@
     "type": "guides"
   },
   {
-    "title": "Elegir una tarjeta SD",
+    "title": "Elegir una tarjeta SD para la familia M9",
     "path": "es/03-guias-diagnostico/tarjetas-sd.md",
     "lang": "es",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -1106,7 +1106,7 @@
     "type": "guides"
   },
   {
-    "title": "Leica-M-FilmLab 胶片风格固件",
+    "title": "Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]",
     "path": "01-固件/Leica-M-FilmLab-胶片固件.md",
     "lang": "zh",
     "model": "m9",
@@ -1281,14 +1281,14 @@
     "type": "tools"
   },
   {
-    "title": "卡上坏点表 + 增强固件（方法二）",
+    "title": "M9 卡上坏点表 + 增强固件（方法二）",
     "path": "02-工具与修复/卡上坏点表增强固件.md",
     "lang": "zh",
     "model": "m9",
     "type": "tools"
   },
   {
-    "title": "机内坏点修复：两种方法",
+    "title": "M9 机内坏点修复：两种方法",
     "path": "02-工具与修复/机内坏点修复两种方法.md",
     "lang": "zh",
     "model": "m9",
@@ -1302,17 +1302,17 @@
     "type": "tools"
   },
   {
-    "title": "CCD 脱膜自查",
+    "title": "M9 家族 CCD 脱膜自查",
     "path": "03-指南与自查/CCD脱膜自查.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "DNG 后期入门",
+    "title": "M9 DNG 后期入门",
     "path": "03-指南与自查/DNG后期入门.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -1344,31 +1344,31 @@
     "type": "guides"
   },
   {
-    "title": "SD 卡怎么选",
+    "title": "M9 家族 SD 卡怎么选",
     "path": "03-指南与自查/SD卡怎么选.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "二手验机清单",
+    "title": "M9 家族二手验机清单",
     "path": "03-指南与自查/二手验机清单.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "五机型总对比：M9 / M9-P / M-E / M Monochrom / M8",
+    "title": "CCD 五机型总对比：M9 / M9-P / M-E / M Monochrom / M8",
     "path": "03-指南与自查/五机型总对比.md",
     "lang": "zh",
     "model": "all",
     "type": "guides"
   },
   {
-    "title": "传感器清洁",
+    "title": "M9 家族传感器清洁",
     "path": "03-指南与自查/传感器清洁.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -1379,28 +1379,28 @@
     "type": "guides"
   },
   {
-    "title": "固件升级步骤",
+    "title": "M9 / M Monochrom 固件升级步骤",
     "path": "03-指南与自查/固件升级步骤.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "常见报错自查",
+    "title": "M9 家族常见报错自查",
     "path": "03-指南与自查/常见报错自查.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "08 · 常见问题",
+    "title": "08 · M9 常见问题",
     "path": "03-指南与自查/常见问题.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "快门数怎么看（工程模式如何进入）",
+    "title": "M9 家族快门数怎么看（工程模式如何进入）",
     "path": "03-指南与自查/快门数怎么看.md",
     "lang": "zh",
     "model": "m9",
@@ -1421,31 +1421,31 @@
     "type": "guides"
   },
   {
-    "title": "画面出现洋红色色带怎么办？",
+    "title": "M9 画面出现洋红色色带怎么办？",
     "path": "03-指南与自查/洋红色色带.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "电池与充电器",
+    "title": "M9 家族电池与充电器",
     "path": "03-指南与自查/电池与充电器.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "红移与广角偏色",
+    "title": "M9 / M9-P / M-E 红移与广角偏色",
     "path": "03-指南与自查/红移与广角偏色.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "维修渠道与送修流程",
+    "title": "M9 家族维修渠道与送修流程",
     "path": "03-指南与自查/维修渠道与送修流程.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -1456,10 +1456,10 @@
     "type": "guides"
   },
   {
-    "title": "镜头识别与 6-bit 编码",
+    "title": "M9 家族镜头识别与 6-bit 编码",
     "path": "03-指南与自查/镜头识别与6bit编码.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
@@ -1470,21 +1470,21 @@
     "type": "guides"
   },
   {
-    "title": "长期存放与防潮",
+    "title": "M9 家族长期存放与防潮",
     "path": "03-指南与自查/长期存放与防潮.md",
     "lang": "zh",
-    "model": "all",
+    "model": "m9",
     "type": "guides"
   },
   {
-    "title": "高 ISO 噪点与可用范围",
+    "title": "M9 高 ISO 噪点与可用范围",
     "path": "03-指南与自查/高ISO噪点与可用范围.md",
     "lang": "zh",
     "model": "m9",
     "type": "guides"
   },
   {
-    "title": "黄斑对焦自查",
+    "title": "M9 家族黄斑对焦自查",
     "path": "03-指南与自查/黄斑对焦自查.md",
     "lang": "zh",
     "model": "m9",

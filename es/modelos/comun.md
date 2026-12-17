@@ -10,13 +10,11 @@ Modelos incluidos: cámaras M digitales en general (manda el rango de modelos in
 
 | Tema | Entrada |
 |---|---|
-| Detección de objetivo y codificación 6-bit | [Detección de objetivo y codificación 6-bit](../03-guias-diagnostico/deteccion-objetivo-6bit.md) · [Tabla completa de códigos 6-bit](../03-guias-diagnostico/tabla-completa-codigos-6bit.md) · [Adaptadores y objetivos de terceros](../03-guias-diagnostico/adaptadores-objetivos-terceros.md) |
-| Enfoque del telémetro | [Comprobación de enfoque del telémetro (parche)](../03-guias-diagnostico/comprobar-telemetro.md) |
+| Tabla de códigos 6-bit y adaptadores | [Tabla completa de códigos 6-bit](../03-guias-diagnostico/tabla-completa-codigos-6bit.md) · [Adaptadores y objetivos de terceros](../03-guias-diagnostico/adaptadores-objetivos-terceros.md) |
 | Números de serie | [Consulta de número de serie (cuerpo y objetivo)](../03-guias-diagnostico/numero-de-serie.md) |
-| Limpieza del sensor | [Limpieza del sensor](../03-guias-diagnostico/limpieza-sensor.md) |
-| Compra y servicio | [Lista de comprobación de segunda mano](../03-guias-diagnostico/comprar-de-segunda-mano.md) · [Canales de reparación y cómo enviar la cámara](../03-guias-diagnostico/reparacion-servicio.md) |
-| Menú de servicio | [Menú de servicio: mirar, no tocar (M240/M10/M11)](../03-guias-diagnostico/menu-servicio.md) |
-| Uso general | [Elegir una tarjeta SD](../03-guias-diagnostico/tarjetas-sd.md) · [Revelado DNG para principiantes](../03-guias-diagnostico/revelado-dng.md) · [Almacenamiento prolongado y humedad](../03-guias-diagnostico/almacenamiento-humedad.md) |
+| Menú de servicio (M240 / M10 / M11) | [Menú de servicio: mirar, no tocar (M240/M10/M11)](../03-guias-diagnostico/menu-servicio.md) |
+
+Lo siguiente es solo para la familia M9 y no se aplica a otros modelos; ver la [página M9](M9.md): [Familia M9: detección de objetivo y codificación 6-bit](../03-guias-diagnostico/deteccion-objetivo-6bit.md), [Familia M9: comprobación de enfoque del telémetro (parche)](../03-guias-diagnostico/comprobar-telemetro.md), [Familia M9: limpieza del sensor](../03-guias-diagnostico/limpieza-sensor.md), [Familia M9: lista de comprobación de segunda mano](../03-guias-diagnostico/comprar-de-segunda-mano.md), [Elegir una tarjeta SD para la familia M9](../03-guias-diagnostico/tarjetas-sd.md).
 
 ## Estado de la cobertura
 

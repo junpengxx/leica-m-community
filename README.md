@@ -54,7 +54,7 @@
 
 </details>
 
-**常用问题快捷入口：** [坏点怎么办](02-工具与修复/机内坏点修复两种方法.md) · [CCD 脱膜自查](03-指南与自查/CCD脱膜自查.md) · [固件下载](01-固件/官方固件下载.md) · [快门数怎么看](03-指南与自查/快门数怎么看.md)
+**常用问题快捷入口：** [坏点怎么办](02-工具与修复/机内坏点修复两种方法.md) · [M9 家族 CCD 脱膜自查](03-指南与自查/CCD脱膜自查.md) · [固件下载](01-固件/官方固件下载.md) · [M9 家族快门数怎么看](03-指南与自查/快门数怎么看.md)
 
 ## 目录
 
@@ -73,28 +73,28 @@
 
 <table>
 <tr><th>分类</th><th>名称</th><th>简短描述</th></tr>
-<tr><td rowspan="5" valign="middle">选购与验机</td><td><a href="03-指南与自查/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
+<tr><td rowspan="5" valign="middle">选购与验机</td><td><a href="03-指南与自查/二手验机清单.md">M9 家族二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
 <tr><td><a href="03-指南与自查/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>三机区别对比，买哪台</td></tr>
 <tr><td><a href="03-指南与自查/M8与M9怎么选.md">M8 与 M9 怎么选</a></td><td>裁切/滤镜/脱膜三项核心区别</td></tr>
-<tr><td><a href="03-指南与自查/五机型总对比.md">五机型总对比</a></td><td>M9/M9-P/M-E/MM/M8 五台 CCD 并列对比与共通技术</td></tr>
+<tr><td><a href="03-指南与自查/五机型总对比.md">CCD 五机型总对比</a></td><td>M9/M9-P/M-E/MM/M8 五台 CCD 并列对比与共通技术</td></tr>
 <tr><td><a href="03-指南与自查/编号查询.md">机身与镜头编号查询</a></td><td>输编号查年份型号，6 个站点</td></tr>
-<tr><td rowspan="9" valign="middle">使用指南</td><td><a href="03-指南与自查/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
-<tr><td><a href="03-指南与自查/SD卡怎么选.md">SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
-<tr><td><a href="03-指南与自查/电池与充电器.md">电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
-<tr><td><a href="03-指南与自查/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
-<tr><td><a href="03-指南与自查/传感器清洁.md">传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
+<tr><td rowspan="9" valign="middle">使用指南</td><td><a href="03-指南与自查/固件升级步骤.md">M9 / M Monochrom 固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
+<tr><td><a href="03-指南与自查/SD卡怎么选.md">M9 家族 SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
+<tr><td><a href="03-指南与自查/电池与充电器.md">M9 家族电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
+<tr><td><a href="03-指南与自查/镜头识别与6bit编码.md">M9 家族镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
+<tr><td><a href="03-指南与自查/传感器清洁.md">M9 家族传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
 <tr><td><a href="03-指南与自查/曝光与测光.md">曝光与测光</a></td><td>中央重点测光，白加黑减</td></tr>
 <tr><td><a href="03-指南与自查/M-Monochrom使用要点.md">M Monochrom 使用要点</a></td><td>无拜耳阵列，黑白滤镜，高光保命</td></tr>
 <tr><td><a href="03-指南与自查/镜头转接与副厂镜头.md">镜头转接与副厂镜头</a></td><td>LTM 转接环、副厂编码与联动</td></tr>
-<tr><td><a href="03-指南与自查/长期存放与防潮.md">长期存放与防潮</a></td><td>电池取出，湿度 40–50%</td></tr>
-<tr><td rowspan="8" valign="middle">故障自查</td><td><a href="02-工具与修复/机内坏点修复两种方法.md">坏点和灰尘怎么办？</a></td><td>板载法+卡载法强力去除，画面不再有黑点、白点、彩点</td></tr>
-<tr><td><a href="03-指南与自查/洋红色色带.md">洋红色色带怎么办？</a></td><td>多半是传感器问题，判断方法与原理</td></tr>
-<tr><td><a href="03-指南与自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
-<tr><td><a href="03-指南与自查/快门数怎么看.md">快门数怎么看</a></td><td>隐藏菜单看拍摄张数</td></tr>
-<tr><td><a href="03-指南与自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>无穷远和近距各验一次</td></tr>
-<tr><td><a href="03-指南与自查/红移与广角偏色.md">红移与广角偏色</a></td><td>边缘发红的原因和救法</td></tr>
-<tr><td><a href="03-指南与自查/常见报错自查.md">常见报错自查</a></td><td>SD 卡/快门/死机先查什么</td></tr>
-<tr><td><a href="03-指南与自查/维修渠道与送修流程.md">维修渠道与送修流程</a></td><td>官方不换 CCD，第三方换盖板</td></tr>
+<tr><td><a href="03-指南与自查/长期存放与防潮.md">M9 家族长期存放与防潮</a></td><td>电池取出，湿度 40–50%</td></tr>
+<tr><td rowspan="8" valign="middle">故障自查</td><td><a href="02-工具与修复/机内坏点修复两种方法.md">M9 坏点和灰尘怎么办？</a></td><td>板载法+卡载法强力去除，画面不再有黑点、白点、彩点</td></tr>
+<tr><td><a href="03-指南与自查/洋红色色带.md">M9 洋红色色带怎么办？</a></td><td>多半是传感器问题，判断方法与原理</td></tr>
+<tr><td><a href="03-指南与自查/CCD脱膜自查.md">M9 家族 CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
+<tr><td><a href="03-指南与自查/快门数怎么看.md">M9 家族快门数怎么看</a></td><td>隐藏菜单看拍摄张数</td></tr>
+<tr><td><a href="03-指南与自查/黄斑对焦自查.md">M9 家族黄斑对焦自查</a></td><td>无穷远和近距各验一次</td></tr>
+<tr><td><a href="03-指南与自查/红移与广角偏色.md">M9 / M9-P / M-E 红移与广角偏色</a></td><td>边缘发红的原因和救法</td></tr>
+<tr><td><a href="03-指南与自查/常见报错自查.md">M9 家族常见报错自查</a></td><td>SD 卡/快门/死机先查什么</td></tr>
+<tr><td><a href="03-指南与自查/维修渠道与送修流程.md">M9 家族维修渠道与送修流程</a></td><td>官方不换 CCD，第三方换盖板</td></tr>
 <tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="05-资料与链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>说明书、论坛、维修资源汇总</td></tr>
 <tr><td><a href="03-指南与自查/常见问题.md">常见问题</a></td><td>新手最常问的都在这</td></tr>
 </table>
@@ -106,7 +106,7 @@
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
 | [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件/官方固件下载.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| [Leica-M-FilmLab 胶片风格固件](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，只链接不镜像、无许可待确认 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
 | [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |

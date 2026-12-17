@@ -73,7 +73,7 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 
 <table>
 <tr><th>Category</th><th>Name</th><th>Description</th></tr>
-<tr><td rowspan="5" valign="middle">Buying &amp; Checking</td><td><a href="03-guides-troubleshooting/used-buying-checklist.md">Used-buying checklist</a></td><td>Check item by item before buying; corrosion, shutter and rangefinder are musts</td></tr>
+<tr><td rowspan="5" valign="middle">Buying &amp; Checking</td><td><a href="03-guides-troubleshooting/used-buying-checklist.md">M9 family used-buying checklist</a></td><td>Check item by item before buying; corrosion, shutter and rangefinder are musts</td></tr>
 <tr><td><a href="03-guides-troubleshooting/m9-m9p-me.md">M9 vs M9-P vs M-E</a></td><td>How the three bodies differ, and which to buy</td></tr>
 <tr><td><a href="03-guides-troubleshooting/m8-vs-m9.md">M8 or M9: which to choose</a></td><td>Crop, filters and corrosion: the three key differences</td></tr>
 <tr><td><a href="03-guides-troubleshooting/five-ccd-models-compared.md">Five CCD models compared</a></td><td>M9/M9-P/M-E/MM/M8 side by side, shared CCD technology</td></tr>
@@ -86,14 +86,14 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 <tr><td><a href="03-guides-troubleshooting/exposure-metering.md">Exposure and metering</a></td><td>Centre-weighted metering; bright add, dark subtract</td></tr>
 <tr><td><a href="03-guides-troubleshooting/m-monochrom-guide.md">M Monochrom guide</a></td><td>No Bayer array, B&amp;W filters, protect highlights</td></tr>
 <tr><td><a href="03-guides-troubleshooting/lens-adapters-third-party.md">Lens adapters and third-party lenses</a></td><td>LTM rings, third-party coding and coupling</td></tr>
-<tr><td><a href="03-guides-troubleshooting/storage-humidity.md">Long-term storage and humidity</a></td><td>Battery out, humidity 40–50%</td></tr>
+<tr><td><a href="03-guides-troubleshooting/storage-humidity.md">M9 family long-term storage and humidity</a></td><td>Battery out, humidity 40–50%</td></tr>
 <tr><td rowspan="8" valign="middle">Troubleshooting</td><td><a href="02-tools-repair/in-camera-defect-repair.md">Bad pixels and dust: what to do?</a></td><td>On-board + card methods remove black, white and coloured spots for good</td></tr>
 <tr><td><a href="03-guides-troubleshooting/magenta-band.md">Magenta band: what to do?</a></td><td>Usually a sensor issue; how to tell and why</td></tr>
 <tr><td><a href="03-guides-troubleshooting/ccd-corrosion.md">CCD cover-glass corrosion check</a></td><td>Shoot a white wall stopped down and judge for yourself</td></tr>
 <tr><td><a href="03-guides-troubleshooting/shutter-count.md">Checking the shutter count</a></td><td>See the shot count in the hidden menu</td></tr>
 <tr><td><a href="03-guides-troubleshooting/rangefinder-check.md">Rangefinder patch check</a></td><td>Check at infinity and at close distance</td></tr>
-<tr><td><a href="03-guides-troubleshooting/red-edge.md">Red edge and wide-angle colour shift</a></td><td>Why edges turn red, and how to fix it</td></tr>
-<tr><td><a href="03-guides-troubleshooting/common-errors.md">Common errors: first checks</a></td><td>SD card, shutter or freeze: what to check first</td></tr>
+<tr><td><a href="03-guides-troubleshooting/red-edge.md">M9 / M9-P / M-E red edge and wide-angle colour shift</a></td><td>Why edges turn red, and how to fix it</td></tr>
+<tr><td><a href="03-guides-troubleshooting/common-errors.md">M9 family common errors: first checks</a></td><td>SD card, shutter or freeze: what to check first</td></tr>
 <tr><td><a href="03-guides-troubleshooting/repair-service.md">Repair channels and process</a></td><td>No official CCD swaps; third-party cover glass</td></tr>
 <tr><td rowspan="2" valign="middle">Links &amp; FAQ</td><td><a href="05-links/README.md">Links (manuals / forums / repairs)</a></td><td>Manuals, forums and repair resources in one place</td></tr>
 <tr><td><a href="03-guides-troubleshooting/faq.md">FAQ</a></td><td>The questions every new owner asks</td></tr>

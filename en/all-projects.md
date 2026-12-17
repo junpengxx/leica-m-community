@@ -81,7 +81,7 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
 ### Firmware
 
-- [Leica-M-FilmLab Film-Look Firmware](01-firmware/Leica-M-FilmLab.md) · 跨机型
+- [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](01-firmware/Leica-M-FilmLab.md) · 跨机型
 - [Leica M9 Pro Max enhanced firmware](01-firmware/Leica-M9-Pro-Max.md) · M9
 - [leica-m8-atelier M8 firmware](01-firmware/leica-m8-atelier.md) · M8
 - [leica-m8-firmware M8 firmware](01-firmware/leica-m8-firmware.md) · M8
@@ -95,10 +95,10 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
 - [⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool](02-tools-repair/M9-defect-repair-tool.md) · M9
 - [M9 Hot-Pixel / Bad-Line Repair Tool](02-tools-repair/M9-hot-pixel-repair.md) · M9
-- [Defect table on the card + enhanced firmware (method 2)](02-tools-repair/card-defect-table-enhanced-firmware.md) · 跨机型
+- [M9 defect table on the card + enhanced firmware (method 2)](02-tools-repair/card-defect-table-enhanced-firmware.md) · 跨机型
 - [CornerFix wide-angle colour-shift correction M8/M9 tool](02-tools-repair/cornerfix.md) · 跨机型
 - [FixBadPixels post-processing repair M9 tool](02-tools-repair/fixbadpixels.md) · M9
-- [In-camera defect repair: two methods](02-tools-repair/in-camera-defect-repair.md) · 跨机型
+- [M9 in-camera defect repair: two methods](02-tools-repair/in-camera-defect-repair.md) · 跨机型
 - [leica-m-darkroom M9 Colour Tool](02-tools-repair/leica-m-darkroom.md) · M9
 - [leica-m10-shutter-counter M10 tool](02-tools-repair/leica-m10-shutter-counter.md) · M10
 - [leica-m240-shutter-counter M240 tool](02-tools-repair/leica-m240-shutter-counter.md) · M240
@@ -113,32 +113,32 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
 ### Guides & Troubleshooting
 
-- [Battery and Charger](03-guides-troubleshooting/battery-charger.md) · 跨机型
-- [CCD Corrosion Check](03-guides-troubleshooting/ccd-corrosion.md) · 跨机型
-- [Common errors: first checks](03-guides-troubleshooting/common-errors.md) · 跨机型
-- [DNG processing basics](03-guides-troubleshooting/dng-processing.md) · 跨机型
+- [M9 family battery and charger](03-guides-troubleshooting/battery-charger.md) · 跨机型
+- [M9 family CCD corrosion check](03-guides-troubleshooting/ccd-corrosion.md) · 跨机型
+- [M9 family common errors: first checks](03-guides-troubleshooting/common-errors.md) · 跨机型
+- [M9 DNG processing basics](03-guides-troubleshooting/dng-processing.md) · 跨机型
 - [M9 exposure and metering](03-guides-troubleshooting/exposure-metering.md) · M9
-- [08 · Frequently Asked Questions](03-guides-troubleshooting/faq.md) · 跨机型
-- [Firmware Update Steps](03-guides-troubleshooting/firmware-update.md) · 跨机型
+- [08 · M9 frequently asked questions](03-guides-troubleshooting/faq.md) · 跨机型
+- [M9 / M Monochrom firmware update steps](03-guides-troubleshooting/firmware-update.md) · 跨机型
 - [All five CCD models compared: M9 / M9-P / M-E / M Monochrom / M8](03-guides-troubleshooting/five-ccd-models-compared.md) · 跨机型
 - [Full 6-bit lens code table](03-guides-troubleshooting/full-6bit-code-table.md) · 跨机型
-- [High ISO noise and usable range](03-guides-troubleshooting/high-iso-noise.md) · 跨机型
+- [M9 high ISO noise and usable range](03-guides-troubleshooting/high-iso-noise.md) · 跨机型
 - [Lens adapters and third-party lenses](03-guides-troubleshooting/lens-adapters-third-party.md) · 跨机型
-- [Lens Detection and 6-bit Coding](03-guides-troubleshooting/lens-detection-6bit.md) · 跨机型
+- [M9 family lens detection and 6-bit coding](03-guides-troubleshooting/lens-detection-6bit.md) · 跨机型
 - [M Monochrom (CCD original) — what is different](03-guides-troubleshooting/m-monochrom-guide.md) · M9
 - [M8 or M9: which to choose](03-guides-troubleshooting/m8-vs-m9.md) · 跨机型
 - [M9 vs M9-P vs M-E: which to buy](03-guides-troubleshooting/m9-m9p-me.md) · M9
-- [Magenta band in the frame: what to do?](03-guides-troubleshooting/magenta-band.md) · 跨机型
-- [Rangefinder (Patch) Focus Check](03-guides-troubleshooting/rangefinder-check.md) · 跨机型
-- [Red edge and wide-angle colour shift](03-guides-troubleshooting/red-edge.md) · 跨机型
-- [Repair channels and how to send a camera in](03-guides-troubleshooting/repair-service.md) · 跨机型
-- [Choosing an SD Card](03-guides-troubleshooting/sd-cards.md) · 跨机型
-- [Sensor Cleaning](03-guides-troubleshooting/sensor-cleaning.md) · 跨机型
+- [M9 magenta band in the frame: what to do?](03-guides-troubleshooting/magenta-band.md) · 跨机型
+- [M9 family rangefinder (patch) focus check](03-guides-troubleshooting/rangefinder-check.md) · 跨机型
+- [M9 / M9-P / M-E red edge and wide-angle colour shift](03-guides-troubleshooting/red-edge.md) · 跨机型
+- [M9 family repair channels and how to send a camera in](03-guides-troubleshooting/repair-service.md) · 跨机型
+- [Choosing an SD card for the M9 family](03-guides-troubleshooting/sd-cards.md) · 跨机型
+- [M9 family sensor cleaning](03-guides-troubleshooting/sensor-cleaning.md) · 跨机型
 - [Body and lens serial number lookup](03-guides-troubleshooting/serial-number-lookup.md) · 跨机型
 - [Service menu (M240 / M10 / M11): look, don't touch cross-model guide](03-guides-troubleshooting/service-menu.md) · 跨机型
-- [How to Check the Shutter Count](03-guides-troubleshooting/shutter-count.md) · 跨机型
-- [Long-term storage and humidity](03-guides-troubleshooting/storage-humidity.md) · 跨机型
-- [Used-buying checklist](03-guides-troubleshooting/used-buying-checklist.md) · 跨机型
+- [How to check the M9 family shutter count](03-guides-troubleshooting/shutter-count.md) · 跨机型
+- [M9 family long-term storage and humidity](03-guides-troubleshooting/storage-humidity.md) · 跨机型
+- [M9 family used-buying checklist](03-guides-troubleshooting/used-buying-checklist.md) · 跨机型
 
 ### Research & Reverse Engineering
 

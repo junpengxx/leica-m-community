@@ -54,7 +54,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 
 </details>
 
-**Preguntas frecuentes, acceso rápido:** [Píxeles defectuosos: qué hacer](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · [Comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · [Descarga de firmware](01-firmware/firmware-oficial.md) · [Consultar el contador de disparos](03-guias-diagnostico/contador-disparos.md)
+**Preguntas frecuentes, acceso rápido:** [Píxeles defectuosos: qué hacer](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · [Familia M9: comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · [Descarga de firmware](01-firmware/firmware-oficial.md) · [Consultar el contador de disparos](03-guias-diagnostico/contador-disparos.md)
 
 ## Contenido
 
@@ -73,27 +73,27 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 
 <table>
 <tr><th>Categoría</th><th>Nombre</th><th>Descripción</th></tr>
-<tr><td rowspan="5" valign="middle">Compra y revisión</td><td><a href="03-guias-diagnostico/comprar-de-segunda-mano.md">Lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
+<tr><td rowspan="5" valign="middle">Compra y revisión</td><td><a href="03-guias-diagnostico/comprar-de-segunda-mano.md">Familia M9: lista de comprobación de segunda mano</a></td><td>Revisa punto por punto antes de comprar; corrosión, obturador y telémetro son imprescindibles</td></tr>
 <tr><td><a href="03-guias-diagnostico/m9-m9p-me.md">M9 / M9-P / M-E: cuál elegir</a></td><td>Diferencias entre los tres cuerpos y cuál comprar</td></tr>
 <tr><td><a href="03-guias-diagnostico/m8-o-m9.md">M8 o M9: cuál elegir</a></td><td>Recorte, filtros y corrosión: las tres diferencias clave</td></tr>
 <tr><td><a href="03-guias-diagnostico/comparativa-cinco-modelos-ccd.md">Comparativa de los cinco modelos CCD</a></td><td>M9/M9-P/M-E/MM/M8 en paralelo y tecnología CCD común</td></tr>
 <tr><td><a href="03-guias-diagnostico/numero-de-serie.md">Consulta de número de serie (cuerpo y objetivo)</a></td><td>Introduce el número de serie para ver año y modelo; 6 sitios de consulta</td></tr>
-<tr><td rowspan="9" valign="middle">Uso</td><td><a href="03-guias-diagnostico/actualizar-firmware.md">Pasos para actualizar el firmware</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
+<tr><td rowspan="9" valign="middle">Uso</td><td><a href="03-guias-diagnostico/actualizar-firmware.md">Pasos para actualizar el firmware de la M9 / M Monochrom</a></td><td>Paso a paso hasta 1.216, sin bloquear la cámara</td></tr>
 <tr><td><a href="03-guias-diagnostico/tarjetas-sd.md">Elegir tarjeta SD</a></td><td>Solo SDHC, 32 GB o menos</td></tr>
-<tr><td><a href="03-guias-diagnostico/bateria-cargador.md">Batería y cargador</a></td><td>Batería BP-SCL1, cargador 14470</td></tr>
-<tr><td><a href="03-guias-diagnostico/deteccion-objetivo-6bit.md">Detección de objetivo y codificación 6-bit</a></td><td>Elige el modelo a mano en objetivos antiguos; evita borde rojo y viñeteo</td></tr>
-<tr><td><a href="03-guias-diagnostico/limpieza-sensor.md">Limpieza del sensor</a></td><td>Del soplador a la limpieza húmeda; precauciones con sensores corroídos</td></tr>
+<tr><td><a href="03-guias-diagnostico/bateria-cargador.md">Familia M9: batería y cargador</a></td><td>Batería BP-SCL1, cargador 14470</td></tr>
+<tr><td><a href="03-guias-diagnostico/deteccion-objetivo-6bit.md">Familia M9: detección de objetivo y codificación 6-bit</a></td><td>Elige el modelo a mano en objetivos antiguos; evita borde rojo y viñeteo</td></tr>
+<tr><td><a href="03-guias-diagnostico/limpieza-sensor.md">Familia M9: limpieza del sensor</a></td><td>Del soplador a la limpieza húmeda; precauciones con sensores corroídos</td></tr>
 <tr><td><a href="03-guias-diagnostico/exposicion-medicion.md">Exposición y medición</a></td><td>Medición ponderada al centro; claro suma, oscuro resta</td></tr>
 <tr><td><a href="03-guias-diagnostico/guia-m-monochrom.md">Guía de la M Monochrom</a></td><td>Sin matriz Bayer, filtros B/N, protege las altas luces</td></tr>
 <tr><td><a href="03-guias-diagnostico/adaptadores-objetivos-terceros.md">Adaptadores y objetivos de terceros</a></td><td>Anillos LTM, codificación y acoplamiento</td></tr>
 <tr><td><a href="03-guias-diagnostico/almacenamiento-humedad.md">Almacenamiento y humedad</a></td><td>Batería fuera, humedad 40–50 %</td></tr>
 <tr><td rowspan="8" valign="middle">Diagnóstico</td><td><a href="02-herramientas-reparacion/reparacion-defectos-en-camara.md">Píxeles defectuosos y polvo: ¿qué hacer?</a></td><td>Método en placa + en tarjeta: adiós puntos negros, blancos y de color</td></tr>
 <tr><td><a href="03-guias-diagnostico/banda-magenta.md">Banda magenta: ¿qué hacer?</a></td><td>Suele ser el sensor; cómo distinguir y por qué</td></tr>
-<tr><td><a href="03-guias-diagnostico/corrosion-ccd.md">Comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
+<tr><td><a href="03-guias-diagnostico/corrosion-ccd.md">Familia M9: comprobación de corrosión del CCD</a></td><td>Fotografía una pared blanca con diafragma cerrado y juzga tú mismo</td></tr>
 <tr><td><a href="03-guias-diagnostico/contador-disparos.md">Consultar el contador de disparos</a></td><td>Consulta el número de disparos en el menú oculto</td></tr>
 <tr><td><a href="03-guias-diagnostico/comprobar-telemetro.md">Comprobación del parche telemétrico</a></td><td>Comprueba a infinito y de cerca</td></tr>
-<tr><td><a href="03-guias-diagnostico/borde-rojo.md">Borde rojo y dominante en gran angular</a></td><td>Por qué los bordes se vuelven rojos y cómo corregirlo</td></tr>
-<tr><td><a href="03-guias-diagnostico/errores-comunes.md">Errores comunes: primeras comprobaciones</a></td><td>Tarjeta SD, obturador o bloqueo: qué revisar primero</td></tr>
+<tr><td><a href="03-guias-diagnostico/borde-rojo.md">M9 / M9-P / M-E: borde rojo y dominante en gran angular</a></td><td>Por qué los bordes se vuelven rojos y cómo corregirlo</td></tr>
+<tr><td><a href="03-guias-diagnostico/errores-comunes.md">Familia M9: errores comunes, primeras comprobaciones</a></td><td>Tarjeta SD, obturador o bloqueo: qué revisar primero</td></tr>
 <tr><td><a href="03-guias-diagnostico/reparacion-servicio.md">Canales y proceso de reparación</a></td><td>Sin cambio oficial de CCD; cristal por terceros</td></tr>
 <tr><td rowspan="2" valign="middle">Enlaces y preguntas</td><td><a href="05-enlaces/README.md">Enlaces (manuales / foros / reparaciones)</a></td><td>Manuales, foros y recursos de reparación reunidos</td></tr>
 <tr><td><a href="03-guias-diagnostico/preguntas-frecuentes.md">Preguntas frecuentes</a></td><td>Las preguntas más frecuentes de los nuevos usuarios</td></tr>
