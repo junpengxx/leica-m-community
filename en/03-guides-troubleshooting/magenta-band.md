@@ -1,6 +1,6 @@
-# Magenta band in the frame: what to do?
+# M9 magenta band in the frame: what to do?
 
-> Model：跨机型 ｜ Type：Guides & Troubleshooting
+> Model： M9 ｜ Type：Guides & Troubleshooting
 
 A straight magenta/purple band on even surfaces (white wall, sky) is usually a sensor issue, not the lens.
 

@@ -50,7 +50,7 @@ shift. It never touches the camera; low risk.
 
 ## Related projects
 
-- [Red edge and wide-angle colour shift](../03-guides-troubleshooting/red-edge.md): understand the effect and the checking order first, then finish with this tool
+- [M9 / M9-P / M-E red edge and wide-angle colour shift](../03-guides-troubleshooting/red-edge.md): understand the effect and the checking order first, then finish with this tool
 - [Lens detection and 6-bit coding](../03-guides-troubleshooting/lens-detection-6bit.md): the right in-camera profile fixes half the shift before post
 
 ## Copyright

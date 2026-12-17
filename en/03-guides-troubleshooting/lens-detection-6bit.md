@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/镜头识别与6bit编码.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/deteccion-objetivo-6bit.md">🇪🇸 Español</a></p>
 
-# Lens Detection and 6-bit Coding
+# M9 family lens detection and 6-bit coding
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 
@@ -126,7 +126,7 @@ whether to use one on the M9 is personal preference.
 - When buying a used modern lens, check the coding paint is intact;
   flaking paint can cause misidentification.
 - Newer firmware recognises newer lenses (see the version table in
-  [Firmware Update Steps](firmware-update.md)). If a new coded lens is
+  [M9 / M Monochrom firmware update steps](firmware-update.md)). If a new coded lens is
   not recognised on Auto, suspect old firmware first.
 
 ## Common misconceptions

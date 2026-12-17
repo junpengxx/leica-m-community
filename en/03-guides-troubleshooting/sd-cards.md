@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/SD卡怎么选.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/tarjetas-sd.md">🇪🇸 Español</a></p>
 
-# Choosing an SD Card
+# Choosing an SD card for the M9 family
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 
@@ -117,7 +117,7 @@ important again.
 - Buy from reputable sellers: counterfeit cards with fake capacity and
   speed are a common cause of "photos won't save".
 - The card used for a firmware update must also meet the limits above
-  (see [Firmware Update Steps](firmware-update.md)).
+  (see [M9 / M Monochrom firmware update steps](firmware-update.md)).
 
 ## Common misconceptions
 

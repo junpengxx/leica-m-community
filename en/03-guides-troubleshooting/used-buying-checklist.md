@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/二手验机清单.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/comprar-de-segunda-mano.md">🇪🇸 Español</a></p>
 
-# Used-buying checklist
+# M9 family used-buying checklist
 
-> Model：跨机型 ｜ Type：Guides & Troubleshooting
+> Model： M9 family ｜ Type：Guides & Troubleshooting
 
 [Back to home](../README.md) | Keywords: used Leica M9, buying check, CCD corrosion, shutter count, rangefinder, hot pixels
 

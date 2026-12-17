@@ -6,10 +6,10 @@
 |---|---|---|
 | [⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool](M9-defect-repair-tool.md) | M9 | Tools & Repair |
 | [M9 Hot-Pixel / Bad-Line Repair Tool](M9-hot-pixel-repair.md) | M9 | Tools & Repair |
-| [Defect table on the card + enhanced firmware (method 2)](card-defect-table-enhanced-firmware.md) | 跨机型 | Tools & Repair |
+| [M9 defect table on the card + enhanced firmware (method 2)](card-defect-table-enhanced-firmware.md) | 跨机型 | Tools & Repair |
 | [CornerFix wide-angle colour-shift correction M8/M9 tool](cornerfix.md) | 跨机型 | Tools & Repair |
 | [FixBadPixels post-processing repair M9 tool](fixbadpixels.md) | M9 | Tools & Repair |
-| [In-camera defect repair: two methods](in-camera-defect-repair.md) | 跨机型 | Tools & Repair |
+| [M9 in-camera defect repair: two methods](in-camera-defect-repair.md) | 跨机型 | Tools & Repair |
 | [leica-m-darkroom M9 Colour Tool](leica-m-darkroom.md) | M9 | Tools & Repair |
 | [leica-m10-shutter-counter M10 tool](leica-m10-shutter-counter.md) | M10 | Tools & Repair |
 | [leica-m240-shutter-counter M240 tool](leica-m240-shutter-counter.md) | M240 | Tools & Repair |

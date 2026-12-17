@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/固件升级步骤.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/actualizar-firmware.md">🇪🇸 Español</a></p>
 
-# Firmware Update Steps
+# M9 / M Monochrom firmware update steps
 
-> Model：跨机型 ｜ Type：Guides & Troubleshooting
+> Model： M9 / M Monochrom ｜ Type：Guides & Troubleshooting
 
 [Back to home](../README.md) | [Firmware downloads](../01-firmware/official-firmware.md)
 Keywords: firmware update, flashing, upd, 1.216
@@ -29,7 +29,7 @@ Main changes in recent versions (official release notes):
 
 | Version | Main changes |
 | --- | --- |
-| 1.174 / 1.176 / 1.196 | Successive SD card compatibility fixes (see [Choosing an SD Card](sd-cards.md)); 1.196 also improved power management, switching the camera off automatically if an old battery is unstable |
+| 1.174 / 1.176 / 1.196 | Successive SD card compatibility fixes (see [Choosing an SD card for the M9 family](sd-cards.md)); 1.196 also improved power management, switching the camera off automatically if an old battery is unstable |
 | 1.202 | Lens detection for the Summarit-M 35/50/75/90mm f/2.4 |
 | 1.210 | Lens detection for the Summaron-M 28mm f/5.6 |
 | 1.216 | Lens detection for the Thambar-M 90mm f/2.2 and Noctilux-M 75mm f/1.25 ASPH. |
@@ -49,11 +49,11 @@ sensor (community experience).
 
 ## Before you start
 
-- **A fully charged battery** (see [Battery and Charger](battery-charger.md)).
+- **A fully charged battery** (see [M9 family battery and charger](battery-charger.md)).
   Leica's instructions only say the camera shows a warning if charge is
   insufficient (no threshold is published); if you see that warning, stop
   and charge fully first. Old batteries can misreport their charge.
-- An SD/SDHC card (32 GB maximum, see [Choosing an SD Card](sd-cards.md)).
+- An SD/SDHC card (32 GB maximum, see [Choosing an SD card for the M9 family](sd-cards.md)).
   Copy off any important photos first — the card gets formatted in the
   camera before the update.
 - A card reader and a computer.

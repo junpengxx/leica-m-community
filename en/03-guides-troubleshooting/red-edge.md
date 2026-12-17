@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/红移与广角偏色.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/borde-rojo.md">🇪🇸 Español</a></p>
 
-# Red edge and wide-angle colour shift
+# M9 / M9-P / M-E red edge and wide-angle colour shift
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting ｜ Tags：colour
 

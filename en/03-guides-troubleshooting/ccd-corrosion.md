@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/CCD脱膜自查.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/corrosion-ccd.md">🇪🇸 Español</a></p>
 
-# CCD Corrosion Check
+# M9 family CCD corrosion check
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 

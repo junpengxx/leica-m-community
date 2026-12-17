@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/电池与充电器.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/bateria-cargador.md">🇪🇸 Español</a></p>
 
-# Battery and Charger
+# M9 family battery and charger
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 
@@ -120,7 +120,7 @@ camera unattended for a year (deep discharge).
   long shoot; the camera warns on low charge (Leica publishes no
   threshold) — if the warning appears, do not proceed.
 - Sensor cleaning mode needs at least 60% charge (see
-  [Sensor Cleaning](sensor-cleaning.md)).
+  [M9 family sensor cleaning](sensor-cleaning.md)).
 - Slight warmth during charging is normal. If battery or charger is
   too hot to hold, smells, or the battery swells, unplug and stop
   using it.

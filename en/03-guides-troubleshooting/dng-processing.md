@@ -2,9 +2,9 @@
 
 > **This page has been merged into [Exposure and metering](exposure-metering.md) and is no longer updated.** For the M9-specific ISO/DNG traits, see "Usable ISO range and DNG traits" there.
 
-# DNG processing basics
+# M9 DNG processing basics
 
-> Model：跨机型 ｜ Type：Guides & Troubleshooting
+> Model： M9 ｜ Type：Guides & Troubleshooting
 
 [Back to home](../README.md) | Keywords: DNG, Lightroom, Capture One, white balance, CCD colour
 

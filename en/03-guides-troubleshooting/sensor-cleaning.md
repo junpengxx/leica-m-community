@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/传感器清洁.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/limpieza-sensor.md">🇪🇸 Español</a></p>
 
-# Sensor Cleaning
+# M9 family sensor cleaning
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 
@@ -30,7 +30,7 @@ free now (see sources).
 ## First decide: does it need cleaning, and can it be cleaned?
 
 Take a small-aperture sky shot (see
-[CCD Corrosion Check](ccd-corrosion.md)):
+[M9 family CCD corrosion check](ccd-corrosion.md)):
 f/11–f/16 against an even sky or white wall, then zoom in.
 
 - **Dark specks**: dust; can be cleaned.
@@ -55,7 +55,7 @@ skip steps.
 ### Step 0: open the shutter
 
 1. Charge the battery fully (at least 60%; see
-   [Battery and Charger](battery-charger.md)).
+   [M9 family battery and charger](battery-charger.md)).
 2. Go to **MENU → Sensor cleaning**, confirm, and press the shutter
    release; the shutter stays open, exposing the sensor.
 3. Below 40% during cleaning a warning appears, and if the battery
@@ -124,7 +124,7 @@ their instructions, but if a blower suffices there is no need to risk it).
   contact-free cleaning).
 - Blower for loose dust only. Spots are dealt with in post-processing
   or by cover-glass replacement (third-party repairers offer this; see
-  [CCD Corrosion Check](ccd-corrosion.md)).
+  [M9 family CCD corrosion check](ccd-corrosion.md)).
 - Unsure whether it is dust or corrosion? Treat it as corrosion: blow
   only, compare sky shots, and if the spots keep their shape and show
   white halos, stop wiping.

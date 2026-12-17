@@ -1,8 +1,8 @@
 <p align="center"><a href="../../02-工具与修复/机内坏点修复两种方法.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/02-herramientas-reparacion/reparacion-defectos-en-camara.md">🇪🇸 Español</a></p>
 
-# In-camera defect repair: two methods
+# M9 in-camera defect repair: two methods
 
-> Model：跨机型 ｜ Type：Tools & Repair
+> Model： M9 ｜ Type：Tools & Repair
 
 [Back to repair tools list](README.md) | [Back to home](../README.md)
 Keywords: defect repair, hot pixel, dark pixel, bad line, defect table, in-camera masking

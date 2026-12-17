@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/快门数怎么看.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/contador-disparos.md">🇪🇸 Español</a></p>
 
-# How to Check the Shutter Count
+# How to check the M9 family shutter count
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 

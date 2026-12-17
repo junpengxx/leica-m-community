@@ -15,6 +15,6 @@ Inspired by @Dabuliuxiansen (Xiaohongshu).
 
 ## Related projects
 
-- [In-camera defect repair: two methods](in-camera-defect-repair.md)
+- [M9 in-camera defect repair: two methods](in-camera-defect-repair.md)
 - [On-board method: M9 hot pixel and bad-line repair tool](M9-hot-pixel-repair.md)
 - [Card method: defect-table enhanced firmware](card-defect-table-enhanced-firmware.md)

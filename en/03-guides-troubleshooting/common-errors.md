@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/常见报错自查.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/errores-comunes.md">🇪🇸 Español</a></p>
 
-# Common errors: first checks
+# M9 family common errors: first checks
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 

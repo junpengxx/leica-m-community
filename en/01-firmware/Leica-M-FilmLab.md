@@ -1,8 +1,8 @@
 <p align="center"><a href="../../01-固件/Leica-M-FilmLab-胶片固件.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/01-firmware/Leica-M-FilmLab.md">🇪🇸 Español</a></p>
 
-# Leica-M-FilmLab Film-Look Firmware
+# Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]
 
-> Model：跨机型 ｜ Type：Firmware ｜ Tags：colour、community
+> Model： M9 / M Monochrom ｜ Type：Firmware ｜ Tags：colour、community
 
 [Back to community firmware list](README.md) | [Back to home](../README.md)
 Keywords: film simulation, film looks, straight out of camera, black and white, colour, TMax, Tri-X, Portra, Ektar, Gold200

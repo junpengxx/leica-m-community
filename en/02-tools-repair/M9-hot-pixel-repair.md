@@ -8,7 +8,7 @@
 
 [Back to repair tools list](README.md) | [Back to home](../README.md)
 
-> This page details method 1 (fixed table written into the camera). For the other route (card table + enhanced firmware) and the comparison, see the overview: [In-camera defect repair: two methods](in-camera-defect-repair.md).
+> This page details method 1 (fixed table written into the camera). For the other route (card table + enhanced firmware) and the comparison, see the overview: [M9 in-camera defect repair: two methods](in-camera-defect-repair.md).
 
 Keywords: hot pixel repair, bad line, defect table, dark frame, eeprom, in-camera masking
 

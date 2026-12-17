@@ -4,7 +4,7 @@
 
 | Name | Model | Type |
 |---|---|---|
-| [Leica-M-FilmLab Film-Look Firmware](Leica-M-FilmLab.md) | 跨机型 | Firmware |
+| [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](Leica-M-FilmLab.md) | 跨机型 | Firmware |
 | [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | M9 | Firmware |
 | [leica-m8-atelier M8 firmware](leica-m8-atelier.md) | M8 | Firmware |
 | [leica-m8-firmware M8 firmware](leica-m8-firmware.md) | M8 | Firmware |

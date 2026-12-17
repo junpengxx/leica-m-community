@@ -1,6 +1,6 @@
 <p align="center"><a href="../../03-指南与自查/黄斑对焦自查.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/comprobar-telemetro.md">🇪🇸 Español</a></p>
 
-# Rangefinder (Patch) Focus Check
+# M9 family rangefinder (patch) focus check
 
 > Model：跨机型 ｜ Type：Guides & Troubleshooting
 

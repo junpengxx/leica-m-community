@@ -1,8 +1,8 @@
 <p align="center"><a href="../../03-指南与自查/维修渠道与送修流程.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/03-guias-diagnostico/reparacion-servicio.md">🇪🇸 Español</a></p>
 
-# Repair channels and how to send a camera in
+# M9 family repair channels and how to send a camera in
 
-> Model：跨机型 ｜ Type：Guides & Troubleshooting
+> Model： M9 family ｜ Type：Guides & Troubleshooting
 
 [Back to home](../README.md) | Keywords: Leica repair, CCD discontinued, sending in, third-party repair, cover glass
 
