@@ -23,7 +23,7 @@ versión oficial posterior. Descargas y versiones de firmware de la M9:
 Hecho: comprobado el 2026-12-11, la zona oficial de descargas de Leica
 sigue ofreciendo el 1.202 / 1.210 / 1.216; prefiere la web oficial. Los
 enlaces están en [01-firmware](../01-firmware/firmware-oficial.md) y
-[07-enlaces](../05-enlaces/README.md).
+[05-enlaces](../05-enlaces/README.md).
 
 **¿Cómo actualizo?**
 Sigue los [pasos para actualizar el firmware](actualizar-firmware.md);
@@ -47,7 +47,7 @@ oficialmente. No sirve para saber si un sensor fue sustituido; consulta
 la sección de corrosión más abajo y [01-firmware](../01-firmware/firmware-oficial.md).
 
 **¿Hay firmware modificado para color de película directo de cámara?**
-Sí: consulta [02-firmware-comunitario](../01-firmware/README.md):
+Sí: consulta [01-firmware](../01-firmware/README.md):
 firmware con aspecto de película de autores de la comunidad, presentado
 aquí con enlaces a los propios repositorios de los autores. El flasheo
 conlleva riesgo; prepara primero el firmware oficial y confirma los
@@ -84,7 +84,7 @@ descatalogado, que los sensores defectuosos ya no pueden sustituirse, que
 en su lugar hay una oferta de recompra, y que las demás reparaciones aún
 se aceptan por ahora (leído el 2026-12-11). Contacta primero con atención
 al cliente de Leica para confirmar la política vigente; las vías de
-contacto están en [07-enlaces](../05-enlaces/README.md). La sustitución
+contacto están en [05-enlaces](../05-enlaces/README.md). La sustitución
 independiente del cristal protector es la otra vía; pregunta qué cristal
 se monta, si la calibración está incluida y cuánto dura la garantía.
 
@@ -137,7 +137,7 @@ puntos rojos/blancos en posición fija, peores con ISO alto y a veces
 estirados en una línea vertical, apuntan a píxeles/líneas defectuosos. Las
 herramientas son de dos tipos — reparación en posproducción y enmascarado
 en cámara — con distintos niveles de riesgo; consulta
-[03-herramientas-reparacion](../02-herramientas-reparacion/README.md) y la
+[02-herramientas-reparacion](../02-herramientas-reparacion/README.md) y la
 [comprobación de corrosión del CCD](corrosion-ccd.md).
 
 **¿Y si el parche telemétrico está desalineado?**
@@ -164,7 +164,7 @@ Experiencia de la comunidad: dispara DNG+JPEG en trabajos importantes — el
 JPEG para juzgar el aspecto directo, el DNG como archivo maestro — y
 mantén el ISO lo más bajo posible, porque el ruido a ISO alto crece
 rápido. Las herramientas de estilo de color están en
-[06-investigacion](../todos-los-proyectos.md).
+[todos los proyectos](../todos-los-proyectos.md).
 
 **¿Hasta qué ISO se puede llegar?**
 Hecho: el rango especificado es ISO 80–2500, con 160 como valor normal
@@ -227,7 +227,7 @@ Pregunta primero a atención al cliente de Leica: la página oficial dice
 que las reparaciones que no son del sensor aún se aceptan por ahora, y los
 cuerpos corroídos van por la política de recompra; las vías oficiales y
 los directorios de reparadores independientes están en
-[07-enlaces](../05-enlaces/README.md). Este repositorio no recomienda
+[05-enlaces](../05-enlaces/README.md). Este repositorio no recomienda
 talleres concretos; antes de enviar una cámara, confirma piezas,
 calibración, garantía, precio total y plazo.
 

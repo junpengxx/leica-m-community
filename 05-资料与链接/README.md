@@ -13,7 +13,7 @@
 - [徕卡官网下载区（M9 & M9-P 固件/说明书）](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4)：
   官方下载入口，查固件文件和说明书先来这里（2026-12-11 实测仍有
   1.202 / 1.210 / 1.216 固件下载）。本仓的版本对照表见
-  [01-固件下载](../01-固件/官方固件下载.md)。
+  [官方固件下载](../01-固件/官方固件下载.md)。
 - 1.216 官方更新说明（英文 PDF）：
   https://leica-camera.com/sites/default/files/Improvments%20Firmware%20Updates%201_216_1022_en.pdf
   —— 最新版固件改了什么，以这份官方说明为准。

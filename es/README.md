@@ -1,5 +1,7 @@
 <p align="center"><a href="../README.md">🇨🇳 中文</a> | <a href="../en/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
+> 📢 El repositorio se ha reorganizado en cinco secciones (Firmware / Herramientas y reparación / Guías y diagnóstico / Investigación / Recursos y enlaces). Los enlaces antiguos ya no funcionan; entra desde esta página.
+
 <h1 align="center">Archivo comunitario Leica Serie M</h1>
 
 <p align="center">

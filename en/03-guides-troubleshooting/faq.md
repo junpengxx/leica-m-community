@@ -22,7 +22,7 @@ official release. Downloads and the M9 firmware versions:
 **Where do I download firmware?**
 Fact: checked on 2026-12-11, Leica's official downloads area still offers
 1.202 / 1.210 / 1.216; prefer the official site. Links are in
-[01-firmware](../01-firmware/official-firmware.md) and [07-links](../05-links/README.md).
+[01-firmware](../01-firmware/official-firmware.md) and [05-links](../05-links/README.md).
 
 **How do I update?**
 Follow the [firmware update steps](firmware-update.md); it
@@ -45,7 +45,7 @@ confirmed. It cannot tell you whether a sensor was replaced — see the
 corrosion section below and [01-firmware](../01-firmware/official-firmware.md).
 
 **Is there modified firmware for straight-out-of-camera film colour?**
-Yes — see [02-community-firmware](../01-firmware/README.md):
+Yes — see [01-firmware](../01-firmware/README.md):
 film-look firmware by community authors, introduced here with links to
 the authors' own repositories. Flashing carries risk; prepare the
 official firmware first and confirm the author's supported models and
@@ -78,7 +78,7 @@ Fact: Leica's official repair page states this CCD is discontinued,
 defective sensors can no longer be replaced, a trade-in offer applies
 instead, and other repairs are still accepted for now (read 2026-12-11).
 Contact Leica customer care first to confirm current policy — entry
-points are in [07-links](../05-links/README.md). Independent cover-glass
+points are in [05-links](../05-links/README.md). Independent cover-glass
 replacement is the other route; ask what glass is fitted, whether
 calibration is included, and how long the warranty is.
 
@@ -127,7 +127,7 @@ First tell corrosion apart from dead pixels/bad lines: fixed-position
 red/white dots, worse at high ISO, sometimes streaking into a vertical
 line, point to bad pixels/lines. Tools come in two kinds — post-processing
 repair and in-camera masking — with different risk levels; see
-[03-repair-tools](../02-tools-repair/README.md) and the
+[02-tools-repair](../02-tools-repair/README.md) and the
 [CCD corrosion check](ccd-corrosion.md).
 
 **What if the rangefinder patch is misaligned?**
@@ -152,7 +152,7 @@ far more room to fix exposure and colour than JPEG. Community experience:
 shoot DNG+JPEG for important work — JPEG to judge the straight-out look,
 DNG as the master file — and keep ISO as low as you can, as high-ISO
 noise builds up fast. Colour-style tools are in
-[06-research](../all-projects.md).
+[all projects](../all-projects.md).
 
 **How high can ISO go?**
 Fact: the specified range is ISO 80–2500, with 160 the lowest regular
@@ -209,7 +209,7 @@ buying whether that way of shooting suits you; buying checks are in the
 Ask Leica customer care first: the official page says non-sensor repairs
 are still accepted for now, and corroded bodies go through the trade-in
 policy; official entry points and independent-repairer directories are
-in [07-links](../05-links/README.md). This repository does not recommend
+in [05-links](../05-links/README.md). This repository does not recommend
 specific shops; before sending a camera in, confirm parts, calibration,
 warranty, total price and turnaround.
 

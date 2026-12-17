@@ -472,7 +472,7 @@
     "title": "05 · Resources & Links",
     "path": "en/05-links/README.md",
     "lang": "en",
-    "model": "m9",
+    "model": "all",
     "type": "links"
   },
   {
@@ -1025,7 +1025,7 @@
     "title": "05 · Recursos y enlaces",
     "path": "es/05-enlaces/README.md",
     "lang": "es",
-    "model": "m9",
+    "model": "all",
     "type": "links"
   },
   {
@@ -1578,7 +1578,7 @@
     "title": "05 · 资料与链接",
     "path": "05-资料与链接/README.md",
     "lang": "zh",
-    "model": "m9",
+    "model": "all",
     "type": "links"
   },
   {

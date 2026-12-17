@@ -9,6 +9,8 @@
 
 <p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m-community/">junpengxx.github.io/leica-m-community</a></strong></p>
 
+> 📢 仓库结构已更新为五类目录（固件 / 工具与修复 / 指南与自查 / 研究与逆向 / 资料与链接），旧链接已失效，请从本页进入。
+
 <p align="center">
   <img src="assets/banner-v5.png" alt="Leica M Series Community Archive 徕卡 M 系列社区存档 — 数码 M 全系 M8 M9 M240 M10 M11，firmware 固件、hot pixel repair 坏点修复、CCD corrosion 脱膜腐蚀" width="100%">
 </p>

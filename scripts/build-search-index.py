@@ -41,7 +41,7 @@ CROSS_MODEL_HINTS = (
     "长期存放", "storage-humidity", "almacenamiento-humedad",
     "contributing", "声明", "disclaimer", "aviso",
     "常见问题", "faq", "preguntas-frecuentes",
-    "资料链接", "07-links", "07-enlaces",
+    "资料与链接", "05-links", "05-enlaces",
     "cornerfix", "fixbadpixels", "libgphoto2", "uncoded",
     "五机型", "five-ccd", "comparativa-cinco",
     "机型/README", "models/README", "modelos/README",
