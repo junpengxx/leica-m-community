@@ -107,11 +107,27 @@ def model_of(rel: Path, title: str) -> str:
     return "m9"
 
 
+TYPE_DIRS = {
+    "01-固件": "firmware", "01-firmware": "firmware",
+    "02-工具与修复": "tools", "02-tools-repair": "tools", "02-herramientas-reparacion": "tools",
+    "03-指南与自查": "guides", "03-guides-troubleshooting": "guides", "03-guias-diagnostico": "guides",
+    "04-研究与逆向": "research", "04-research": "research", "04-investigacion": "research",
+    "05-资料与链接": "links", "05-links": "links", "05-enlaces": "links",
+}
+
+def type_of(rel: Path) -> str:
+    for part in rel.parts:
+        if part in TYPE_DIRS:
+            return TYPE_DIRS[part]
+    return "guides" if rel.name in ("全项目索引.md", "all-projects.md", "todos-los-proyectos.md") else "other"
+
 def main() -> None:
     entries = []
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)
         if any(part in EXCLUDE_DIRS for part in rel.parts):
+            continue
+        if path.read_text(encoding="utf-8", errors="replace").startswith("<!-- redirect -->"):
             continue
         title = extract_title(path)
         entries.append({
@@ -119,6 +135,7 @@ def main() -> None:
             "path": rel.as_posix(),
             "lang": language_of(rel),
             "model": model_of(rel, title),
+            "type": type_of(rel),
         })
     entries.sort(key=lambda e: (e["lang"], e["path"]))
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
@@ -129,6 +146,7 @@ def main() -> None:
     print(f"wrote {OUTPUT.relative_to(ROOT)}: {len(entries)} entries")
     print("by lang :", dict(Counter(e["lang"] for e in entries)))
     print("by model:", dict(Counter(e["model"] for e in entries)))
+    print("by type :", dict(Counter(e["type"] for e in entries)))
 
 
 if __name__ == "__main__":

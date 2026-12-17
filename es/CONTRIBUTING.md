@@ -55,11 +55,11 @@ Algunas reglas:
 
 Cada herramienta y cada firmware tiene su propia página; las plantillas están
 en los directorios respectivos:
-`02-firmware-comunitario/plantilla-firmware-comunitario.md` y
-`03-herramientas-reparacion/plantilla-herramienta.md` (plantillas en inglés:
-`en/02-community-firmware/template-community-firmware.md`,
-`en/03-repair-tools/template-repair-tool.md`; plantillas en chino:
-`02-社区固件/模板-社区固件页.md`, `03-修复工具/模板-修复工具页.md`).
+`01-firmware/plantilla-firmware-comunitario.md` y
+`02-herramientas-reparacion/plantilla-herramienta.md` (plantillas en inglés:
+`en/01-firmware/template-community-firmware.md`,
+`en/02-tools-repair/template-repair-tool.md`; plantillas en chino:
+`01-固件/模板-社区固件页.md`, `02-工具与修复/模板-修复工具页.md`).
 Al contribuir, aporta todo: autor, enlace a la publicación original,
 versión, modelos/sistemas compatibles, pasos de uso, imágenes de ejemplo,
 problemas conocidos.

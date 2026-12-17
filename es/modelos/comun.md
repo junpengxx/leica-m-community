@@ -10,13 +10,13 @@ Modelos incluidos: cámaras M digitales en general (manda el rango de modelos in
 
 | Tema | Entrada |
 |---|---|
-| Detección de objetivo y codificación 6-bit | [Detección de objetivo y codificación 6-bit](../04-guias/deteccion-objetivo-6bit.md) · [Tabla completa de códigos 6-bit](../04-guias/tabla-completa-codigos-6bit.md) · [Adaptadores y objetivos de terceros](../04-guias/adaptadores-objetivos-terceros.md) |
-| Enfoque del telémetro | [Comprobación de enfoque del telémetro (parche)](../05-diagnostico/comprobar-telemetro.md) |
-| Números de serie | [Consulta de número de serie (cuerpo y objetivo)](../04-guias/numero-de-serie.md) |
-| Limpieza del sensor | [Limpieza del sensor](../04-guias/limpieza-sensor.md) |
-| Compra y servicio | [Lista de comprobación de segunda mano](../04-guias/comprar-de-segunda-mano.md) · [Canales de reparación y cómo enviar la cámara](../04-guias/reparacion-servicio.md) |
-| Menú de servicio | [Menú de servicio: mirar, no tocar (M240/M10/M11)](../04-guias/menu-servicio.md) |
-| Uso general | [Elegir una tarjeta SD](../04-guias/tarjetas-sd.md) · [Revelado DNG para principiantes](../04-guias/revelado-dng.md) · [Almacenamiento prolongado y humedad](../04-guias/almacenamiento-humedad.md) |
+| Detección de objetivo y codificación 6-bit | [Detección de objetivo y codificación 6-bit](../03-guias-diagnostico/deteccion-objetivo-6bit.md) · [Tabla completa de códigos 6-bit](../03-guias-diagnostico/tabla-completa-codigos-6bit.md) · [Adaptadores y objetivos de terceros](../03-guias-diagnostico/adaptadores-objetivos-terceros.md) |
+| Enfoque del telémetro | [Comprobación de enfoque del telémetro (parche)](../03-guias-diagnostico/comprobar-telemetro.md) |
+| Números de serie | [Consulta de número de serie (cuerpo y objetivo)](../03-guias-diagnostico/numero-de-serie.md) |
+| Limpieza del sensor | [Limpieza del sensor](../03-guias-diagnostico/limpieza-sensor.md) |
+| Compra y servicio | [Lista de comprobación de segunda mano](../03-guias-diagnostico/comprar-de-segunda-mano.md) · [Canales de reparación y cómo enviar la cámara](../03-guias-diagnostico/reparacion-servicio.md) |
+| Menú de servicio | [Menú de servicio: mirar, no tocar (M240/M10/M11)](../03-guias-diagnostico/menu-servicio.md) |
+| Uso general | [Elegir una tarjeta SD](../03-guias-diagnostico/tarjetas-sd.md) · [Revelado DNG para principiantes](../03-guias-diagnostico/revelado-dng.md) · [Almacenamiento prolongado y humedad](../03-guias-diagnostico/almacenamiento-humedad.md) |
 
 ## Estado de la cobertura
 

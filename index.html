@@ -91,12 +91,13 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
 </head>
 <body>
 <nav>
-  <a class="brand" href="./"><span class="dot"></span>LEICA M COMMUNITY ARCHIVE</a>
+  <a class="brand" href="."><span class="dot"></span>LEICA M COMMUNITY ARCHIVE</a>
   <div class="links">
     <select class="model-select" id="modelFilter" aria-label="按机型筛选">
       <option value="all">全部机型</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option>
     </select>
-    <a href="./en/">English</a><a href="./es/">Español</a>
+    <select class="model-select" id="typeFilter" aria-label="按类型筛选"><option value="all">全部类型</option><option value="firmware">固件</option><option value="tools">工具与修复</option><option value="guides">指南与自查</option><option value="research">研究与逆向</option><option value="links">资料与链接</option></select>
+    <a href="en">English</a><a href="es">Español</a>
     <a href="https://github.com/junpengxx/leica-m-community">GitHub</a>
   </div>
 </nav>
@@ -157,11 +158,11 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
     <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m-community#固件">
       <span class="tag">FIRMWARE</span><h3>固件</h3>
       <p>官方 1.216 / 1.210 / 1.202 存档直达下载，FilmLab 胶片风格固件。</p></a>
-    <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m-community#工具">
-      <span class="tag">TOOLS</span><h3>工具</h3>
+    <a class="card filterable" data-model="m9" href="https://github.com/junpengxx/leica-m-community#工具与修复">
+      <span class="tag">TOOLS</span><h3>工具与修复</h3>
       <p>亮点坏线修复、联机拍摄、传感器清洁、6-bit 编码与色彩工具。</p></a>
-    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#色彩与研究">
-      <span class="tag">RESEARCH</span><h3>色彩与研究</h3>
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#研究与逆向">
+      <span class="tag">RESEARCH</span><h3>研究与逆向</h3>
       <p>M9 固件完全逆向、电脑上跑原厂固件的模拟器、色彩 LUT。</p></a>
     <a class="card filterable" data-model="m240" href="https://github.com/junpengxx/leica-m-community/blob/main/%E6%9C%BA%E5%9E%8B/M240.md">
       <span class="tag">M240 RESEARCH</span><h3>M240 坏点研究</h3>
@@ -242,7 +243,7 @@ var REPO='https://github.com/junpengxx/leica-m-community';
 var wrap=document.querySelector('.search-wrap');if(!wrap)return;
 var lang=wrap.dataset.lang,input=document.getElementById('siteSearch'),
     box=document.getElementById('searchResults'),
-    select=document.getElementById('modelFilter'),
+    select=document.getElementById('modelFilter'),typeSelect=document.getElementById('typeFilter'),
     empty=document.getElementById('filterEmpty');
 var T={
 zh:{loading:'索引加载中…',none:'没有找到相关页面，换个关键词试试。',
@@ -263,6 +264,7 @@ fetch(wrap.dataset.indexUrl).then(function(r){if(!r.ok)throw new Error(r.status)
  .then(function(d){index=d;if(input.value.trim())render();})
  .catch(function(){indexFailed=true;if(input.value.trim())render();});
 function model(){return select?select.value:'all';}
+function typeF(){return typeSelect?typeSelect.value:'all';}
 function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function matches(e,q){var hay=(e.title+' '+e.path).toLowerCase();
  return q.toLowerCase().split(/\s+/).filter(Boolean).every(function(t){return hay.indexOf(t)!==-1;});}
@@ -272,12 +274,12 @@ function render(){var q=input.value.trim();
    +encodeURIComponent('repo:junpengxx/leica-m-community '+q)+'&type=code" target="_blank" rel="noopener">'+T.github+'</a></div>';
   box.className='search-results open';return;}
  if(!index){box.innerHTML='<div class="search-note">'+T.loading+'</div>';box.className='search-results open';return;}
- var m=model();
- var hits=index.filter(function(e){return e.lang===lang&&(m==='all'||e.model===m||e.model==='all')&&matches(e,q);}).slice(0,12);
+ var m=model(),ty=typeF();
+ var hits=index.filter(function(e){return e.lang===lang&&(m==='all'||e.model===m||e.model==='all')&&(ty==='all'||e.type===ty)&&matches(e,q);}).slice(0,12);
  box.innerHTML=hits.length?hits.map(function(e){
    var url=REPO+'/blob/main/'+e.path.split('/').map(encodeURIComponent).join('/');
    return '<a href="'+url+'"><span class="r-title">'+esc(e.title)+'</span><div class="r-meta"><span class="r-tag">'
-     +esc(e.model.toUpperCase())+'</span> · '+esc(e.path)+'</div></a>';}).join('')
+     +esc(e.model.toUpperCase())+(e.type?' · '+esc(e.type):'')+'</span> · '+esc(e.path)+'</div></a>';}).join('')
   :'<div class="search-note">'+T.none+'</div>';
  box.className='search-results open';}
 input.addEventListener('input',render);
@@ -294,6 +296,7 @@ function applyFilter(){var m=model(),visibleFeatured=0;
    empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',wrap.dataset.contrib);}
   else empty.hidden=true;}
  if(input.value.trim())render();}
+if(typeSelect)typeSelect.addEventListener('change',function(){if(input.value.trim())render();});
 if(select){var p=new URLSearchParams(location.search).get('model');
  if(p&&['all','m8','m9','m240','m10','m11'].indexOf(p)!==-1)select.value=p;
  select.addEventListener('change',applyFilter);applyFilter();}
