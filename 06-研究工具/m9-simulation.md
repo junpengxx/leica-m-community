@@ -1,44 +1,4 @@
-<p align="center">🇨🇳 中文 | <a href="../en/06-research/m9-simulation.md">🇬🇧 English</a> | <a href="../es/06-investigacion/m9-simulation.md">🇪🇸 Español</a></p>
+<!-- redirect -->
+# m9-simulation M9 色彩
 
-# m9-simulation [M9 色彩]
-
-[返回研究项目列表](README.md) ｜ [返回首页](../README.md)
-
-**一句话特点：** 一个 M9 色彩科学模拟：提供 STD 风格的 33 点 `.cube` LUT（Rec.709）和一个网页演示，先在网页上看效果、再把文件拿去套照片或视频。
-
-| 项目 | 内容 |
-|---|---|
-| 作者 | @Starship111-dyx |
-| 原仓库 | [Starship111-dyx/m9-simulation](https://github.com/Starship111-dyx/m9-simulation) |
-| 许可 | 原仓库未说明 |
-| 适用机型/平台 | 原仓库未说明；仓库内有 `Leica_M9_STD_33_Rec709.cube` 和网页演示 `index.html`，无 README |
-
-## 简单介绍
-
-这个项目做的事情一句话：把 M9 的色彩做成一个现成的滤镜文件，谁套谁的照片就带上 M9 的味道。
-
-几个词的人话解释：**LUT** 是「色彩滤镜对照表」，修图/调色软件照着表把照片颜色换算成目标风格；`.cube` 是最通用的 LUT 文件格式。**33 点** 指这张对照表的精细程度（每个颜色通道取 33 个采样点），是常见的规格。**Rec.709** 是视频和屏幕显示最常用的色彩空间标准，文件名里标了它，说明这个 LUT 是按 Rec.709 的画面来设计的。**STD** 是 M9 的标准风格。
-
-适合谁：想快速试一下 M9 色彩、又不想折腾复杂工具的人——可以先打开仓库里的网页演示看效果，觉得对味再把 `.cube` 文件下载下来，载入你平时用的修图或调色软件（支持 3D LUT 的软件一般都能载入 `.cube`）。不需要装专用软件、不需要编程。
-
-需要说明的是：原仓库没有 README，只有 LUT 文件、网页演示和字体文件。所以这个 LUT 具体该套在什么阶段的画面上、作者建议的工作流程，**原仓库未说明**，下面是按 `.cube` 文件的一般用法给的建议，不是作者的原话。
-
-## 它能做什么
-
-- `Leica_M9_STD_33_Rec709.cube`：M9 STD 风格的 33 点 LUT，面向 Rec.709 画面。
-- `index.html`：网页演示，可以在浏览器里先看这个色彩模拟的效果。
-
-## 怎么用 / 注意事项
-
-- 一般用法（非作者说明）：在支持 3D LUT 的修图/调色软件里载入这个 `.cube`，套到照片或视频上，再按需要调整强度（如果软件支持）和曝光、白平衡。
-- 因为它标的是 Rec.709，套在视频或按 Rec.709 导出的画面上最对路；套在普通 sRGB 照片上也可以试，但颜色可能和作者预期有出入——原仓库未说明输入要求，建议先拿一张照片的副本试套、对比原图再决定。
-- 许可与适用平台原仓库未说明；商用或再分发前，建议先去原仓库向作者确认。
-
-## 相关项目
-
-- [leica-m9-style-lut](leica-m9-style-lut.md)：从原厂固件提取的 LUT，来源不同可对比
-- [AnyCam / OffLineM9 色彩移植](anycam-offlinem9.md)：在电脑上把 M9 色彩移植到任意 RAW
-
----
-
-去原仓库点个 Star 支持作者：[Starship111-dyx/m9-simulation](https://github.com/Starship111-dyx/m9-simulation)
+此页已迁移：[m9-simulation M9 色彩](../04-研究与逆向/m9-simulation.md)

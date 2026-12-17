@@ -1,39 +1,4 @@
-<p align="center">🇨🇳 中文 | <a href="../en/06-research/leica-m9-research-public.md">🇬🇧 English</a> | <a href="../es/06-investigacion/leica-m9-research-public.md">🇪🇸 Español</a></p>
+<!-- redirect -->
+# leica-m9-research-public M9 研究
 
-# leica-m9-research-public [M9 研究]
-
-[返回研究项目列表](README.md) ｜ [返回首页](../README.md)
-
-一句话特点：M9/M9-P 1.216 机身内部研究笔记——只发研究结论与离线工具，不含固件与反汇编。
-
-| 项目 | 内容 |
-|---|---|
-| 作者 | @saramhs5-art |
-| 原仓库 | https://github.com/saramhs5-art/leica-m9-research-public |
-| 许可 | 原仓库未说明 |
-| 适用机型 | Leica M9 / M9-P（固件 1.216） |
-
-## 简单介绍
-
-这是作者研究 M9 机身内部怎么工作之后，整理出来公开发表的一份笔记。研究范围包括：USB/PTP（相机通过 USB 线和电脑通信的方式，PTP 是传照片、遥控相机用的标准协议）、维修初始化（相机开机时维修相关功能怎么准备）、存储与 FIS/NOR（机身内部存数据的地方和访问方式；NOR 是一种闪存芯片，FIS 是与之相关的接口）、常驻接口（一直留在机身里、供其他程序调用的接口）。
-
-作者特意划了边界：这里只发自己写的研究结论和原创的离线工具（在自己电脑上跑、不联网的工具），不含徕卡固件、不含反汇编（把程序翻译回人能读的代码那种材料）、不含原始数据转储。
-
-适合谁：做 M9 维修、USB 控制或机身内部研究的开发者。普通用户日常拍照用不上，读起来也需要编程和硬件基础；想了解「社区对 M9 内部了解到什么程度」，可以只看原仓库 README 里的结论一览表。
-
-怎么开始：读原仓库 README 的 Findings at a glance（结论一览）和 `docs/` 下的笔记；工具在 `scripts/` 下，用 Python 3.10+ 运行，只用标准库。研究快照日期为 2026-11-18（原仓库说明）。
-
-## 它能做什么 / 注意事项
-
-- 能做什么：离线工具可以检查一个本地镜像文件的身份和结构概要、遍历手工标注的关系图；工具不会复制你的文件进项目。
-- 不能做什么：工具不写固件镜像、不连接相机、不下载任何东西，也不模拟相机（原仓库说明）。所以它不是刷机工具，也不是维修软件，普通用户没有需要运行它的场景。
-- 注意事项：笔记里多处明确标了「尚不确定」的部分（例如某些结论在真机上的实际状态和时序未确认）。把这些结论用到真机之前要谨慎，不要把研究笔记当成已验证的维修手册。
-
-## 相关项目
-
-- [leica-bedrock M9 模拟器](leica-bedrock.md)：在模拟器里安全验证维修接口的发现
-- [leica-m9-firmware 完全逆向](leica-m9-firmware.md)：固件结构拆解，与机身内部研究互为表里
-
----
-
-去原仓库点个 Star 支持作者：https://github.com/saramhs5-art/leica-m9-research-public
+此页已迁移：[leica-m9-research-public M9 研究](../04-研究与逆向/leica-m9-research-public.md)

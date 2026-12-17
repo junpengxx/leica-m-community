@@ -22,19 +22,19 @@
 
 <p align="center">
   <a href="#选你的机型"><strong>选机型</strong></a> ·
-  <a href="01-固件下载/README.md"><strong>固件下载</strong></a> ·
-  <a href="02-社区固件/README.md"><strong>胶片固件</strong></a> ·
-  <a href="03-修复工具/README.md"><strong>修复工具</strong></a> ·
-  <a href="04-新手指南/README.md"><strong>新手指南</strong></a> ·
-  <a href="05-故障自查/README.md"><strong>故障自查</strong></a> ·
-  <a href="06-研究工具/README.md"><strong>研究项目</strong></a> ·
-  <a href="08-常见问题.md"><strong>常见问题</strong></a>
+  <a href="01-固件/官方固件下载.md"><strong>固件下载</strong></a> ·
+  <a href="01-固件/README.md"><strong>胶片固件</strong></a> ·
+  <a href="02-工具与修复/README.md"><strong>修复工具</strong></a> ·
+  <a href="03-指南与自查/README.md"><strong>新手指南</strong></a> ·
+  <a href="03-指南与自查/README.md"><strong>故障自查</strong></a> ·
+  <a href="全项目索引.md"><strong>研究项目</strong></a> ·
+  <a href="03-指南与自查/常见问题.md"><strong>常见问题</strong></a>
 </p>
 
 给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10/M11 已有收录。
 
 > [!IMPORTANT]
-> 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件下载/README.md)（M9 最新 **1.216**）。
+> 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件/官方固件下载.md)（M9 最新 **1.216**）。
 
 ## 选你的机型
 
@@ -54,7 +54,7 @@
 
 </details>
 
-**常用问题快捷入口：** [坏点怎么办](03-修复工具/机内坏点修复两种方法.md) · [CCD 脱膜自查](05-故障自查/CCD脱膜自查.md) · [固件下载](01-固件下载/README.md) · [快门数怎么看](05-故障自查/快门数怎么看.md)
+**常用问题快捷入口：** [坏点怎么办](02-工具与修复/机内坏点修复两种方法.md) · [CCD 脱膜自查](03-指南与自查/CCD脱膜自查.md) · [固件下载](01-固件/官方固件下载.md) · [快门数怎么看](03-指南与自查/快门数怎么看.md)
 
 ## 目录
 
@@ -68,105 +68,105 @@
 - [关键词](#关键词)
 
 ## 指南与自查
-> 全部指南列表：[04 · 新手指南](04-新手指南/README.md) · [05 · 故障自查](05-故障自查/README.md)
+> 全部指南列表：[04 · 新手指南](03-指南与自查/README.md) · [05 · 故障自查](03-指南与自查/README.md)
 
 
 <table>
 <tr><th>分类</th><th>名称</th><th>简短描述</th></tr>
-<tr><td rowspan="5" valign="middle">选购与验机</td><td><a href="04-新手指南/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
-<tr><td><a href="04-新手指南/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>三机区别对比，买哪台</td></tr>
-<tr><td><a href="04-新手指南/M8与M9怎么选.md">M8 与 M9 怎么选</a></td><td>裁切/滤镜/脱膜三项核心区别</td></tr>
-<tr><td><a href="04-新手指南/五机型总对比.md">五机型总对比</a></td><td>M9/M9-P/M-E/MM/M8 五台 CCD 并列对比与共通技术</td></tr>
-<tr><td><a href="04-新手指南/编号查询.md">机身与镜头编号查询</a></td><td>输编号查年份型号，6 个站点</td></tr>
-<tr><td rowspan="9" valign="middle">使用指南</td><td><a href="04-新手指南/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
-<tr><td><a href="04-新手指南/SD卡怎么选.md">SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
-<tr><td><a href="04-新手指南/电池与充电器.md">电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
-<tr><td><a href="04-新手指南/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
-<tr><td><a href="04-新手指南/传感器清洁.md">传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
-<tr><td><a href="04-新手指南/曝光与测光.md">曝光与测光</a></td><td>中央重点测光，白加黑减</td></tr>
-<tr><td><a href="04-新手指南/M-Monochrom使用要点.md">M Monochrom 使用要点</a></td><td>无拜耳阵列，黑白滤镜，高光保命</td></tr>
-<tr><td><a href="04-新手指南/镜头转接与副厂镜头.md">镜头转接与副厂镜头</a></td><td>LTM 转接环、副厂编码与联动</td></tr>
-<tr><td><a href="04-新手指南/长期存放与防潮.md">长期存放与防潮</a></td><td>电池取出，湿度 40–50%</td></tr>
-<tr><td rowspan="8" valign="middle">故障自查</td><td><a href="03-修复工具/机内坏点修复两种方法.md">坏点和灰尘怎么办？</a></td><td>板载法+卡载法强力去除，画面不再有黑点、白点、彩点</td></tr>
-<tr><td><a href="05-故障自查/洋红色色带.md">洋红色色带怎么办？</a></td><td>多半是传感器问题，判断方法与原理</td></tr>
-<tr><td><a href="05-故障自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
-<tr><td><a href="05-故障自查/快门数怎么看.md">快门数怎么看</a></td><td>隐藏菜单看拍摄张数</td></tr>
-<tr><td><a href="05-故障自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>无穷远和近距各验一次</td></tr>
-<tr><td><a href="05-故障自查/红移与广角偏色.md">红移与广角偏色</a></td><td>边缘发红的原因和救法</td></tr>
-<tr><td><a href="05-故障自查/常见报错自查.md">常见报错自查</a></td><td>SD 卡/快门/死机先查什么</td></tr>
-<tr><td><a href="04-新手指南/维修渠道与送修流程.md">维修渠道与送修流程</a></td><td>官方不换 CCD，第三方换盖板</td></tr>
-<tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="07-资料链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>说明书、论坛、维修资源汇总</td></tr>
-<tr><td><a href="08-常见问题.md">常见问题</a></td><td>新手最常问的都在这</td></tr>
+<tr><td rowspan="5" valign="middle">选购与验机</td><td><a href="03-指南与自查/二手验机清单.md">二手验机清单</a></td><td>买前逐项查，脱膜快门黄斑必查</td></tr>
+<tr><td><a href="03-指南与自查/M9-M9P-ME怎么选.md">M9 / M9-P / M-E 怎么选</a></td><td>三机区别对比，买哪台</td></tr>
+<tr><td><a href="03-指南与自查/M8与M9怎么选.md">M8 与 M9 怎么选</a></td><td>裁切/滤镜/脱膜三项核心区别</td></tr>
+<tr><td><a href="03-指南与自查/五机型总对比.md">五机型总对比</a></td><td>M9/M9-P/M-E/MM/M8 五台 CCD 并列对比与共通技术</td></tr>
+<tr><td><a href="03-指南与自查/编号查询.md">机身与镜头编号查询</a></td><td>输编号查年份型号，6 个站点</td></tr>
+<tr><td rowspan="9" valign="middle">使用指南</td><td><a href="03-指南与自查/固件升级步骤.md">固件升级步骤</a></td><td>一步步升到 1.216，防变砖</td></tr>
+<tr><td><a href="03-指南与自查/SD卡怎么选.md">SD 卡怎么选</a></td><td>只支持 SDHC 32GB 以内</td></tr>
+<tr><td><a href="03-指南与自查/电池与充电器.md">电池与充电器</a></td><td>BP-SCL1 电池、14470 充电器</td></tr>
+<tr><td><a href="03-指南与自查/镜头识别与6bit编码.md">镜头识别与 6-bit 编码</a></td><td>老镜头手动选型号，防红移暗角</td></tr>
+<tr><td><a href="03-指南与自查/传感器清洁.md">传感器清洁</a></td><td>气吹到湿法，脱膜机身禁忌</td></tr>
+<tr><td><a href="03-指南与自查/曝光与测光.md">曝光与测光</a></td><td>中央重点测光，白加黑减</td></tr>
+<tr><td><a href="03-指南与自查/M-Monochrom使用要点.md">M Monochrom 使用要点</a></td><td>无拜耳阵列，黑白滤镜，高光保命</td></tr>
+<tr><td><a href="03-指南与自查/镜头转接与副厂镜头.md">镜头转接与副厂镜头</a></td><td>LTM 转接环、副厂编码与联动</td></tr>
+<tr><td><a href="03-指南与自查/长期存放与防潮.md">长期存放与防潮</a></td><td>电池取出，湿度 40–50%</td></tr>
+<tr><td rowspan="8" valign="middle">故障自查</td><td><a href="02-工具与修复/机内坏点修复两种方法.md">坏点和灰尘怎么办？</a></td><td>板载法+卡载法强力去除，画面不再有黑点、白点、彩点</td></tr>
+<tr><td><a href="03-指南与自查/洋红色色带.md">洋红色色带怎么办？</a></td><td>多半是传感器问题，判断方法与原理</td></tr>
+<tr><td><a href="03-指南与自查/CCD脱膜自查.md">CCD 脱膜自查</a></td><td>小光圈拍白墙，自己判断</td></tr>
+<tr><td><a href="03-指南与自查/快门数怎么看.md">快门数怎么看</a></td><td>隐藏菜单看拍摄张数</td></tr>
+<tr><td><a href="03-指南与自查/黄斑对焦自查.md">黄斑对焦自查</a></td><td>无穷远和近距各验一次</td></tr>
+<tr><td><a href="03-指南与自查/红移与广角偏色.md">红移与广角偏色</a></td><td>边缘发红的原因和救法</td></tr>
+<tr><td><a href="03-指南与自查/常见报错自查.md">常见报错自查</a></td><td>SD 卡/快门/死机先查什么</td></tr>
+<tr><td><a href="03-指南与自查/维修渠道与送修流程.md">维修渠道与送修流程</a></td><td>官方不换 CCD，第三方换盖板</td></tr>
+<tr><td rowspan="2" valign="middle">资料与问答</td><td><a href="05-资料与链接/README.md">资料链接（说明书/论坛/维修）</a></td><td>说明书、论坛、维修资源汇总</td></tr>
+<tr><td><a href="03-指南与自查/常见问题.md">常见问题</a></td><td>新手最常问的都在这</td></tr>
 </table>
 
 ## 固件
-> 全部固件列表：[01 · 固件下载](01-固件下载/README.md) · [02 · 社区固件](02-社区固件/README.md)
+> 全部固件列表：[01 · 固件](01-固件/官方固件下载.md) · [固件索引](01-固件/README.md)
 
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件下载/README.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
-| [Leica-M-FilmLab 胶片风格固件](02-社区固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| ⭐ [Leica M9 Pro Max 增强固件](02-社区固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
-| [leica-m9-film 胶片滤镜固件](02-社区固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，只链接不镜像、无许可待确认 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
-| [LeicaM8-mod 胶片外观](06-研究工具/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
-| [leica-m8-firmware 14-bit DNG 补丁](06-研究工具/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
-| [m8-firmware-refresh 整合补丁](06-研究工具/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
+| [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件/官方固件下载.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
+| [Leica-M-FilmLab 胶片风格固件](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
+| ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
+| [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，只链接不镜像、无许可待确认 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
+| [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
+| [leica-m8-firmware 14-bit DNG 补丁](01-固件/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
+| [m8-firmware-refresh 整合补丁](01-固件/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
+| [leica-m8-atelier](01-固件/leica-m8-atelier.md) | [M8 固件] | 胶片预设+机身统计整合版，只链接不镜像 | @Metalheadache | [GitHub 原仓库](https://github.com/Metalheadache/leica-m8-atelier) |
 
-## 工具
-> 全部工具列表：[03 · 修复工具](03-修复工具/README.md) · [06 · 研究项目收录](06-研究工具/README.md)
+## 工具与修复
+> 全部工具列表：[02 · 工具与修复](02-工具与修复/README.md) · [全项目索引](全项目索引.md)
 
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
-| **机内坏点修复**（[两种方法总览：先看对比再选路线](03-修复工具/机内坏点修复两种方法.md)） | [M9 工具] | 同一问题两条路线，点总览看全貌 | 社区整理 | — |
-| └ 板载法：⭐ [M9 亮点、黑点、坏线修复工具](03-修复工具/M9亮点黑点坏线修复工具.md) | [M9 工具] | 已下架；需要修复请联系作者，免费帮刷 | @junpengxx | [GitHub 原仓库](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
-| └ 板载法：[M9 亮点, 坏线简单修复工具](03-修复工具/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢，修亮点和坏线 | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
-| └ 卡载法：[卡上坏点表+增强固件](03-修复工具/卡上坏点表增强固件.md) | [M9 工具] | 机内检测、坏点表存 SD 卡，另有每张修复热点 | — | 见详情页 |
-| [FixBadPixels 后期坏点修复](03-修复工具/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
-| [Leica M Darkroom 暗房 App](06-研究工具/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
-| [m8raw2dng2](06-研究工具/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
-| [m8raw2dng](06-研究工具/m8raw2dng.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
-| [LeicaHacks 固件解包](06-研究工具/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
-| [libgphoto2 联机库](03-修复工具/libgphoto2联机库.md) | [M9 工具] | 开源联机库，支持列表含 M9，传图遥控 | gphoto 项目 | [GitHub 原仓库](https://github.com/gphoto/libgphoto2/) |
-| [M9 USB-Tethertool 联机工具](03-修复工具/M9-USB-Tethertool联机工具.md) | [M9 工具] | Windows 联机拍摄，带 Lightroom 组件 | Tobias Spranger | [作者原页面](https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether) |
-| [CornerFix 广角偏色校正](03-修复工具/CornerFix广角偏色校正.md) | [M8/M9 工具] | 治广角边缘红青偏色，平场校正 | Sandy | [作者原页面](https://sites.google.com/site/cornerfix/) |
-| [uncoded 镜头元数据修正](03-修复工具/uncoded镜头元数据修正.md) | [M9 工具] | 改回借码写错的 DNG 镜头型号，Mac | @arthursoares | [GitHub 原仓库](https://github.com/arthursoares/uncoded) |
+| **机内坏点修复**（[两种方法总览：先看对比再选路线](02-工具与修复/机内坏点修复两种方法.md)） | [M9 工具] | 同一问题两条路线，点总览看全貌 | 社区整理 | — |
+| └ 板载法：⭐ [M9 亮点、黑点、坏线修复工具](02-工具与修复/M9亮点黑点坏线修复工具.md) | [M9 工具] | 已下架；需要修复请联系作者，免费帮刷 | @junpengxx | [GitHub 原仓库](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
+| └ 板载法：[M9 亮点, 坏线简单修复工具](02-工具与修复/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢，修亮点和坏线 | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
+| └ 卡载法：[卡上坏点表+增强固件](02-工具与修复/卡上坏点表增强固件.md) | [M9 工具] | 机内检测、坏点表存 SD 卡，另有每张修复热点 | — | 见详情页 |
+| [FixBadPixels 后期坏点修复](02-工具与修复/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
+| [Leica M Darkroom 暗房 App](02-工具与修复/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
+| [m8raw2dng2](02-工具与修复/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
+| [m8raw2dng](02-工具与修复/m8raw2dng.md) | [M8 工具] | M8 诊断 RAW 转 DNG，早期实现 | @BlackCursive | [GitHub 原仓库](https://github.com/BlackCursive/m8raw2dng) |
+| [libgphoto2 联机库](02-工具与修复/libgphoto2联机库.md) | [M9 工具] | 开源联机库，支持列表含 M9，传图遥控 | gphoto 项目 | [GitHub 原仓库](https://github.com/gphoto/libgphoto2/) |
+| [M9 USB-Tethertool 联机工具](02-工具与修复/M9-USB-Tethertool联机工具.md) | [M9 工具] | Windows 联机拍摄，带 Lightroom 组件 | Tobias Spranger | [作者原页面](https://tobiasspranger.substack.com/p/56-leica-m9-tethering-how-to-tether) |
+| [CornerFix 广角偏色校正](02-工具与修复/CornerFix广角偏色校正.md) | [M8/M9 工具] | 治广角边缘红青偏色，平场校正 | Sandy | [作者原页面](https://sites.google.com/site/cornerfix/) |
+| [uncoded 镜头元数据修正](02-工具与修复/uncoded镜头元数据修正.md) | [M9 工具] | 改回借码写错的 DNG 镜头型号，Mac | @arthursoares | [GitHub 原仓库](https://github.com/arthursoares/uncoded) |
+| [leica-m10-shutter-counter](02-工具与修复/leica-m10-shutter-counter.md) | [M10 工具] | Wi-Fi 只读快门数，不含 Live View 动作 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m10-shutter-counter) |
+| [leica-m240-shutter-counter](02-工具与修复/leica-m240-shutter-counter.md) | [M240 工具] | USB 只读快门数，未真机测试 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m240-shutter-counter) |
+| [msetter](02-工具与修复/msetter.md) | [M11 工具] | 大屏配置用户预设，导入前备份 | @timoarnall | [GitHub 原仓库](https://github.com/timoarnall/msetter) |
+| [M11ShutterCount](02-工具与修复/m11-shutter-count.md) | [M11 工具] | USB-C 只读快门与使用计数 | @halftruths | [GitHub 原仓库](https://github.com/halftruths/M11ShutterCount) |
 
-## 色彩与研究
-> 全部研究项目列表：[06 · 研究项目收录](06-研究工具/README.md)
+## 研究与逆向
+> 全部研究项目列表：[全项目索引](全项目索引.md)
 
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 |
 | --- | --- | --- | --- | --- |
-| ⭐ [leica-m9-firmware 完全逆向](06-研究工具/leica-m9-firmware.md) | [M9 研究] | M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
-| ⭐ [leica-bedrock M9 模拟器](06-研究工具/leica-bedrock.md) | [M9 研究] | 电脑上模拟 M9 主处理器跑原厂 1.216 固件，维修研究 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
-| [leica-m9-research-public 机身内部](06-研究工具/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
-| [AnyCam / OffLineM9 色彩移植](06-研究工具/anycam-offlinem9.md) | [M9 色彩] | 在电脑上把 M9 色彩移植到任意 RAW | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
-| [leica-m9-style-lut](06-研究工具/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
-| [m9-simulation 色彩模拟 LUT](06-研究工具/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
-| [rangefinder 研究资料](06-研究工具/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
-| [leica-m10-toolkit](06-研究工具/leica-m10-toolkit.md) | [M10 研究] | 只读 M10 固件分析：XPan、ASC/胶片滤镜、触控研究，不刷机 | @Issue421 | [GitHub 原仓库](https://github.com/Issue421/leica-m10-toolkit) |
-| [leica-m10-shutter-counter](06-研究工具/leica-m10-shutter-counter.md) | [M10 工具] | Wi-Fi 只读快门数，不含 Live View 动作 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m10-shutter-counter) |
-| [leica-m240-shutter-counter](06-研究工具/leica-m240-shutter-counter.md) | [M240 工具] | USB 只读快门数，未真机测试 | @diogodh | [GitHub 原仓库](https://github.com/diogodh/leica-m240-shutter-counter) |
-| [m11-firmware-notes](06-研究工具/m11-firmware-notes.md) | [M11 研究] | 固件逆向笔记与工具，不含固件二进制 | @matnetik | [GitHub 原仓库](https://github.com/matnetik/m11-firmware-notes) |
-| [leica-m11-ev-lock](06-研究工具/leica-m11-ev-lock.md) | [M11 研究] | M11-D 曝光锁定补丁研究，🔴 强风险不推荐尝试 | @diversario | [GitHub 原仓库](https://github.com/diversario/leica-m11-ev-lock) |
-| [msetter](06-研究工具/msetter.md) | [M11 工具] | 大屏配置用户预设，导入前备份 | @timoarnall | [GitHub 原仓库](https://github.com/timoarnall/msetter) |
-| [M11ShutterCount](06-研究工具/m11-shutter-count.md) | [M11 工具] | USB-C 只读快门与使用计数 | @halftruths | [GitHub 原仓库](https://github.com/halftruths/M11ShutterCount) |
-| [leica-m8-atelier](06-研究工具/leica-m8-atelier.md) | [M8 固件] | 胶片预设+机身统计整合版，只链接不镜像 | @Metalheadache | [GitHub 原仓库](https://github.com/Metalheadache/leica-m8-atelier) |
+| ⭐ [leica-m9-firmware 完全逆向](04-研究与逆向/leica-m9-firmware.md) | [M9 研究] | M9 完全逆向，固件结构、色彩、镜头表全解析 | @jacobjuul | [GitHub 原仓库](https://github.com/jacobjuul/leica-m9-firmware) |
+| ⭐ [leica-bedrock M9 模拟器](04-研究与逆向/leica-bedrock.md) | [M9 研究] | 电脑上模拟 M9 主处理器跑原厂 1.216 固件，维修研究 | @DujDDx | [GitHub 原仓库](https://github.com/DujDDx/leica-bedrock) |
+| [leica-m9-research-public 机身内部](04-研究与逆向/leica-m9-research-public.md) | [M9 研究] | M9 机身内部与维修接口研究 | @saramhs5-art | [GitHub 原仓库](https://github.com/saramhs5-art/leica-m9-research-public) |
+| [AnyCam / OffLineM9 色彩移植](04-研究与逆向/anycam-offlinem9.md) | [M9 色彩] | 在电脑上把 M9 色彩移植到任意 RAW | @benbaobaoshigemi | [AnyCam](https://github.com/benbaobaoshigemi/AnyCam) · [OffLineM9](https://github.com/benbaobaoshigemi/OffLineM9) |
+| [leica-m9-style-lut](04-研究与逆向/leica-m9-style-lut.md) | [M9 色彩] | 从原厂固件提取的 M9 色彩 LUT | @LaowuENT | [GitHub 原仓库](https://github.com/LaowuENT/leica-m9-style-lut) |
+| [m9-simulation 色彩模拟 LUT](04-研究与逆向/m9-simulation.md) | [M9 色彩] | M9 色彩模拟 LUT，带网页演示 | @Starship111-dyx | [GitHub 原仓库](https://github.com/Starship111-dyx/m9-simulation) |
+| [rangefinder 研究资料](04-研究与逆向/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
+| [leica-m10-toolkit](04-研究与逆向/leica-m10-toolkit.md) | [M10 研究] | 只读 M10 固件分析：XPan、ASC/胶片滤镜、触控研究，不刷机 | @Issue421 | [GitHub 原仓库](https://github.com/Issue421/leica-m10-toolkit) |
+| [m11-firmware-notes](04-研究与逆向/m11-firmware-notes.md) | [M11 研究] | 固件逆向笔记与工具，不含固件二进制 | @matnetik | [GitHub 原仓库](https://github.com/matnetik/m11-firmware-notes) |
+| [leica-m11-ev-lock](04-研究与逆向/leica-m11-ev-lock.md) | [M11 研究] | M11-D 曝光锁定补丁研究，🔴 强风险不推荐尝试 | @diversario | [GitHub 原仓库](https://github.com/diversario/leica-m11-ev-lock) |
 | [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
+| [LeicaHacks 固件解包](04-研究与逆向/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
 
 ## 全部目录
 
-- **[机型](机型/README.md)**：按机型进入——[M8](机型/M8.md) / [M9](机型/M9.md) / [M240](机型/M240.md) / [M10](机型/M10.md) / [M11](机型/M11.md) / [跨机型公共](机型/跨机型公共.md)，或见上方「选你的机型」
-- **[01-固件下载](01-固件下载/README.md)**：徕卡官方固件版本全表（1.002–1.216）、更新说明、下载入口
-- **[02-社区固件](02-社区固件/README.md)**：社区作者的改版固件（胶片滤镜等），介绍 + 作者原仓库链接
-- **[03-修复工具](03-修复工具/README.md)**：亮点 / 坏点 / 坏线修复小工具，含版权与授权说明：M9 亮点, 坏线简单修复工具 / FixBadPixels 后期坏点修复 / libgphoto2 联机库 / M9 USB-Tethertool 联机工具 / CornerFix 广角偏色校正 / uncoded 镜头元数据修正
-- **[04-新手指南](04-新手指南/README.md)**：固件升级步骤 / SD 卡怎么选 / 电池与充电器 / 二手验机清单 / M9 / M9-P / M-E 怎么选 / 镜头识别与 6-bit 编码 / 传感器清洁 / 机身与镜头编号查询 / M8 与 M9 怎么选 / 五机型总对比 / 曝光与测光 / M Monochrom 使用要点 / 镜头转接与副厂镜头 / 长期存放与防潮 / 维修渠道与送修流程
-- **[05-故障自查](05-故障自查/README.md)**：CCD 脱膜自查 / 快门数怎么看 / 黄斑对焦自查 / 红移与广角偏色 / 常见报错自查
-- **[06-研究工具](06-研究工具/README.md)**：M9 研究项目收录（固件逆向、色彩研究等）：leica-m9-firmware / leica-bedrock / leica-m9-research-public / LeicaHacks / AnyCam / OffLineM9 / leica-m9-style-lut / leica-m-darkroom / m9-simulation / LeicaM8-mod / leica-m8-firmware / m8-firmware-refresh / m8raw2dng2 / m8raw2dng
-- **[07-资料链接](07-资料链接/README.md)**：官方下载页、说明书、论坛、维修
-- **[08-常见问题](08-常见问题.md)**：一页查完常见问题
+双轴分类：机型（M8 / M9 / M240 / M10 / M11 / 跨机型）× 类型（固件 / 工具与修复 / 指南与自查 / 研究与逆向 / 资料与链接）。每个项目页标注机型与类型标签。
+
+- **[机型](机型/README.md)**：按机型进入——[M8](机型/M8.md) / [M9](机型/M9.md) / [M240](机型/M240.md) / [M10](机型/M10.md) / [M11](机型/M11.md) / [跨机型公共](机型/跨机型公共.md)
+- **[01-固件](01-固件/README.md)**：官方固件（标注「官方」）与社区改版固件（标注「社区」）合并一类
+- **[02-工具与修复](02-工具与修复/README.md)**：坏点修复、快门计数、联机、色彩工具等能直接用的工具
+- **[03-指南与自查](03-指南与自查/README.md)**：使用指南、故障自查与常见问题合并
+- **[04-研究与逆向](04-研究与逆向/README.md)**：固件逆向、模拟器、色彩研究等研究记录
+- **[05-资料与链接](05-资料与链接/README.md)**：官方下载页、说明书、论坛、维修
+- **[全项目索引](全项目索引.md)**：全部收录项目按类型一页查全
 - **[CONTRIBUTING.md](CONTRIBUTING.md)**：投稿、纠错、作者认领怎么发
 - **[声明.md](声明.md)**：版权与免责声明
 

@@ -1,1424 +1,1661 @@
 [
   {
-    "title": "01 · Firmware Downloads",
-    "path": "en/01-firmware/README.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
     "title": "Leica-M-FilmLab Film-Look Firmware",
-    "path": "en/02-community-firmware/Leica-M-FilmLab.md",
+    "path": "en/01-firmware/Leica-M-FilmLab.md",
     "lang": "en",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "Leica M9 Pro Max enhanced firmware",
-    "path": "en/02-community-firmware/Leica-M9-Pro-Max.md",
+    "path": "en/01-firmware/Leica-M9-Pro-Max.md",
     "lang": "en",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
-    "title": "02 · Community Firmware (film-look and other modified firmware)",
-    "path": "en/02-community-firmware/README.md",
+    "title": "01 · Firmware",
+    "path": "en/01-firmware/README.md",
     "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-film film-filter firmware [M9 firmware]",
-    "path": "en/02-community-firmware/leica-m9-film.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "(Firmware name)",
-    "path": "en/02-community-firmware/template-community-firmware.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool",
-    "path": "en/03-repair-tools/M9-defect-repair-tool.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "M9 Hot-Pixel / Bad-Line Repair Tool",
-    "path": "en/03-repair-tools/M9-hot-pixel-repair.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "03 · Repair Tools (hot pixels / dead pixels / bad lines)",
-    "path": "en/03-repair-tools/README.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Defect table on the card + enhanced firmware (method 2)",
-    "path": "en/03-repair-tools/card-defect-table-enhanced-firmware.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "CornerFix wide-angle colour-shift correction [M8/M9 tool]",
-    "path": "en/03-repair-tools/cornerfix.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "FixBadPixels post-processing repair [M9 tool]",
-    "path": "en/03-repair-tools/fixbadpixels.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "In-camera defect repair: two methods",
-    "path": "en/03-repair-tools/in-camera-defect-repair.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "libgphoto2 tethering library [M9 tool]",
-    "path": "en/03-repair-tools/libgphoto2.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "M9 USB-Tethertool [M9 tool]",
-    "path": "en/03-repair-tools/m9-usb-tethertool.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "(Tool name)",
-    "path": "en/03-repair-tools/template-repair-tool.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "uncoded lens-metadata fixer [M9 tool]",
-    "path": "en/03-repair-tools/uncoded.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "04 · User Guides",
-    "path": "en/04-guides/README.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Battery and Charger",
-    "path": "en/04-guides/battery-charger.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "DNG processing basics",
-    "path": "en/04-guides/dng-processing.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "M9 exposure and metering",
-    "path": "en/04-guides/exposure-metering.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Firmware Update Steps",
-    "path": "en/04-guides/firmware-update.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "All five CCD models compared: M9 / M9-P / M-E / M Monochrom / M8",
-    "path": "en/04-guides/five-ccd-models-compared.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Full 6-bit lens code table",
-    "path": "en/04-guides/full-6bit-code-table.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "High ISO noise and usable range",
-    "path": "en/04-guides/high-iso-noise.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Lens adapters and third-party lenses",
-    "path": "en/04-guides/lens-adapters-third-party.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Lens Detection and 6-bit Coding",
-    "path": "en/04-guides/lens-detection-6bit.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "M Monochrom (CCD original) — what is different",
-    "path": "en/04-guides/m-monochrom-guide.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "M8 or M9: which to choose",
-    "path": "en/04-guides/m8-vs-m9.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "M9 vs M9-P vs M-E: which to buy",
-    "path": "en/04-guides/m9-m9p-me.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Repair channels and how to send a camera in",
-    "path": "en/04-guides/repair-service.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Choosing an SD Card",
-    "path": "en/04-guides/sd-cards.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Sensor Cleaning",
-    "path": "en/04-guides/sensor-cleaning.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Body and lens serial number lookup",
-    "path": "en/04-guides/serial-number-lookup.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Service menu (M240 / M10 / M11): look, don't touch [cross-model guide]",
-    "path": "en/04-guides/service-menu.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Long-term storage and humidity",
-    "path": "en/04-guides/storage-humidity.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "Used-buying checklist",
-    "path": "en/04-guides/used-buying-checklist.md",
-    "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "05 · Troubleshooting Checks",
-    "path": "en/05-troubleshooting/README.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "CCD Corrosion Check",
-    "path": "en/05-troubleshooting/ccd-corrosion.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Common errors: first checks",
-    "path": "en/05-troubleshooting/common-errors.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Magenta band in the frame: what to do?",
-    "path": "en/05-troubleshooting/magenta-band.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Rangefinder (Patch) Focus Check",
-    "path": "en/05-troubleshooting/rangefinder-check.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "Red edge and wide-angle colour shift",
-    "path": "en/05-troubleshooting/red-edge.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "How to Check the Shutter Count",
-    "path": "en/05-troubleshooting/shutter-count.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "06 · Research Projects",
-    "path": "en/06-research/README.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "AnyCam + OffLineM9 [M9 Colour]",
-    "path": "en/06-research/anycam-offlinem9.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-bedrock [M9 research] ⭐",
-    "path": "en/06-research/leica-bedrock.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m-darkroom [M9 Colour Tool]",
-    "path": "en/06-research/leica-m-darkroom.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m10-shutter-counter [M10 tool]",
-    "path": "en/06-research/leica-m10-shutter-counter.md",
-    "lang": "en",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m10-toolkit [M10 research]",
-    "path": "en/06-research/leica-m10-toolkit.md",
-    "lang": "en",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m11-ev-lock [M11 research]",
-    "path": "en/06-research/leica-m11-ev-lock.md",
-    "lang": "en",
-    "model": "m11"
-  },
-  {
-    "title": "leica-m240-shutter-counter [M240 tool]",
-    "path": "en/06-research/leica-m240-shutter-counter.md",
-    "lang": "en",
-    "model": "m240"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-atelier [M8 firmware]",
-    "path": "en/06-research/leica-m8-atelier.md",
+    "path": "en/01-firmware/leica-m8-atelier.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-firmware [M8 firmware]",
-    "path": "en/06-research/leica-m8-firmware.md",
+    "path": "en/01-firmware/leica-m8-firmware.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
-    "title": "leica-m9-firmware [M9 research] ⭐",
-    "path": "en/06-research/leica-m9-firmware.md",
+    "title": "leica-m9-film film-filter firmware [M9 firmware]",
+    "path": "en/01-firmware/leica-m9-film.md",
     "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-research-public [M9 research]",
-    "path": "en/06-research/leica-m9-research-public.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-style-lut [M9 Colour]",
-    "path": "en/06-research/leica-m9-style-lut.md",
-    "lang": "en",
-    "model": "m9"
-  },
-  {
-    "title": "LeicaHacks [M8/M9 tools]",
-    "path": "en/06-research/leicahacks.md",
-    "lang": "en",
-    "model": "all"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "LeicaM8-mod [M8 firmware]",
-    "path": "en/06-research/leicam8-mod.md",
+    "path": "en/01-firmware/leicam8-mod.md",
     "lang": "en",
-    "model": "m8"
-  },
-  {
-    "title": "m11-firmware-notes [M11 research]",
-    "path": "en/06-research/m11-firmware-notes.md",
-    "lang": "en",
-    "model": "m11"
-  },
-  {
-    "title": "M11ShutterCount [M11 tool]",
-    "path": "en/06-research/m11-shutter-count.md",
-    "lang": "en",
-    "model": "m11"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "m8-firmware-refresh [M8 firmware]",
-    "path": "en/06-research/m8-firmware-refresh.md",
+    "path": "en/01-firmware/m8-firmware-refresh.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
+  },
+  {
+    "title": "01 · Firmware Downloads",
+    "path": "en/01-firmware/official-firmware.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "firmware"
+  },
+  {
+    "title": "(Firmware name)",
+    "path": "en/01-firmware/template-community-firmware.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "firmware"
+  },
+  {
+    "title": "⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool",
+    "path": "en/02-tools-repair/M9-defect-repair-tool.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M9 Hot-Pixel / Bad-Line Repair Tool",
+    "path": "en/02-tools-repair/M9-hot-pixel-repair.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "02 · Tools & Repair",
+    "path": "en/02-tools-repair/README.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "Defect table on the card + enhanced firmware (method 2)",
+    "path": "en/02-tools-repair/card-defect-table-enhanced-firmware.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "CornerFix wide-angle colour-shift correction [M8/M9 tool]",
+    "path": "en/02-tools-repair/cornerfix.md",
+    "lang": "en",
+    "model": "all",
+    "type": "tools"
+  },
+  {
+    "title": "FixBadPixels post-processing repair [M9 tool]",
+    "path": "en/02-tools-repair/fixbadpixels.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "In-camera defect repair: two methods",
+    "path": "en/02-tools-repair/in-camera-defect-repair.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m-darkroom [M9 Colour Tool]",
+    "path": "en/02-tools-repair/leica-m-darkroom.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m10-shutter-counter [M10 tool]",
+    "path": "en/02-tools-repair/leica-m10-shutter-counter.md",
+    "lang": "en",
+    "model": "m10",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m240-shutter-counter [M240 tool]",
+    "path": "en/02-tools-repair/leica-m240-shutter-counter.md",
+    "lang": "en",
+    "model": "m240",
+    "type": "tools"
+  },
+  {
+    "title": "libgphoto2 tethering library [M9 tool]",
+    "path": "en/02-tools-repair/libgphoto2.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M11ShutterCount [M11 tool]",
+    "path": "en/02-tools-repair/m11-shutter-count.md",
+    "lang": "en",
+    "model": "m11",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng [M8 tool]",
-    "path": "en/06-research/m8raw2dng.md",
+    "path": "en/02-tools-repair/m8raw2dng.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng2 [M8 tool]",
-    "path": "en/06-research/m8raw2dng2.md",
+    "path": "en/02-tools-repair/m8raw2dng2.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "tools"
   },
   {
-    "title": "m9-simulation [M9 Colour]",
-    "path": "en/06-research/m9-simulation.md",
+    "title": "M9 USB-Tethertool [M9 tool]",
+    "path": "en/02-tools-repair/m9-usb-tethertool.md",
     "lang": "en",
-    "model": "m9"
+    "model": "m9",
+    "type": "tools"
   },
   {
     "title": "msetter [M11 tool]",
-    "path": "en/06-research/msetter.md",
+    "path": "en/02-tools-repair/msetter.md",
     "lang": "en",
-    "model": "m11"
+    "model": "m11",
+    "type": "tools"
   },
   {
-    "title": "rangefinder M8 research sources",
-    "path": "en/06-research/rangefinder.md",
+    "title": "(Tool name)",
+    "path": "en/02-tools-repair/template-repair-tool.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m9",
+    "type": "tools"
   },
   {
-    "title": "07 · Links and Resources",
-    "path": "en/07-links/README.md",
+    "title": "uncoded lens-metadata fixer [M9 tool]",
+    "path": "en/02-tools-repair/uncoded.md",
     "lang": "en",
-    "model": "all"
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "03 · Guides & Troubleshooting",
+    "path": "en/03-guides-troubleshooting/README.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Battery and Charger",
+    "path": "en/03-guides-troubleshooting/battery-charger.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "CCD Corrosion Check",
+    "path": "en/03-guides-troubleshooting/ccd-corrosion.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Common errors: first checks",
+    "path": "en/03-guides-troubleshooting/common-errors.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "DNG processing basics",
+    "path": "en/03-guides-troubleshooting/dng-processing.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M9 exposure and metering",
+    "path": "en/03-guides-troubleshooting/exposure-metering.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
   },
   {
     "title": "08 · Frequently Asked Questions",
-    "path": "en/08-faq.md",
+    "path": "en/03-guides-troubleshooting/faq.md",
     "lang": "en",
-    "model": "all"
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Firmware Update Steps",
+    "path": "en/03-guides-troubleshooting/firmware-update.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "All five CCD models compared: M9 / M9-P / M-E / M Monochrom / M8",
+    "path": "en/03-guides-troubleshooting/five-ccd-models-compared.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Full 6-bit lens code table",
+    "path": "en/03-guides-troubleshooting/full-6bit-code-table.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "High ISO noise and usable range",
+    "path": "en/03-guides-troubleshooting/high-iso-noise.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Lens adapters and third-party lenses",
+    "path": "en/03-guides-troubleshooting/lens-adapters-third-party.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Lens Detection and 6-bit Coding",
+    "path": "en/03-guides-troubleshooting/lens-detection-6bit.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M Monochrom (CCD original) — what is different",
+    "path": "en/03-guides-troubleshooting/m-monochrom-guide.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "M8 or M9: which to choose",
+    "path": "en/03-guides-troubleshooting/m8-vs-m9.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M9 vs M9-P vs M-E: which to buy",
+    "path": "en/03-guides-troubleshooting/m9-m9p-me.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Magenta band in the frame: what to do?",
+    "path": "en/03-guides-troubleshooting/magenta-band.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Rangefinder (Patch) Focus Check",
+    "path": "en/03-guides-troubleshooting/rangefinder-check.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Red edge and wide-angle colour shift",
+    "path": "en/03-guides-troubleshooting/red-edge.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Repair channels and how to send a camera in",
+    "path": "en/03-guides-troubleshooting/repair-service.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Choosing an SD Card",
+    "path": "en/03-guides-troubleshooting/sd-cards.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Sensor Cleaning",
+    "path": "en/03-guides-troubleshooting/sensor-cleaning.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Body and lens serial number lookup",
+    "path": "en/03-guides-troubleshooting/serial-number-lookup.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Service menu (M240 / M10 / M11): look, don't touch [cross-model guide]",
+    "path": "en/03-guides-troubleshooting/service-menu.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "How to Check the Shutter Count",
+    "path": "en/03-guides-troubleshooting/shutter-count.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Long-term storage and humidity",
+    "path": "en/03-guides-troubleshooting/storage-humidity.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Used-buying checklist",
+    "path": "en/03-guides-troubleshooting/used-buying-checklist.md",
+    "lang": "en",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "04 · Research & Reverse Engineering",
+    "path": "en/04-research/README.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "AnyCam + OffLineM9 [M9 Colour]",
+    "path": "en/04-research/anycam-offlinem9.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-bedrock [M9 research] ⭐",
+    "path": "en/04-research/leica-bedrock.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m10-toolkit [M10 research]",
+    "path": "en/04-research/leica-m10-toolkit.md",
+    "lang": "en",
+    "model": "m10",
+    "type": "research"
+  },
+  {
+    "title": "leica-m11-ev-lock [M11 research]",
+    "path": "en/04-research/leica-m11-ev-lock.md",
+    "lang": "en",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-firmware [M9 research] ⭐",
+    "path": "en/04-research/leica-m9-firmware.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-research-public [M9 research]",
+    "path": "en/04-research/leica-m9-research-public.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-style-lut [M9 Colour]",
+    "path": "en/04-research/leica-m9-style-lut.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "LeicaHacks [M8/M9 tools]",
+    "path": "en/04-research/leicahacks.md",
+    "lang": "en",
+    "model": "all",
+    "type": "research"
+  },
+  {
+    "title": "m11-firmware-notes [M11 research]",
+    "path": "en/04-research/m11-firmware-notes.md",
+    "lang": "en",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "m9-simulation [M9 Colour]",
+    "path": "en/04-research/m9-simulation.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "rangefinder M8 research sources",
+    "path": "en/04-research/rangefinder.md",
+    "lang": "en",
+    "model": "m8",
+    "type": "research"
+  },
+  {
+    "title": "05 · Resources & Links",
+    "path": "en/05-links/README.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "links"
   },
   {
     "title": "Contributing and Corrections",
     "path": "en/CONTRIBUTING.md",
     "lang": "en",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Disclaimer",
     "path": "en/DISCLAIMER.md",
     "lang": "en",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Leica M Series Community Archive",
     "path": "en/README.md",
     "lang": "en",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
+  },
+  {
+    "title": "All projects index",
+    "path": "en/all-projects.md",
+    "lang": "en",
+    "model": "m9",
+    "type": "guides"
   },
   {
     "title": "M10",
     "path": "en/models/M10.md",
     "lang": "en",
-    "model": "m10"
+    "model": "m10",
+    "type": "other"
   },
   {
     "title": "M11",
     "path": "en/models/M11.md",
     "lang": "en",
-    "model": "m11"
+    "model": "m11",
+    "type": "other"
   },
   {
     "title": "M240 (Typ 240 family)",
     "path": "en/models/M240.md",
     "lang": "en",
-    "model": "m240"
+    "model": "m240",
+    "type": "other"
   },
   {
     "title": "M8",
     "path": "en/models/M8.md",
     "lang": "en",
-    "model": "m8"
+    "model": "m8",
+    "type": "other"
   },
   {
     "title": "M9",
     "path": "en/models/M9.md",
     "lang": "en",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
   },
   {
     "title": "Models",
     "path": "en/models/README.md",
     "lang": "en",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Common to all models",
     "path": "en/models/common.md",
     "lang": "en",
-    "model": "all"
-  },
-  {
-    "title": "01 · Descargas de firmware",
-    "path": "es/01-firmware/README.md",
-    "lang": "es",
-    "model": "m9"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Firmware con aspecto de película Leica-M-FilmLab",
-    "path": "es/02-firmware-comunitario/Leica-M-FilmLab.md",
+    "path": "es/01-firmware/Leica-M-FilmLab.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "Firmware mejorado Leica M9 Pro Max",
-    "path": "es/02-firmware-comunitario/Leica-M9-Pro-Max.md",
+    "path": "es/01-firmware/Leica-M9-Pro-Max.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
-    "title": "02 · Firmware comunitario (aspecto de película y otros firmware modificados)",
-    "path": "es/02-firmware-comunitario/README.md",
+    "title": "01 · Firmware",
+    "path": "es/01-firmware/README.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
-    "title": "leica-m9-film, firmware con filtros de película [firmware M9]",
-    "path": "es/02-firmware-comunitario/leica-m9-film.md",
+    "title": "01 · Descargas de firmware",
+    "path": "es/01-firmware/firmware-oficial.md",
     "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "(Nombre del firmware)",
-    "path": "es/02-firmware-comunitario/plantilla-firmware-comunitario.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "⭐ Método en placa: herramienta de reparación de píxeles calientes, negros, puntos de color y líneas M9",
-    "path": "es/03-herramientas-reparacion/M9-herramienta-reparacion.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9",
-    "path": "es/03-herramientas-reparacion/M9-reparacion-pixeles.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "03 · Herramientas de reparación (píxeles calientes / muertos / líneas defectuosas)",
-    "path": "es/03-herramientas-reparacion/README.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "CornerFix, corrección de color en gran angular [herramienta M8/M9]",
-    "path": "es/03-herramientas-reparacion/cornerfix.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "FixBadPixels, reparación en posproducción [herramienta M9]",
-    "path": "es/03-herramientas-reparacion/fixbadpixels.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "libgphoto2, biblioteca de conexión [herramienta M9]",
-    "path": "es/03-herramientas-reparacion/libgphoto2.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "M9 USB-Tethertool, herramienta de conexión [herramienta M9]",
-    "path": "es/03-herramientas-reparacion/m9-usb-tethertool.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "(Nombre de la herramienta)",
-    "path": "es/03-herramientas-reparacion/plantilla-herramienta.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Reparación de defectos en cámara: dos métodos",
-    "path": "es/03-herramientas-reparacion/reparacion-defectos-en-camara.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Tabla de defectos en la tarjeta + firmware mejorado (método 2)",
-    "path": "es/03-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "uncoded, corrección de metadatos de objetivo [herramienta M9]",
-    "path": "es/03-herramientas-reparacion/uncoded.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "04 · Guías de uso",
-    "path": "es/04-guias/README.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Pasos para actualizar el firmware",
-    "path": "es/04-guias/actualizar-firmware.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Adaptadores y objetivos de terceros",
-    "path": "es/04-guias/adaptadores-objetivos-terceros.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Almacenamiento prolongado y humedad",
-    "path": "es/04-guias/almacenamiento-humedad.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Batería y cargador",
-    "path": "es/04-guias/bateria-cargador.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Comparativa de los cinco modelos CCD: M9 / M9-P / M-E / M Monochrom / M8",
-    "path": "es/04-guias/comparativa-cinco-modelos-ccd.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Lista de comprobación de segunda mano",
-    "path": "es/04-guias/comprar-de-segunda-mano.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Detección de objetivo y codificación 6-bit",
-    "path": "es/04-guias/deteccion-objetivo-6bit.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Exposición y medición en la M9",
-    "path": "es/04-guias/exposicion-medicion.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "M Monochrom (CCD original): qué la hace distinta",
-    "path": "es/04-guias/guia-m-monochrom.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Ruido a ISO alto y rango utilizable",
-    "path": "es/04-guias/iso-alto-ruido.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Limpieza del sensor",
-    "path": "es/04-guias/limpieza-sensor.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "M8 o M9: cuál elegir",
-    "path": "es/04-guias/m8-o-m9.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "M9 / M9-P / M-E: cuál elegir",
-    "path": "es/04-guias/m9-m9p-me.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Menú de servicio (M240 / M10 / M11): mirar, no tocar [guía común]",
-    "path": "es/04-guias/menu-servicio.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Consulta de número de serie (cuerpo y objetivo)",
-    "path": "es/04-guias/numero-de-serie.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Canales de reparación y cómo enviar la cámara",
-    "path": "es/04-guias/reparacion-servicio.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Revelado DNG para principiantes",
-    "path": "es/04-guias/revelado-dng.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Tabla completa de códigos 6-bit",
-    "path": "es/04-guias/tabla-completa-codigos-6bit.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "Elegir una tarjeta SD",
-    "path": "es/04-guias/tarjetas-sd.md",
-    "lang": "es",
-    "model": "all"
-  },
-  {
-    "title": "05 · Comprobaciones de diagnóstico",
-    "path": "es/05-diagnostico/README.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Banda magenta en la foto: ¿qué hacer?",
-    "path": "es/05-diagnostico/banda-magenta.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Borde rojo y dominante en gran angular",
-    "path": "es/05-diagnostico/borde-rojo.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Comprobación de enfoque del telémetro (parche)",
-    "path": "es/05-diagnostico/comprobar-telemetro.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Cómo consultar el contador de disparos",
-    "path": "es/05-diagnostico/contador-disparos.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Comprobación de corrosión del CCD",
-    "path": "es/05-diagnostico/corrosion-ccd.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "Errores comunes: primeras comprobaciones",
-    "path": "es/05-diagnostico/errores-comunes.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "06 · Proyectos de investigación",
-    "path": "es/06-investigacion/README.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "AnyCam + OffLineM9 [Color M9]",
-    "path": "es/06-investigacion/anycam-offlinem9.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "leica-bedrock [Investigación M9] ⭐",
-    "path": "es/06-investigacion/leica-bedrock.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m-darkroom [Herramienta de color M9]",
-    "path": "es/06-investigacion/leica-m-darkroom.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m10-shutter-counter [herramienta M10]",
-    "path": "es/06-investigacion/leica-m10-shutter-counter.md",
-    "lang": "es",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m10-toolkit [investigación M10]",
-    "path": "es/06-investigacion/leica-m10-toolkit.md",
-    "lang": "es",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m11-ev-lock [investigación M11]",
-    "path": "es/06-investigacion/leica-m11-ev-lock.md",
-    "lang": "es",
-    "model": "m11"
-  },
-  {
-    "title": "leica-m240-shutter-counter [herramienta M240]",
-    "path": "es/06-investigacion/leica-m240-shutter-counter.md",
-    "lang": "es",
-    "model": "m240"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-atelier [firmware M8]",
-    "path": "es/06-investigacion/leica-m8-atelier.md",
+    "path": "es/01-firmware/leica-m8-atelier.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-firmware [Firmware M8]",
-    "path": "es/06-investigacion/leica-m8-firmware.md",
+    "path": "es/01-firmware/leica-m8-firmware.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
-    "title": "leica-m9-firmware [Investigación M9] ⭐",
-    "path": "es/06-investigacion/leica-m9-firmware.md",
+    "title": "leica-m9-film, firmware con filtros de película [firmware M9]",
+    "path": "es/01-firmware/leica-m9-film.md",
     "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-research-public [Investigación M9]",
-    "path": "es/06-investigacion/leica-m9-research-public.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-style-lut [Color M9]",
-    "path": "es/06-investigacion/leica-m9-style-lut.md",
-    "lang": "es",
-    "model": "m9"
-  },
-  {
-    "title": "LeicaHacks [Herramientas M8/M9]",
-    "path": "es/06-investigacion/leicahacks.md",
-    "lang": "es",
-    "model": "all"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "LeicaM8-mod [Firmware M8]",
-    "path": "es/06-investigacion/leicam8-mod.md",
+    "path": "es/01-firmware/leicam8-mod.md",
     "lang": "es",
-    "model": "m8"
-  },
-  {
-    "title": "m11-firmware-notes [investigación M11]",
-    "path": "es/06-investigacion/m11-firmware-notes.md",
-    "lang": "es",
-    "model": "m11"
-  },
-  {
-    "title": "M11ShutterCount [herramienta M11]",
-    "path": "es/06-investigacion/m11-shutter-count.md",
-    "lang": "es",
-    "model": "m11"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "m8-firmware-refresh [Firmware M8]",
-    "path": "es/06-investigacion/m8-firmware-refresh.md",
+    "path": "es/01-firmware/m8-firmware-refresh.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
+  },
+  {
+    "title": "(Nombre del firmware)",
+    "path": "es/01-firmware/plantilla-firmware-comunitario.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "firmware"
+  },
+  {
+    "title": "⭐ Método en placa: herramienta de reparación de píxeles calientes, negros, puntos de color y líneas M9",
+    "path": "es/02-herramientas-reparacion/M9-herramienta-reparacion.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9",
+    "path": "es/02-herramientas-reparacion/M9-reparacion-pixeles.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "02 · Herramientas y reparación",
+    "path": "es/02-herramientas-reparacion/README.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "CornerFix, corrección de color en gran angular [herramienta M8/M9]",
+    "path": "es/02-herramientas-reparacion/cornerfix.md",
+    "lang": "es",
+    "model": "all",
+    "type": "tools"
+  },
+  {
+    "title": "FixBadPixels, reparación en posproducción [herramienta M9]",
+    "path": "es/02-herramientas-reparacion/fixbadpixels.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m-darkroom [Herramienta de color M9]",
+    "path": "es/02-herramientas-reparacion/leica-m-darkroom.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m10-shutter-counter [herramienta M10]",
+    "path": "es/02-herramientas-reparacion/leica-m10-shutter-counter.md",
+    "lang": "es",
+    "model": "m10",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m240-shutter-counter [herramienta M240]",
+    "path": "es/02-herramientas-reparacion/leica-m240-shutter-counter.md",
+    "lang": "es",
+    "model": "m240",
+    "type": "tools"
+  },
+  {
+    "title": "libgphoto2, biblioteca de conexión [herramienta M9]",
+    "path": "es/02-herramientas-reparacion/libgphoto2.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M11ShutterCount [herramienta M11]",
+    "path": "es/02-herramientas-reparacion/m11-shutter-count.md",
+    "lang": "es",
+    "model": "m11",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng [Herramienta M8]",
-    "path": "es/06-investigacion/m8raw2dng.md",
+    "path": "es/02-herramientas-reparacion/m8raw2dng.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng2 [Herramienta M8]",
-    "path": "es/06-investigacion/m8raw2dng2.md",
+    "path": "es/02-herramientas-reparacion/m8raw2dng2.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "tools"
   },
   {
-    "title": "m9-simulation [Color M9]",
-    "path": "es/06-investigacion/m9-simulation.md",
+    "title": "M9 USB-Tethertool, herramienta de conexión [herramienta M9]",
+    "path": "es/02-herramientas-reparacion/m9-usb-tethertool.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "tools"
   },
   {
     "title": "msetter [herramienta M11]",
-    "path": "es/06-investigacion/msetter.md",
+    "path": "es/02-herramientas-reparacion/msetter.md",
     "lang": "es",
-    "model": "m11"
+    "model": "m11",
+    "type": "tools"
   },
   {
-    "title": "rangefinder fuentes M8",
-    "path": "es/06-investigacion/rangefinder.md",
+    "title": "(Nombre de la herramienta)",
+    "path": "es/02-herramientas-reparacion/plantilla-herramienta.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m9",
+    "type": "tools"
   },
   {
-    "title": "07 · Enlaces y recursos",
-    "path": "es/07-enlaces/README.md",
+    "title": "Reparación de defectos en cámara: dos métodos",
+    "path": "es/02-herramientas-reparacion/reparacion-defectos-en-camara.md",
     "lang": "es",
-    "model": "all"
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "Tabla de defectos en la tarjeta + firmware mejorado (método 2)",
+    "path": "es/02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "uncoded, corrección de metadatos de objetivo [herramienta M9]",
+    "path": "es/02-herramientas-reparacion/uncoded.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "03 · Guías y diagnóstico",
+    "path": "es/03-guias-diagnostico/README.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Pasos para actualizar el firmware",
+    "path": "es/03-guias-diagnostico/actualizar-firmware.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Adaptadores y objetivos de terceros",
+    "path": "es/03-guias-diagnostico/adaptadores-objetivos-terceros.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Almacenamiento prolongado y humedad",
+    "path": "es/03-guias-diagnostico/almacenamiento-humedad.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Banda magenta en la foto: ¿qué hacer?",
+    "path": "es/03-guias-diagnostico/banda-magenta.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Batería y cargador",
+    "path": "es/03-guias-diagnostico/bateria-cargador.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Borde rojo y dominante en gran angular",
+    "path": "es/03-guias-diagnostico/borde-rojo.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Comparativa de los cinco modelos CCD: M9 / M9-P / M-E / M Monochrom / M8",
+    "path": "es/03-guias-diagnostico/comparativa-cinco-modelos-ccd.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Lista de comprobación de segunda mano",
+    "path": "es/03-guias-diagnostico/comprar-de-segunda-mano.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Comprobación de enfoque del telémetro (parche)",
+    "path": "es/03-guias-diagnostico/comprobar-telemetro.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Cómo consultar el contador de disparos",
+    "path": "es/03-guias-diagnostico/contador-disparos.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Comprobación de corrosión del CCD",
+    "path": "es/03-guias-diagnostico/corrosion-ccd.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Detección de objetivo y codificación 6-bit",
+    "path": "es/03-guias-diagnostico/deteccion-objetivo-6bit.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Errores comunes: primeras comprobaciones",
+    "path": "es/03-guias-diagnostico/errores-comunes.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Exposición y medición en la M9",
+    "path": "es/03-guias-diagnostico/exposicion-medicion.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "M Monochrom (CCD original): qué la hace distinta",
+    "path": "es/03-guias-diagnostico/guia-m-monochrom.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Ruido a ISO alto y rango utilizable",
+    "path": "es/03-guias-diagnostico/iso-alto-ruido.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Limpieza del sensor",
+    "path": "es/03-guias-diagnostico/limpieza-sensor.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M8 o M9: cuál elegir",
+    "path": "es/03-guias-diagnostico/m8-o-m9.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M9 / M9-P / M-E: cuál elegir",
+    "path": "es/03-guias-diagnostico/m9-m9p-me.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Menú de servicio (M240 / M10 / M11): mirar, no tocar [guía común]",
+    "path": "es/03-guias-diagnostico/menu-servicio.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Consulta de número de serie (cuerpo y objetivo)",
+    "path": "es/03-guias-diagnostico/numero-de-serie.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
   },
   {
     "title": "08 · Preguntas frecuentes",
-    "path": "es/08-preguntas-frecuentes.md",
+    "path": "es/03-guias-diagnostico/preguntas-frecuentes.md",
     "lang": "es",
-    "model": "all"
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Canales de reparación y cómo enviar la cámara",
+    "path": "es/03-guias-diagnostico/reparacion-servicio.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "Revelado DNG para principiantes",
+    "path": "es/03-guias-diagnostico/revelado-dng.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Tabla completa de códigos 6-bit",
+    "path": "es/03-guias-diagnostico/tabla-completa-codigos-6bit.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "Elegir una tarjeta SD",
+    "path": "es/03-guias-diagnostico/tarjetas-sd.md",
+    "lang": "es",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "04 · Investigación e ingeniería inversa",
+    "path": "es/04-investigacion/README.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "AnyCam + OffLineM9 [Color M9]",
+    "path": "es/04-investigacion/anycam-offlinem9.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-bedrock [Investigación M9] ⭐",
+    "path": "es/04-investigacion/leica-bedrock.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m10-toolkit [investigación M10]",
+    "path": "es/04-investigacion/leica-m10-toolkit.md",
+    "lang": "es",
+    "model": "m10",
+    "type": "research"
+  },
+  {
+    "title": "leica-m11-ev-lock [investigación M11]",
+    "path": "es/04-investigacion/leica-m11-ev-lock.md",
+    "lang": "es",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-firmware [Investigación M9] ⭐",
+    "path": "es/04-investigacion/leica-m9-firmware.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-research-public [Investigación M9]",
+    "path": "es/04-investigacion/leica-m9-research-public.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-style-lut [Color M9]",
+    "path": "es/04-investigacion/leica-m9-style-lut.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "LeicaHacks [Herramientas M8/M9]",
+    "path": "es/04-investigacion/leicahacks.md",
+    "lang": "es",
+    "model": "all",
+    "type": "research"
+  },
+  {
+    "title": "m11-firmware-notes [investigación M11]",
+    "path": "es/04-investigacion/m11-firmware-notes.md",
+    "lang": "es",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "m9-simulation [Color M9]",
+    "path": "es/04-investigacion/m9-simulation.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "rangefinder fuentes M8",
+    "path": "es/04-investigacion/rangefinder.md",
+    "lang": "es",
+    "model": "m8",
+    "type": "research"
+  },
+  {
+    "title": "05 · Recursos y enlaces",
+    "path": "es/05-enlaces/README.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "links"
   },
   {
     "title": "Aviso",
     "path": "es/AVISO.md",
     "lang": "es",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Contribuir y corregir",
     "path": "es/CONTRIBUTING.md",
     "lang": "es",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Archivo comunitario Leica Serie M",
     "path": "es/README.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
   },
   {
     "title": "M10",
     "path": "es/modelos/M10.md",
     "lang": "es",
-    "model": "m10"
+    "model": "m10",
+    "type": "other"
   },
   {
     "title": "M11",
     "path": "es/modelos/M11.md",
     "lang": "es",
-    "model": "m11"
+    "model": "m11",
+    "type": "other"
   },
   {
     "title": "M240 (familia Typ 240)",
     "path": "es/modelos/M240.md",
     "lang": "es",
-    "model": "m240"
+    "model": "m240",
+    "type": "other"
   },
   {
     "title": "M8",
     "path": "es/modelos/M8.md",
     "lang": "es",
-    "model": "m8"
+    "model": "m8",
+    "type": "other"
   },
   {
     "title": "M9",
     "path": "es/modelos/M9.md",
     "lang": "es",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
   },
   {
     "title": "Modelos",
     "path": "es/modelos/README.md",
     "lang": "es",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "Común a todos los modelos",
     "path": "es/modelos/comun.md",
     "lang": "es",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
-    "title": "01 · 固件下载",
-    "path": "01-固件下载/README.md",
-    "lang": "zh",
-    "model": "m9"
+    "title": "Índice de todos los proyectos",
+    "path": "es/todos-los-proyectos.md",
+    "lang": "es",
+    "model": "m9",
+    "type": "guides"
   },
   {
     "title": "Leica-M-FilmLab 胶片风格固件",
-    "path": "02-社区固件/Leica-M-FilmLab-胶片固件.md",
+    "path": "01-固件/Leica-M-FilmLab-胶片固件.md",
     "lang": "zh",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "Leica M9 Pro Max 增强固件",
-    "path": "02-社区固件/Leica-M9-Pro-Max.md",
+    "path": "01-固件/Leica-M9-Pro-Max.md",
     "lang": "zh",
-    "model": "m9"
+    "model": "m9",
+    "type": "firmware"
   },
   {
-    "title": "02 · 社区固件（胶片滤镜等改版固件）",
-    "path": "02-社区固件/README.md",
+    "title": "01 · 固件",
+    "path": "01-固件/README.md",
     "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-film 胶片滤镜固件 [M9 固件]",
-    "path": "02-社区固件/leica-m9-film.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "（固件名）",
-    "path": "02-社区固件/模板-社区固件页.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "CornerFix 广角偏色校正 [M8/M9 工具]",
-    "path": "03-修复工具/CornerFix广角偏色校正.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "FixBadPixels 后期坏点修复 [M9 工具]",
-    "path": "03-修复工具/FixBadPixels后期修复.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "M9 USB-Tethertool 联机工具 [M9 工具]",
-    "path": "03-修复工具/M9-USB-Tethertool联机工具.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "M9 亮点坏线简单修复工具",
-    "path": "03-修复工具/M9亮点坏线简单修复工具.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "⭐ 板载法：M9 亮点、黑点、坏线修复工具",
-    "path": "03-修复工具/M9亮点黑点坏线修复工具.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "03 · 修复工具（亮点 / 坏点 / 坏线）",
-    "path": "03-修复工具/README.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "libgphoto2 联机库 [M9 工具]",
-    "path": "03-修复工具/libgphoto2联机库.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "uncoded 镜头元数据修正 [M9 工具]",
-    "path": "03-修复工具/uncoded镜头元数据修正.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "卡上坏点表 + 增强固件（方法二）",
-    "path": "03-修复工具/卡上坏点表增强固件.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "机内坏点修复：两种方法",
-    "path": "03-修复工具/机内坏点修复两种方法.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "（工具名）",
-    "path": "03-修复工具/模板-修复工具页.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "DNG 后期入门",
-    "path": "04-新手指南/DNG后期入门.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "M Monochrom（CCD 一代）使用要点",
-    "path": "04-新手指南/M-Monochrom使用要点.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "M8 与 M9 怎么选",
-    "path": "04-新手指南/M8与M9怎么选.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "M9 / M9-P / M-E 怎么选",
-    "path": "04-新手指南/M9-M9P-ME怎么选.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "04 · 新手指南",
-    "path": "04-新手指南/README.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "SD 卡怎么选",
-    "path": "04-新手指南/SD卡怎么选.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "二手验机清单",
-    "path": "04-新手指南/二手验机清单.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "五机型总对比：M9 / M9-P / M-E / M Monochrom / M8",
-    "path": "04-新手指南/五机型总对比.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "传感器清洁",
-    "path": "04-新手指南/传感器清洁.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "全部镜头 6-bit 编码表",
-    "path": "04-新手指南/全部镜头6bit编码表.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "固件升级步骤",
-    "path": "04-新手指南/固件升级步骤.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "M9 曝光与测光",
-    "path": "04-新手指南/曝光与测光.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "服务菜单（M240 / M10 / M11）：只看不改 [跨机型指南]",
-    "path": "04-新手指南/服务菜单只看不改.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "电池与充电器",
-    "path": "04-新手指南/电池与充电器.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "维修渠道与送修流程",
-    "path": "04-新手指南/维修渠道与送修流程.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "机身与镜头编号查询",
-    "path": "04-新手指南/编号查询.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "镜头识别与 6-bit 编码",
-    "path": "04-新手指南/镜头识别与6bit编码.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "镜头转接与副厂镜头",
-    "path": "04-新手指南/镜头转接与副厂镜头.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "长期存放与防潮",
-    "path": "04-新手指南/长期存放与防潮.md",
-    "lang": "zh",
-    "model": "all"
-  },
-  {
-    "title": "高 ISO 噪点与可用范围",
-    "path": "04-新手指南/高ISO噪点与可用范围.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "CCD 脱膜自查",
-    "path": "05-故障自查/CCD脱膜自查.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "05 · 故障自查",
-    "path": "05-故障自查/README.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "常见报错自查",
-    "path": "05-故障自查/常见报错自查.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "快门数怎么看（工程模式如何进入）",
-    "path": "05-故障自查/快门数怎么看.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "画面出现洋红色色带怎么办？",
-    "path": "05-故障自查/洋红色色带.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "红移与广角偏色",
-    "path": "05-故障自查/红移与广角偏色.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "黄斑对焦自查",
-    "path": "05-故障自查/黄斑对焦自查.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "06 · 研究项目收录",
-    "path": "06-研究工具/README.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "AnyCam + OffLineM9 [M9 色彩]",
-    "path": "06-研究工具/anycam-offlinem9.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-bedrock [M9 研究] ⭐",
-    "path": "06-研究工具/leica-bedrock.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m-darkroom [M9 色彩工具]",
-    "path": "06-研究工具/leica-m-darkroom.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m10-shutter-counter [M10 工具]",
-    "path": "06-研究工具/leica-m10-shutter-counter.md",
-    "lang": "zh",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m10-toolkit [M10 研究]",
-    "path": "06-研究工具/leica-m10-toolkit.md",
-    "lang": "zh",
-    "model": "m10"
-  },
-  {
-    "title": "leica-m11-ev-lock [M11 研究]",
-    "path": "06-研究工具/leica-m11-ev-lock.md",
-    "lang": "zh",
-    "model": "m11"
-  },
-  {
-    "title": "leica-m240-shutter-counter [M240 工具]",
-    "path": "06-研究工具/leica-m240-shutter-counter.md",
-    "lang": "zh",
-    "model": "m240"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-atelier [M8 固件]",
-    "path": "06-研究工具/leica-m8-atelier.md",
+    "path": "01-固件/leica-m8-atelier.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "leica-m8-firmware [M8 固件]",
-    "path": "06-研究工具/leica-m8-firmware.md",
+    "path": "01-固件/leica-m8-firmware.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
   },
   {
-    "title": "leica-m9-firmware [M9 研究] ⭐",
-    "path": "06-研究工具/leica-m9-firmware.md",
+    "title": "leica-m9-film 胶片滤镜固件 [M9 固件]",
+    "path": "01-固件/leica-m9-film.md",
     "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-research-public [M9 研究]",
-    "path": "06-研究工具/leica-m9-research-public.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "leica-m9-style-lut [M9 色彩]",
-    "path": "06-研究工具/leica-m9-style-lut.md",
-    "lang": "zh",
-    "model": "m9"
-  },
-  {
-    "title": "LeicaHacks [M8/M9 工具]",
-    "path": "06-研究工具/leicahacks.md",
-    "lang": "zh",
-    "model": "all"
+    "model": "m9",
+    "type": "firmware"
   },
   {
     "title": "LeicaM8-mod [M8 固件]",
-    "path": "06-研究工具/leicam8-mod.md",
+    "path": "01-固件/leicam8-mod.md",
     "lang": "zh",
-    "model": "m8"
-  },
-  {
-    "title": "m11-firmware-notes [M11 研究]",
-    "path": "06-研究工具/m11-firmware-notes.md",
-    "lang": "zh",
-    "model": "m11"
-  },
-  {
-    "title": "M11ShutterCount [M11 工具]",
-    "path": "06-研究工具/m11-shutter-count.md",
-    "lang": "zh",
-    "model": "m11"
+    "model": "m8",
+    "type": "firmware"
   },
   {
     "title": "m8-firmware-refresh [M8 固件]",
-    "path": "06-研究工具/m8-firmware-refresh.md",
+    "path": "01-固件/m8-firmware-refresh.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m8",
+    "type": "firmware"
+  },
+  {
+    "title": "01 · 固件下载",
+    "path": "01-固件/官方固件下载.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "firmware"
+  },
+  {
+    "title": "（固件名）",
+    "path": "01-固件/模板-社区固件页.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "firmware"
+  },
+  {
+    "title": "CornerFix 广角偏色校正 [M8/M9 工具]",
+    "path": "02-工具与修复/CornerFix广角偏色校正.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "tools"
+  },
+  {
+    "title": "FixBadPixels 后期坏点修复 [M9 工具]",
+    "path": "02-工具与修复/FixBadPixels后期修复.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M9 USB-Tethertool 联机工具 [M9 工具]",
+    "path": "02-工具与修复/M9-USB-Tethertool联机工具.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M9 亮点坏线简单修复工具",
+    "path": "02-工具与修复/M9亮点坏线简单修复工具.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "⭐ 板载法：M9 亮点、黑点、坏线修复工具",
+    "path": "02-工具与修复/M9亮点黑点坏线修复工具.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "02 · 工具与修复",
+    "path": "02-工具与修复/README.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m-darkroom [M9 色彩工具]",
+    "path": "02-工具与修复/leica-m-darkroom.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m10-shutter-counter [M10 工具]",
+    "path": "02-工具与修复/leica-m10-shutter-counter.md",
+    "lang": "zh",
+    "model": "m10",
+    "type": "tools"
+  },
+  {
+    "title": "leica-m240-shutter-counter [M240 工具]",
+    "path": "02-工具与修复/leica-m240-shutter-counter.md",
+    "lang": "zh",
+    "model": "m240",
+    "type": "tools"
+  },
+  {
+    "title": "libgphoto2 联机库 [M9 工具]",
+    "path": "02-工具与修复/libgphoto2联机库.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "M11ShutterCount [M11 工具]",
+    "path": "02-工具与修复/m11-shutter-count.md",
+    "lang": "zh",
+    "model": "m11",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng [M8 工具]",
-    "path": "06-研究工具/m8raw2dng.md",
+    "path": "02-工具与修复/m8raw2dng.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m8",
+    "type": "tools"
   },
   {
     "title": "m8raw2dng2 [M8 工具]",
-    "path": "06-研究工具/m8raw2dng2.md",
+    "path": "02-工具与修复/m8raw2dng2.md",
     "lang": "zh",
-    "model": "m8"
-  },
-  {
-    "title": "m9-simulation [M9 色彩]",
-    "path": "06-研究工具/m9-simulation.md",
-    "lang": "zh",
-    "model": "m9"
+    "model": "m8",
+    "type": "tools"
   },
   {
     "title": "msetter [M11 工具]",
-    "path": "06-研究工具/msetter.md",
+    "path": "02-工具与修复/msetter.md",
     "lang": "zh",
-    "model": "m11"
+    "model": "m11",
+    "type": "tools"
   },
   {
-    "title": "rangefinder M8 研究资料",
-    "path": "06-研究工具/rangefinder.md",
+    "title": "uncoded 镜头元数据修正 [M9 工具]",
+    "path": "02-工具与修复/uncoded镜头元数据修正.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m9",
+    "type": "tools"
   },
   {
-    "title": "07 · 资料链接",
-    "path": "07-资料链接/README.md",
+    "title": "卡上坏点表 + 增强固件（方法二）",
+    "path": "02-工具与修复/卡上坏点表增强固件.md",
     "lang": "zh",
-    "model": "all"
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "机内坏点修复：两种方法",
+    "path": "02-工具与修复/机内坏点修复两种方法.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "（工具名）",
+    "path": "02-工具与修复/模板-修复工具页.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "tools"
+  },
+  {
+    "title": "CCD 脱膜自查",
+    "path": "03-指南与自查/CCD脱膜自查.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "DNG 后期入门",
+    "path": "03-指南与自查/DNG后期入门.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M Monochrom（CCD 一代）使用要点",
+    "path": "03-指南与自查/M-Monochrom使用要点.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "M8 与 M9 怎么选",
+    "path": "03-指南与自查/M8与M9怎么选.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "M9 / M9-P / M-E 怎么选",
+    "path": "03-指南与自查/M9-M9P-ME怎么选.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "03 · 指南与自查",
+    "path": "03-指南与自查/README.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "SD 卡怎么选",
+    "path": "03-指南与自查/SD卡怎么选.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "二手验机清单",
+    "path": "03-指南与自查/二手验机清单.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "五机型总对比：M9 / M9-P / M-E / M Monochrom / M8",
+    "path": "03-指南与自查/五机型总对比.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "传感器清洁",
+    "path": "03-指南与自查/传感器清洁.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "全部镜头 6-bit 编码表",
+    "path": "03-指南与自查/全部镜头6bit编码表.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "固件升级步骤",
+    "path": "03-指南与自查/固件升级步骤.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "常见报错自查",
+    "path": "03-指南与自查/常见报错自查.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
   },
   {
     "title": "08 · 常见问题",
-    "path": "08-常见问题.md",
+    "path": "03-指南与自查/常见问题.md",
     "lang": "zh",
-    "model": "all"
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "快门数怎么看（工程模式如何进入）",
+    "path": "03-指南与自查/快门数怎么看.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "M9 曝光与测光",
+    "path": "03-指南与自查/曝光与测光.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "服务菜单（M240 / M10 / M11）：只看不改 [跨机型指南]",
+    "path": "03-指南与自查/服务菜单只看不改.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "画面出现洋红色色带怎么办？",
+    "path": "03-指南与自查/洋红色色带.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "电池与充电器",
+    "path": "03-指南与自查/电池与充电器.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "红移与广角偏色",
+    "path": "03-指南与自查/红移与广角偏色.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "维修渠道与送修流程",
+    "path": "03-指南与自查/维修渠道与送修流程.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "机身与镜头编号查询",
+    "path": "03-指南与自查/编号查询.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "镜头识别与 6-bit 编码",
+    "path": "03-指南与自查/镜头识别与6bit编码.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "镜头转接与副厂镜头",
+    "path": "03-指南与自查/镜头转接与副厂镜头.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "长期存放与防潮",
+    "path": "03-指南与自查/长期存放与防潮.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "guides"
+  },
+  {
+    "title": "高 ISO 噪点与可用范围",
+    "path": "03-指南与自查/高ISO噪点与可用范围.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "黄斑对焦自查",
+    "path": "03-指南与自查/黄斑对焦自查.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
+  },
+  {
+    "title": "04 · 研究与逆向",
+    "path": "04-研究与逆向/README.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "AnyCam + OffLineM9 [M9 色彩]",
+    "path": "04-研究与逆向/anycam-offlinem9.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-bedrock [M9 研究] ⭐",
+    "path": "04-研究与逆向/leica-bedrock.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m10-toolkit [M10 研究]",
+    "path": "04-研究与逆向/leica-m10-toolkit.md",
+    "lang": "zh",
+    "model": "m10",
+    "type": "research"
+  },
+  {
+    "title": "leica-m11-ev-lock [M11 研究]",
+    "path": "04-研究与逆向/leica-m11-ev-lock.md",
+    "lang": "zh",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-firmware [M9 研究] ⭐",
+    "path": "04-研究与逆向/leica-m9-firmware.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-research-public [M9 研究]",
+    "path": "04-研究与逆向/leica-m9-research-public.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "leica-m9-style-lut [M9 色彩]",
+    "path": "04-研究与逆向/leica-m9-style-lut.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "LeicaHacks [M8/M9 工具]",
+    "path": "04-研究与逆向/leicahacks.md",
+    "lang": "zh",
+    "model": "all",
+    "type": "research"
+  },
+  {
+    "title": "m11-firmware-notes [M11 研究]",
+    "path": "04-研究与逆向/m11-firmware-notes.md",
+    "lang": "zh",
+    "model": "m11",
+    "type": "research"
+  },
+  {
+    "title": "m9-simulation [M9 色彩]",
+    "path": "04-研究与逆向/m9-simulation.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "research"
+  },
+  {
+    "title": "rangefinder M8 研究资料",
+    "path": "04-研究与逆向/rangefinder.md",
+    "lang": "zh",
+    "model": "m8",
+    "type": "research"
+  },
+  {
+    "title": "05 · 资料与链接",
+    "path": "05-资料与链接/README.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "links"
   },
   {
     "title": "投稿与纠错",
     "path": "CONTRIBUTING.md",
     "lang": "zh",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "徕卡 M 系列社区存档",
     "path": "README.md",
     "lang": "zh",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
+  },
+  {
+    "title": "全项目索引",
+    "path": "全项目索引.md",
+    "lang": "zh",
+    "model": "m9",
+    "type": "guides"
   },
   {
     "title": "声明",
     "path": "声明.md",
     "lang": "zh",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "M10",
     "path": "机型/M10.md",
     "lang": "zh",
-    "model": "m10"
+    "model": "m10",
+    "type": "other"
   },
   {
     "title": "M11",
     "path": "机型/M11.md",
     "lang": "zh",
-    "model": "m11"
+    "model": "m11",
+    "type": "other"
   },
   {
     "title": "M240（Typ 240 家族）",
     "path": "机型/M240.md",
     "lang": "zh",
-    "model": "m240"
+    "model": "m240",
+    "type": "other"
   },
   {
     "title": "M8",
     "path": "机型/M8.md",
     "lang": "zh",
-    "model": "m8"
+    "model": "m8",
+    "type": "other"
   },
   {
     "title": "M9",
     "path": "机型/M9.md",
     "lang": "zh",
-    "model": "m9"
+    "model": "m9",
+    "type": "other"
   },
   {
     "title": "机型入口",
     "path": "机型/README.md",
     "lang": "zh",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   },
   {
     "title": "跨机型公共",
     "path": "机型/跨机型公共.md",
     "lang": "zh",
-    "model": "all"
+    "model": "all",
+    "type": "other"
   }
 ]
