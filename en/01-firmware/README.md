@@ -46,7 +46,7 @@ official firmware in [01-firmware](official-firmware.md) to avoid confusion.
 |---|---|---|---|---|
 | [Leica-M-FilmLab film-look firmware](Leica-M-FilmLab.md) | shanleiguang | M9: 4 B&W + 4 colour film looks (combinable); MM: 4 B&W film looks | https://github.com/shanleiguang/Leica-M-FilmLab | Introduction listed; download from the original repository |
 | ⭐ [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | @LiJianle | UI redesign, WB offset, in-camera bad-pixel masking, per-shot hot-pixel repair, new lens table | https://github.com/LiJianle/leica-m9 | Collected, [download from Releases](https://github.com/LiJianle/leica-m9/releases) |
-| [leica-m9-film film-filter firmware](leica-m9-film.md) | @ZexinLiu725 | External film filters on the Pro Max foundation (GR positive/negative, Kodak 5207/TX400/UM400) in an SD-card FILM folder | https://github.com/ZexinLiu725/leica-m9-film | Introduction and link only, no firmware mirrored; no license stated and no source seen, awaiting author confirmation |
+| [leica-m9-film film-filter firmware](leica-m9-film.md) | @ZexinLiu725 | External film filters on the Pro Max foundation (GR positive/negative, Kodak 5207/TX400/UM400) in an SD-card FILM folder | https://github.com/ZexinLiu725/leica-m9-film | Introduction and link only, no firmware mirrored; MIT open source, source and promo images in the original repository |
 
 ## Want to contribute your firmware?
 

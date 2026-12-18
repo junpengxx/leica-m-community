@@ -12,7 +12,7 @@ En una frase: firmware comunitario que añade filtros de película a la M9; los 
 |---|---|
 | Autor | @ZexinLiu725 |
 | Repositorio original | https://github.com/ZexinLiu725/leica-m9-film |
-| Licencia | Sin licencia indicada en el repositorio original (sin archivo LICENSE); solo hay un binario UPD y no se ve código fuente, así que fuente y licencia quedan pendientes de confirmación del autor — no debe llamarse firmware de código abierto |
+| Licencia | MIT (LICENSE añadido por el autor el 2026-12-18); código en src/film-sd/ y tools/, imágenes promocionales en promo/, compilación en BUILDING.md; licencia de Pro Max en third-party/ |
 | Aplicable a | Leica M9 (alcance declarado por el autor; M9-P / M-E / M Monochrom sin verificar) |
 | Base | Sobre el [firmware mejorado Leica M9 Pro Max](Leica-M9-Pro-Max.md) de LiJianle; el autor acredita su menú, balance de blancos, JPEG y perfiles |
 
@@ -24,7 +24,8 @@ El autor añade filtros externos sobre la base Pro Max: película positiva GR (v
 
 - Qué hace: colores de película directos en el JPEG de la M9, con filtros externos sin reflashear.
 - Precauciones: flashear firmware modificado conlleva riesgo de dejar la cámara inutilizable y perder garantía; carga completa y tarjeta con firmware oficial lista para revertir. Descarga e instrucciones solo según el repositorio del autor; este archivo no ofrece descarga de firmware.
-- Licencia: sin licencia indicada ni código a la vista; esta página es solo presentación y enlace, y se actualizará si el autor añade licencia o pide cambios/retirada.
+- Licencia: código abierto MIT; esta página solo presenta y enlaza, sin espejar firmware.
+- El autor indica que la RC3 actual aún no tiene verificación en cámara real; el simulador no es prueba. Carga completa y firmware oficial listo para revertir.
 
 ## Proyectos relacionados
 

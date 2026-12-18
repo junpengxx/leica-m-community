@@ -12,7 +12,7 @@ In one line: community firmware adding film filters to the M9; filter files live
 |---|---|
 | Author | @ZexinLiu725 |
 | Original repository | https://github.com/ZexinLiu725/leica-m9-film |
-| License | No license stated in the original repository (no LICENSE file); the repository contains only a UPD binary and no source seen, so source and license await the author's confirmation — it should not be called open-source firmware |
+| License | MIT (LICENSE added by the author on 2026-12-18); source in src/film-sd/ and tools/, promo images in promo/, build notes in BUILDING.md; upstream Pro Max licence kept in third-party/ |
 | Applies to | Leica M9 (author's stated scope; M9-P / M-E / M Monochrom unverified, to be confirmed) |
 | Foundation | Built on LiJianle's [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md); the author credits its menu, white balance, JPEG and Profile linkage |
 
@@ -24,7 +24,8 @@ The author layers external film filters on the Pro Max foundation: GR positive f
 
 - What it does: film-look colours straight out of the M9 JPEG pipeline, with external filters that avoid reflashing.
 - Cautions: flashing modified firmware carries bricking and warranty risk; charge fully and keep an official-firmware card ready for rollback. Downloads and flashing instructions are solely as in the author's repository; this archive provides no firmware download.
-- License status: no license stated and no source seen; this page is introduction and link only, and will be updated if the author adds a license or asks for changes/removal.
+- License status: open source under MIT; this page introduces and links back only, no firmware mirrored.
+- The author notes the current RC3 has no reported real-camera verification yet; simulator results are not proof. Charge fully and keep official firmware ready for rollback.
 
 ## Related projects
 
