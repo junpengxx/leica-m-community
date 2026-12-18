@@ -18,4 +18,4 @@ Lo siguiente es solo para la familia M9 y no se aplica a otros modelos; ver la [
 
 ## Estado de la cobertura
 
-Estas páginas nacieron como material de la zona M9; sus partes comunes se reúnen aquí. Las páginas sobre comportamiento CCD, menús de la M9, baterías y otros temas específicos de modelo se quedan bajo la [página M9](M9.md) y no se hacen pasar por generales. Si una página no se aplica a tu modelo, las correcciones son bienvenidas — ver [Contribuir](../CONTRIBUTING.md).
+Los temas específicos de modelo, como el comportamiento CCD, los menús de la M9 y las baterías, están en la [página M9](M9.md). Si una página no se aplica a tu modelo, las correcciones son bienvenidas — ver [Contribuir](../CONTRIBUTING.md).

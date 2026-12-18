@@ -4,7 +4,7 @@
 
 [Back to home](../README.md)
 
-This community archive now covers the full Leica digital M range (film M cameras are not included). The existing sections (01–08) stay where they are and form the M9 area, the most complete part; other models start from this page, with their coverage stated honestly.
+Entry points for the full Leica digital M range (film M cameras are not included) — choose your model.
 
 | Model | Applies to | Coverage |
 |---|---|---|

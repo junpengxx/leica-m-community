@@ -1,7 +1,5 @@
 <p align="center"><a href="../README.md">🇨🇳 中文</a> | <a href="../en/README.md">🇬🇧 English</a> | 🇪🇸 Español</p>
 
-> 📢 El repositorio se ha reorganizado en cinco secciones (Firmware / Herramientas y reparación / Guías y diagnóstico / Investigación / Recursos y enlaces). Los enlaces antiguos ya no funcionan; entra desde esta página.
-
 <h1 align="center">Archivo comunitario Leica Serie M</h1>
 
 <p align="center">
@@ -33,23 +31,21 @@
   <a href="03-guias-diagnostico/preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
 </p>
 
-Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen. El material existente de la M9 se queda donde está, con los enlaces intactos; la M240 acaba de abrirse y ya hay proyectos M10/M11 archivados.
+Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen.
 
 > [!IMPORTANT]
 > Archivo comunitario no oficial, no es la web de Leica. El firmware oficial más reciente de cada modelo está en [Descarga de firmware](01-firmware/firmware-oficial.md) (M9 más reciente: **1.216**).
 
 ## Elige tu modelo
 
-> GitHub no admite un menú desplegable real, así que esta sección expandible hace sus veces; la [página principal](https://junpengxx.github.io/leica-m-community/es/) sí tiene menú desplegable de modelos.
-
 <details>
-<summary><strong>Despliega para elegir tu modelo</strong> (haz clic aquí)</summary>
+<summary><strong>Elige tu modelo</strong></summary>
 
 | Modelo | Cobertura | Entrada |
 | --- | --- | --- |
 | Familia M8 (M8 / M8.2) | Ya recopilado | [Entrar en M8](modelos/M8.md) |
 | Familia M9 (M9 / M9-P / M-E / M Monochrom) | Lo más completo | [Entrar en M9](modelos/M9.md) |
-| Familia M240 (M240 / M-P / M262 / M-D / M Monochrom) | Recién abierto, en construcción | [Entrar en M240](modelos/M240.md) |
+| Familia M240 (M240 / M-P / M262 / M-D / M Monochrom) | Ya recopilado | [Entrar en M240](modelos/M240.md) |
 | Familia M10 (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Proyectos archivados | [Entrar en M10](modelos/M10.md) |
 | Familia M11 (M11 / M11-P / M11-D / M11 Monochrom) | Proyectos archivados | [Entrar en M11](modelos/M11.md) |
 | Común a todos los modelos (codificación de objetivos, adaptadores, cuidado, etc.) | Material compartido | [Entrar en lo común](modelos/comun.md) |
@@ -195,9 +191,7 @@ proyectos en sus propios repositorios para apoyarlos.
 ¿Has encontrado un error, quieres añadir experiencia de primera mano o eres
 autor de una herramienta/firmware y quieres reclamar o retirar tu obra?
 Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
-Este archivo se mantiene en chino, inglés y español en paralelo; las tres
-versiones se mantienen sincronizadas. Versión en chino: [../README.md](../README.md),
-versión en inglés: [../en/README.md](../en/README.md).
+中文: [../README.md](../README.md) · English: [../en/README.md](../en/README.md)
 
 ## Palabras clave
 

@@ -18,4 +18,4 @@ The following are M9-family only and do not apply to other models; see the [M9 p
 
 ## Coverage status
 
-These pages began as M9-area material; their cross-model parts are gathered here. Pages about CCD behaviour, M9 menus, batteries and other model-specific topics stay under the [M9 page](M9.md) and are not passed off as general. If a page does not apply to your model, corrections are welcome — see [Contributing](../CONTRIBUTING.md).
+Model-specific topics such as CCD behaviour, M9 menus and batteries are on the [M9 page](M9.md). If a page does not apply to your model, corrections are welcome — see [Contributing](../CONTRIBUTING.md).

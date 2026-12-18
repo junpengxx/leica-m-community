@@ -9,8 +9,6 @@
 
 <p align="center"><strong>🌐 展示主页：<a href="https://junpengxx.github.io/leica-m-community/">junpengxx.github.io/leica-m-community</a></strong></p>
 
-> 📢 仓库结构已更新为五类目录（固件 / 工具与修复 / 指南与自查 / 研究与逆向 / 资料与链接），旧链接已失效，请从本页进入。
-
 <p align="center">
   <img src="assets/banner-v5.png" alt="Leica M Series Community Archive 徕卡 M 系列社区存档 — 数码 M 全系 M8 M9 M240 M10 M11，firmware 固件、hot pixel repair 坏点修复、CCD corrosion 脱膜腐蚀" width="100%">
 </p>
@@ -33,23 +31,21 @@
   <a href="03-指南与自查/常见问题.md"><strong>常见问题</strong></a>
 </p>
 
-给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语同步，欢迎投稿、纠错与作者认领。胶片 M 不收录。现有 M9 资料原地保留、链接不变，M240 新开，M10/M11 已有收录。
+给徕卡数码 M 全系用户（M8 / M9 家族 / M240 家族 / M10 家族 / M11 家族）的社区资料库：官方与社区固件、修复与联机工具、色彩与固件研究、使用指南、故障自查、维修资源——全部署名收录，中/英/西三语，欢迎投稿、纠错与作者认领。胶片 M 不收录。
 
 > [!IMPORTANT]
 > 这是社区存档，不是徕卡官方网站。各机型官方最新固件见[固件下载](01-固件/官方固件下载.md)（M9 最新 **1.216**）。
 
 ## 选你的机型
 
-> GitHub 页面不支持真下拉菜单，这里用展开区模拟；[展示主页](https://junpengxx.github.io/leica-m-community/)有真下拉菜单选机型。
-
 <details>
-<summary><strong>展开选机型</strong>（点这里选你的机型）</summary>
+<summary><strong>选机型</strong></summary>
 
 | 机型 | 资料状态 | 入口 |
 | --- | --- | --- |
 | M8 家族（M8 / M8.2） | 已有收录 | [进入 M8](机型/M8.md) |
 | M9 家族（M9 / M9-P / M-E / M Monochrom） | 资料最全 | [进入 M9](机型/M9.md) |
-| M240 家族（M240 / M-P / M262 / M-D / M Monochrom） | 新开，建设中 | [进入 M240](机型/M240.md) |
+| M240 家族（M240 / M-P / M262 / M-D / M Monochrom） | 已有收录 | [进入 M240](机型/M240.md) |
 | M10 家族（M10 / M10-P / M10-D / M10-R / M10 Monochrom） | 已有收录 | [进入 M10](机型/M10.md) |
 | M11 家族（M11 / M11-P / M11-D / M11 Monochrom） | 已有收录 | [进入 M11](机型/M11.md) |
 | 跨机型公共（镜头编码、转接、保养等通用资料） | 通用资料 | [进入跨机型公共](机型/跨机型公共.md) |
@@ -193,7 +189,7 @@
 感谢以上作者的公开工作，各项目请去原仓库点 Star 支持。
 发现错误、想补充实测经验、你是工具/固件作者想认领或下架：
 看 [CONTRIBUTING.md](CONTRIBUTING.md)。
-本仓中文 / English / Español 三语同步维护，改一处改三处；英文版在 [en/](en/README.md)，西班牙语版在 [es/](es/README.md)。
+English: [en/](en/README.md) · Español: [es/](es/README.md)
 
 ## 关键词
 

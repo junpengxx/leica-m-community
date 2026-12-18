@@ -1,7 +1,5 @@
 <p align="center"><a href="../README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../es/README.md">🇪🇸 Español</a></p>
 
-> 📢 The repository has been reorganized into five sections (Firmware / Tools & Repair / Guides & Troubleshooting / Research / Resources & Links). Old links no longer work — please start from this page.
-
 <h1 align="center">Leica M Series Community Archive</h1>
 
 <p align="center">
@@ -33,23 +31,21 @@
   <a href="03-guides-troubleshooting/faq.md"><strong>FAQ</strong></a>
 </p>
 
-A community archive for all digital Leica M owners (M8 / M9 family / M240 family / M10 family / M11 family): official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Film M bodies are not included. Existing M9 material stays where it is with links unchanged; M240 is newly opened, and M10/M11 projects are archived.
+A community archive for all digital Leica M owners (M8 / M9 family / M240 family / M10 family / M11 family): official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Film M bodies are not included.
 
 > [!IMPORTANT]
 > Unofficial community archive, not a Leica website. For the latest official firmware of each model see [Firmware downloads](01-firmware/official-firmware.md) (M9 latest: **1.216**).
 
 ## Choose your model
 
-> GitHub does not support a real dropdown menu, so this expandable section stands in for one; the [showcase homepage](https://junpengxx.github.io/leica-m-community/en/) has a real model dropdown.
-
 <details>
-<summary><strong>Expand to choose your model</strong> (click here)</summary>
+<summary><strong>Choose your model</strong></summary>
 
 | Model | Coverage | Entry |
 | --- | --- | --- |
 | M8 family (M8 / M8.2) | Already collected | [Enter M8](models/M8.md) |
 | M9 family (M9 / M9-P / M-E / M Monochrom) | Most complete | [Enter M9](models/M9.md) |
-| M240 family (M240 / M-P / M262 / M-D / M Monochrom) | Newly opened, under construction | [Enter M240](models/M240.md) |
+| M240 family (M240 / M-P / M262 / M-D / M Monochrom) | Already collected | [Enter M240](models/M240.md) |
 | M10 family (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Archived projects | [Enter M10](models/M10.md) |
 | M11 family (M11 / M11-P / M11-D / M11 Monochrom) | Archived projects | [Enter M11](models/M11.md) |
 | Cross-model commons (lens coding, adapters, care, etc.) | Shared material | [Enter cross-model commons](models/common.md) |
@@ -195,9 +191,7 @@ in their own repositories to support them.
 Found an error, want to add first-hand experience, or are you a tool/firmware
 author who wants to claim or remove your work? See
 [CONTRIBUTING.md](CONTRIBUTING.md).
-This archive is maintained in Chinese, English and Spanish in parallel;
-the three versions are kept in sync. Chinese version: [../README.md](../README.md),
-Spanish version: [../es/README.md](../es/README.md).
+中文: [../README.md](../README.md) · Español: [../es/README.md](../es/README.md)
 
 ## Keywords
 

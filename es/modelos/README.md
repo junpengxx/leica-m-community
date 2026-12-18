@@ -4,7 +4,7 @@
 
 [Volver al inicio](../README.md)
 
-Este archivo comunitario cubre ahora toda la gama Leica M digital (las M de película no se incluyen). Las secciones existentes (01–08) se quedan donde están y forman la zona M9, la más completa; los demás modelos parten de esta página, con su cobertura indicada con honestidad.
+Entradas para toda la gama Leica M digital (las M de película no se incluyen): elige tu modelo.
 
 | Modelo | Modelos incluidos | Cobertura |
 |---|---|---|
