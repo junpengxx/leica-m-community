@@ -29,7 +29,7 @@ and where the risk lies.
   flash enhanced firmware; the camera detects defects itself, the table
   lives on the SD card and loads at power-on, and the calibration archive
   stays byte-for-byte untouched. All in-camera, deleting the file disables
-  it, and per-shot repair can fix transient hot pixels. The cost: it depends
+  it. The cost: it depends
   on enhanced firmware, the table travels with the card, single points only,
   capped at 4,096 points.
 
@@ -37,27 +37,26 @@ and where the risk lies.
 
 | Aspect | Method 1: fixed table written in | Method 2: card table + enhanced firmware |
 |---|---|---|
-| Detection | Computer: dark + flat-field frames, multi-frame consistency, grouped | In-camera: 3 flat-field DNGs, single threshold, 2 of 3 |
-| Repairs | Original: hot pixels, vertical lines (full segments); @junpengxx version adds dark pixels and colour dots | Hot and dark pixels (single points only) |
+| Detection | Computer: dark + flat-field frames, multi-frame consistency, grouped | In-camera: cap on, ISO 400, 1/30, 3 DNGs |
+| Repairs | Original: hot pixels, vertical lines (full segments); @junpengxx version adds dark pixels and colour dots | Obvious hot pixels only (single points; no dark/faint pixels or lines) |
 | Capacity | — | Capped at 4,096 points |
 | Strong points | — | Single interpolation, about 19.5% residual |
-| Transient hot pixels | Not repaired (fixed coordinate table) | Per-shot repair can fix them, risking stars |
+| Transient hot pixels | Not repaired (fixed coordinate table) | Not repaired (fixed coordinate table) |
 | Depends on | Factory firmware is enough; computer for detection/generation | Enhanced firmware required; table travels with the card |
 | Risk | High: whole-archive erase/write; missing erase or power loss corrupts (baseline recovers) | Low: calibration untouched, deleting the file disables it |
 | Reversibility | Flash the original baseline back to factory state | Delete the card table or reflash factory firmware |
 | Updating | Re-shoot, re-detect, re-flash; usually two rounds | Re-detect in the menu, about 10 seconds |
-| Suits | Many defects, bad lines, want it done thoroughly and will back up | Few defects, wary of calibration data, want convenience |
 
 ### Choosing / combining
 
 - Many defects, bad lines, or no wish to depend on third-party firmware:
   choose method 1, provided you first back up the original baseline in
   several places and follow the erase-then-write procedure strictly.
-- Few defects, wary of the calibration archive, often shooting long
-  exposures and worried about transient hot pixels: choose method 2, at
+- Few defects, wary of the calibration archive, want convenience:
+  choose method 2, at
   the cost of enhanced firmware and a table that travels with the card.
 - The two can coexist: method 1's in-camera table works under any
-  firmware, and method 2's card table and per-shot repair supplement it.
+  firmware, and method 2's card table supplements it.
   The same defect registered in both tables is merely interpolated once
   extra, harmless; but switch method 2's masking off before detecting for
   method 1, or the defects in your photos are already repaired and cannot
@@ -67,10 +66,10 @@ and where the risk lies.
 
 ## Recommended route
 
-**Step 1: write it into the camera with the on-board method.** One write, lasting effect, survives card swaps and factory resets; repairs hot pixels, black pixels and lines.
+**Step 1: write it into the camera with the on-board method.** One write, lasting effect, survives card swaps and factory resets; repairs hot pixels, black pixels, colour dots and lines.
 
 👉 [⭐ M9 hot pixel, black pixel and line repair tool](M9-defect-repair-tool.md)
 
-**Step 2: cover later defects with the card method.** It applies the card's defect table on every shot without touching the camera. Stubborn dust that a blower cannot shift gets masked too; once cleaned or moved, just re-run detection to refresh the table.
+**Step 2: cover later obvious hot pixels with the card method.** It repairs from the card's defect table without touching the camera; when new hot pixels appear, re-run the capped detection to refresh the table.
 
 In short: **on-board method as the base, card method for daily top-ups**.

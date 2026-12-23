@@ -105,7 +105,7 @@
 | --- | --- | --- | --- | --- |
 | [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件/官方固件下载.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
+| ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+胶片模拟+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，MIT 开源，只链接不镜像 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
 | [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](01-固件/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
@@ -121,7 +121,7 @@
 | **机内坏点修复**（[两种方法总览：先看对比再选路线](02-工具与修复/机内坏点修复两种方法.md)） | [M9 工具] | 同一问题两条路线，点总览看全貌 | 社区整理 | — |
 | └ 板载法：⭐ [M9 亮点、黑点、坏线修复工具](02-工具与修复/M9亮点黑点坏线修复工具.md) | [M9 工具] | 已下架；需要修复请联系作者，免费帮刷 | @junpengxx | [GitHub 原仓库](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
 | └ 板载法：[M9 亮点, 坏线简单修复工具](02-工具与修复/M9亮点坏线简单修复工具.md) | [M9 工具] | 坏点表写入机内校准区，换卡不丢，修亮点和坏线 | @达不溜先森（小红书） | 🔴 下载暂停（作者维护中） |
-| └ 卡载法：[卡上坏点表+增强固件](02-工具与修复/卡上坏点表增强固件.md) | [M9 工具] | 机内检测、坏点表存 SD 卡，另有每张修复热点 | — | 见详情页 |
+| └ 卡载法：[卡上坏点表+增强固件](02-工具与修复/卡上坏点表增强固件.md) | [M9 工具] | 机内检测明显热点、坏点表存 SD 卡 | — | 见详情页 |
 | [FixBadPixels 后期坏点修复](02-工具与修复/FixBadPixels后期修复.md) | [M9 工具] | 修已拍照片的坏点坏线，不动相机 | Eric Chan | [作者文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom 暗房 App](02-工具与修复/leica-m-darkroom.md) | [M9 色彩工具] | 安卓手机上用 M9 色彩显影 RAW | @marvinsir | [GitHub 原仓库](https://github.com/marvinsir/leica-m-darkroom) |
 | [m8raw2dng2](02-工具与修复/m8raw2dng2.md) | [M8 工具] | M8 诊断 RAW 转 DNG，净室重写 | @botrx555 | [GitHub 原仓库](https://github.com/botrx555/m8raw2dng2) |
