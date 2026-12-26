@@ -15,6 +15,8 @@ En una frase: firmware comunitario que añade filtros de película a la M9; los 
 | Licencia | MIT (LICENSE añadido por el autor el 2026-12-18); código en src/film-sd/ y tools/, imágenes promocionales en promo/, compilación en BUILDING.md; licencia de Pro Max en third-party/ |
 | Aplicable a | Leica M9 (alcance declarado por el autor; M9-P / M-E / M Monochrom sin verificar) |
 | Base | Sobre el [firmware mejorado Leica M9 Pro Max](Leica-M9-Pro-Max.md) de LiJianle; el autor acredita su menú, balance de blancos, JPEG y perfiles |
+| Versión | RC24 (comprobado el 2026-12-26; basado en Pro Max v1.3; el autor recomienda esta para instalaciones nuevas/actualizaciones) |
+| Descarga | [RC24 (recomendada por el autor)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC24) ｜ [RC23-C2 (última versión con película integrada)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC23-C2) |
 
 ## Introducción
 
@@ -23,9 +25,9 @@ El autor añade filtros externos sobre la base Pro Max: película positiva GR (v
 ## Qué hace / precauciones
 
 - Qué hace: colores de película directos en el JPEG de la M9, con filtros externos sin reflashear.
-- Precauciones: flashear firmware modificado conlleva riesgo de dejar la cámara inutilizable y perder garantía; carga completa y tarjeta con firmware oficial lista para revertir. Descarga e instrucciones solo según el repositorio del autor; este archivo no ofrece descarga de firmware.
+- Precauciones: flashear firmware modificado conlleva riesgo de dejar la cámara inutilizable y perder garantía; carga completa y tarjeta con firmware oficial lista para revertir; para el procedimiento general, ver los [pasos para actualizar el firmware de la M9 / M Monochrom](../03-guias-diagnostico/actualizar-firmware.md). Descarga e instrucciones solo según el repositorio del autor; este archivo no ofrece descarga de firmware.
 - Licencia: código abierto MIT; esta página solo presenta y enlaza, sin espejar firmware.
-- El autor indica que la RC3 actual aún no tiene verificación en cámara real; el simulador no es prueba. Carga completa y firmware oficial listo para revertir.
+- Desde RC24 no hay película integrada: las 8 películas son externas, copia la carpeta FILM entera a la raíz de la tarjeta SD; el problema del halo está corregido. Si quieres película integrada, RC23-C2 es la última versión con ella, enlace en la tabla superior.
 
 ## Proyectos relacionados
 
