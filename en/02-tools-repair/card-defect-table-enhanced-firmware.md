@@ -2,7 +2,7 @@
 
 # M9 defect table on the card + enhanced firmware (method 2)
 
-> Model： M9 ｜ Type：Tools & Repair
+> Model: M9 | Type: Tools & Repair
 
 [Back to overview: two methods](in-camera-defect-repair.md) | [Back to repair tools list](README.md) | [Back to home](../README.md)
 Keywords: defect masking, enhanced firmware, card defect table, in-camera detection, hot pixels
@@ -12,12 +12,12 @@ firmware; the camera detects obvious hot pixels itself, stores the defect
 table on the SD card, and repairs them by interpolation via the factory
 repair routine when shooting. The factory defect table and all calibration
 data stay byte-for-byte untouched.
-Current implementation: [Leica M9 Pro Max enhanced firmware](../01-firmware/Leica-M9-Pro-Max.md).
+Current implementation: [Leica M9 Pro Max enhanced firmware](../01-firmware/Leica-M9-Pro-Max.md) v1.4 (checked 2026-12-28). Menu path: "坏点屏蔽 → 检测坏点" (bad-pixel masking → detect bad pixels).
 
 ## How it works
 
 1. **In-camera detection**: lens cap on, ISO 400, shutter 1/30 (not A mode),
-   shoot 3 DNGs, then run detection from the menu; the camera finds obvious
+   shoot 3 DNGs, then run detection from the menu ("坏点屏蔽 → 检测坏点", bad-pixel masking → detect bad pixels); the camera finds obvious
    hot single pixels and reports the count after a dozen seconds or so.
    If the shots do not qualify it asks for a retake and keeps the old table.
 2. **Table on the card**: results are written to `PIXMAP.BIN` in the SD card
@@ -42,7 +42,7 @@ and the 4,096-point cap cannot hold a badly aged sensor.
 1. Flash the enhanced firmware following its instructions (reflashing
    factory firmware removes everything).
 2. Lens cap on, ISO 400, shutter dial at 1/30, shoot 3 DNGs.
-3. Run defect detection in the menu and wait a dozen seconds or so; when the
+3. Run defect detection in the menu ("坏点屏蔽 → 检测坏点") and wait a dozen seconds or so; when the
    screen reports the point count and shows masking on, it is active and the
    defect-table file is written to the SD card root.
 4. When changing cards, copy the defect-table file over or re-detect on the

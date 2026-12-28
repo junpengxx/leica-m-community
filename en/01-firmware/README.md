@@ -1,18 +1,20 @@
-# 01 · Firmware
+<p align="center"><a href="../../01-固件/README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/01-firmware/README.md">🇪🇸 Español</a></p>
 
-[Home](../README.md) ｜ [All projects](../all-projects.md) ｜ Two-axis taxonomy: model (M8/M9/M240/M10/M11/cross-model) × type (firmware/tools & repair/guides & troubleshooting/research/resources)
+# Firmware
+
+[Home](../README.md) ｜ [All projects](../all-projects.md) ｜ Two-axis taxonomy: model (M8/M9 family/M240/M10/M11/cross-model) × type (firmware/tools & repair/guides & troubleshooting/research/resources)
 
 | Name | Model | Type |
 |---|---|---|
-| [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](Leica-M-FilmLab.md) | 跨机型 | Firmware |
+| [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](Leica-M-FilmLab.md) | Cross-model (M9/MM) | Firmware |
 | [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | M9 | Firmware |
 | [leica-m8-atelier M8 firmware](leica-m8-atelier.md) | M8 | Firmware |
 | [leica-m8-firmware M8 firmware](leica-m8-firmware.md) | M8 | Firmware |
 | [leica-m9-film film-filter firmware M9 firmware](leica-m9-film.md) | M9 | Firmware |
 | [LeicaM8-mod M8 firmware](leicam8-mod.md) | M8 | Firmware |
 | [m8-firmware-refresh M8 firmware](m8-firmware-refresh.md) | M8 | Firmware |
-| [01 · Firmware Downloads](official-firmware.md) | 跨机型 | Firmware |
-| [(Firmware name)](template-community-firmware.md) | 跨机型 | Firmware |
+| [Firmware Downloads](official-firmware.md) | Cross-model (M8/M9/MM) | Firmware |
+| [(Firmware name)](template-community-firmware.md) | Cross-model (template) | Firmware |
 
 ---
 
@@ -40,12 +42,14 @@ official firmware in [01-firmware](official-firmware.md) to avoid confusion.
 - Without the author's permission, nobody else's firmware files are
   re-hosted in this repository.
 
-## Listed
+## Listed highlights
+
+Highlights only — the full firmware list (including the M8 firmware entries) is the table at the top of this page.
 
 | Firmware | Author | Looks / features | Original repository | Status |
 |---|---|---|---|---|
 | [Leica-M-FilmLab film-look firmware](Leica-M-FilmLab.md) | shanleiguang | M9: 4 B&W + 4 colour film looks (combinable); MM: 4 B&W film looks | https://github.com/shanleiguang/Leica-M-FilmLab | Introduction listed; download from the original repository |
-| ⭐ [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | @LiJianle | UI redesign, film simulation, WB offset, in-camera hot-pixel masking, new lens table | https://github.com/LiJianle/leica-m9 | Collected, [download from Releases](https://github.com/LiJianle/leica-m9/releases) |
+| ⭐ [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md) | @LiJianle | UI redesign, DELETE quick panel, film simulation, in-camera hot-pixel masking, new lens table | https://github.com/LiJianle/leica-m9 | Collected, [download from Releases](https://github.com/LiJianle/leica-m9/releases) |
 | [leica-m9-film film-filter firmware](leica-m9-film.md) | @ZexinLiu725 | External film filters on the Pro Max foundation (GR positive/negative, Kodak 5207/TX400/UM400) in an SD-card FILM folder | https://github.com/ZexinLiu725/leica-m9-film | Introduction and link only, no firmware mirrored; MIT open source, source and promo images in the original repository |
 
 ## Want to contribute your firmware?

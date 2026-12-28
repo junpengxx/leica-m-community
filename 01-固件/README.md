@@ -1,18 +1,20 @@
-# 01 · 固件
+<p align="center">🇨🇳 中文 | <a href="../en/01-firmware/README.md">🇬🇧 English</a> | <a href="../es/01-firmware/README.md">🇪🇸 Español</a></p>
 
-[返回首页](../README.md) ｜ [全项目索引](../全项目索引.md) ｜ 双轴分类：机型（M8/M9/M240/M10/M11/跨机型）× 类型（固件/工具与修复/指南与自查/研究与逆向/资料与链接）
+# 固件
+
+[返回首页](../README.md) ｜ [全项目索引](../全项目索引.md) ｜ 双轴分类：机型（M8/M9 家族/M240/M10/M11/跨机型）× 类型（固件/工具与修复/指南与自查/研究与逆向/资料与链接）
 
 | 名称 | 机型 | 类型 |
 |---|---|---|
-| [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md) | 跨机型 | 固件 |
+| [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md) | 跨机型（M9/MM） | 固件 |
 | [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | M9 | 固件 |
 | [leica-m8-atelier M8 固件](leica-m8-atelier.md) | M8 | 固件 |
 | [leica-m8-firmware M8 固件](leica-m8-firmware.md) | M8 | 固件 |
 | [leica-m9-film 胶片滤镜固件 M9 固件](leica-m9-film.md) | M9 | 固件 |
 | [LeicaM8-mod M8 固件](leicam8-mod.md) | M8 | 固件 |
 | [m8-firmware-refresh M8 固件](m8-firmware-refresh.md) | M8 | 固件 |
-| [01 · 固件下载](官方固件下载.md) | 跨机型 | 固件 |
-| [（固件名）](模板-社区固件页.md) | 跨机型 | 固件 |
+| [固件下载](官方固件下载.md) | 跨机型（M8/M9/MM） | 固件 |
+| [（固件名）](模板-社区固件页.md) | 跨机型（模板） | 固件 |
 
 ---
 
@@ -34,12 +36,14 @@
   有哪些胶片色彩、效果样片、适用机型、刷入与回滚方法、已知问题。
 - 未经作者许可，不把别人的固件文件转存到本仓库。
 
-## 已收录
+## 重点条目
+
+下表只列重点条目——固件全表（含 M8 固件各条）见本页顶部表格。
 
 | 固件 | 作者 | 色彩/功能 | 原仓库 | 状态 |
 |---|---|---|---|---|
 | [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](Leica-M-FilmLab-胶片固件.md) | shanleiguang | M9 黑白 4 款 + 彩色 4 款（可合并）、MM 黑白 4 款 | https://github.com/shanleiguang/Leica-M-FilmLab | 已收录介绍，下载走原仓库 |
-| ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、胶片模拟、白平衡偏移、机内坏点屏蔽、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
+| ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、DELETE 快调面板、胶片模拟、机内坏点屏蔽、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
 | [leica-m9-film 胶片滤镜固件](leica-m9-film.md) | @ZexinLiu725 | 基于 Pro Max 的外置胶片滤镜（GR 正/负片、Kodak 5207/TX400/UM400），滤镜放 SD 卡 FILM 文件夹 | https://github.com/ZexinLiu725/leica-m9-film | 只介绍+链接，不镜像固件；MIT 开源，源码与宣发图在原仓库 |
 
 ## 想投稿你的固件？

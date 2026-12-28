@@ -59,14 +59,14 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 - [Elige tu modelo](#elige-tu-modelo)
 - [Guías y comprobaciones](#guías-y-comprobaciones)
 - [Firmware](#firmware)
-- [Herramientas](#herramientas)
-- [Color e investigación](#color-e-investigación)
+- [Herramientas y reparación](#herramientas-y-reparación)
+- [Investigación e ingeniería inversa](#investigación-e-ingeniería-inversa)
 - [Directorio completo](#directorio-completo)
 - [Autores y participación](#autores-y-participación)
 - [Palabras clave](#palabras-clave)
 
 ## Guías y comprobaciones
-> Todas las guías: [04 · Guías](03-guias-diagnostico/README.md) · [05 · Diagnóstico](03-guias-diagnostico/README.md)
+> Todas las guías: [Guías](03-guias-diagnostico/README.md) · [Diagnóstico](03-guias-diagnostico/README.md)
 
 
 <table>
@@ -98,14 +98,14 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 </table>
 
 ## Firmware
-> Todo el firmware: [01 · Descargas de firmware](01-firmware/firmware-oficial.md) · [Índice de firmware](01-firmware/README.md)
+> Todo el firmware: [Descargas de firmware](01-firmware/firmware-oficial.md) · [Índice de firmware](01-firmware/README.md)
 
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
 | [Firmware oficial M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-firmware/firmware-oficial.md) | [firmware M9] [firmware MM] [firmware M8] | El M9 más reciente es 1.216; siete archivos de firmware archivados, descarga directa | Leica (oficial) | [Descarga desde Releases de este archivo](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [Zona de descargas de Leica](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab, firmware con aspecto de película](01-firmware/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | Color de película directo en cámara, B/N y color | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| ⭐ [Firmware Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, simulación de película, píxeles calientes en cámara, WB | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
+| ⭐ [Firmware Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, panel DELETE, simulación de película, píxeles calientes en cámara | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film, filtros de película](01-firmware/leica-m9-film.md) | [firmware M9] | Filtros externos sobre Pro Max, código abierto MIT, solo enlace | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
 | [LeicaM8-mod, aspectos de película](01-firmware/leicam8-mod.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware, parches DNG de 14 bits](01-firmware/leica-m8-firmware.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
@@ -113,14 +113,14 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [leica-m8-atelier](01-firmware/leica-m8-atelier.md) | [firmware M8] | Preajustes de película + estadísticas; solo enlace | @Metalheadache | [GitHub](https://github.com/Metalheadache/leica-m8-atelier) |
 
 ## Herramientas y reparación
-> Todas las herramientas: [03 · Herramientas de reparación](02-herramientas-reparacion/README.md) · [06 · Proyectos de investigación](todos-los-proyectos.md)
+> Todas las herramientas: [Herramientas de reparación](02-herramientas-reparacion/README.md) · [Proyectos de investigación](todos-los-proyectos.md)
 
 
 | Nombre | Tipo | Características | Autor | Original / Descarga |
 | --- | --- | --- | --- | --- |
 | **Reparación de defectos en cámara** ([resumen de los dos métodos: compara y elige](02-herramientas-reparacion/reparacion-defectos-en-camara.md)) | [herramienta M9] | Dos rutas para el mismo problema; empieza por el resumen | Comunidad | — |
 | └ En cámara: ⭐ [Herramienta de reparación de píxeles calientes, negros, puntos de color y líneas M9](02-herramientas-reparacion/M9-herramienta-reparacion.md) | [herramienta M9] | Retirada; contacta con el autor para una reparación gratuita | @junpengxx | [Repositorio GitHub](https://github.com/junpengxx/leica-m9-hotpixel-repair) |
-| └ En cámara: [Herramienta de reparación de píxeles calientes y líneas](02-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Tabla escrita en la cámara, no se pierde al cambiar de tarjeta; la original repara píxeles calientes/líneas | @Dabuliuxiansen (Xiaohongshu) | 🔴 Descarga en pausa (mantenimiento del autor) |
+| └ En cámara: [Herramienta de reparación de píxeles calientes y líneas](02-herramientas-reparacion/M9-reparacion-pixeles.md) | [herramienta M9] | Tabla escrita en la cámara, no se pierde al cambiar de tarjeta; la original repara píxeles calientes/líneas | @达不溜先森（小红书） | 🔴 Descarga en pausa (mantenimiento del autor) |
 | └ En tarjeta: [Tabla en tarjeta + firmware mejorado](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) | [herramienta M9] | Detección en cámara de píxeles calientes evidentes, tabla en la tarjeta SD | — | Ver página de detalle |
 | [FixBadPixels, reparación en posproducción](02-herramientas-reparacion/fixbadpixels.md) | [herramienta M9] | Repara píxeles muertos/líneas en fotos ya hechas, sin tocar la cámara | Eric Chan | [PDF del autor](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Descargar ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) |
 | [Leica M Darkroom, app de cuarto oscuro](02-herramientas-reparacion/leica-m-darkroom.md) | [herramienta de color M9] | Revela RAW con color M9 en Android | @marvinsir | [Repositorio en GitHub](https://github.com/marvinsir/leica-m-darkroom) |
@@ -136,7 +136,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [M11ShutterCount](02-herramientas-reparacion/m11-shutter-count.md) | [herramienta M11] | Contadores USB-C de solo lectura | @halftruths | [GitHub](https://github.com/halftruths/M11ShutterCount) |
 
 ## Investigación e ingeniería inversa
-> Todos los proyectos de investigación: [06 · Proyectos de investigación](todos-los-proyectos.md)
+> Todos los proyectos de investigación: [Proyectos de investigación](todos-los-proyectos.md)
 
 
 | Nombre | Tipo | Características | Autor | Original |
@@ -156,7 +156,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 
 ## Directorio completo
 
-Taxonomía de dos ejes: modelo (M8 / M9 / M240 / M10 / M11 / multimodelo) × tipo (firmware / herramientas y reparación / guías y diagnóstico / investigación e ingeniería inversa / recursos y enlaces). Cada proyecto lleva etiquetas de modelo y tipo.
+Taxonomía de dos ejes: modelo (M8 / familia M9 / M240 / M10 / M11 / multimodelo) × tipo (firmware / herramientas y reparación / guías y diagnóstico / investigación e ingeniería inversa / recursos y enlaces). Cada proyecto lleva etiquetas de modelo y tipo. «Familia M9» es una categoría formal de modelo que abarca M9 / M9-P / M-E / M Monochrom (versión CCD); las páginas que solo aplican a parte de la familia indican los modelos exactos al principio (p. ej. M9 / M Monochrom), y «multimodelo» es material común a varias familias.
 
 - **[Modelos](modelos/README.md)**: entra por modelo — [M8](modelos/M8.md) / [M9](modelos/M9.md) / [M240](modelos/M240.md) / [M10](modelos/M10.md) / [M11](modelos/M11.md) / [Común](modelos/comun.md)
 - **[01-firmware](01-firmware/README.md)**: firmware oficial (etiqueta oficial) y comunitario (etiqueta comunitario) en una categoría
@@ -173,7 +173,7 @@ Taxonomía de dos ejes: modelo (M8 / M9 / M240 / M10 / M11 / multimodelo) × tip
 Obras y autores recogidos en este archivo:
 
 - Firmware con aspecto de película Leica-M-FilmLab: @shanleiguang
-- Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9: @Dabuliuxiansen (Xiaohongshu)
+- Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9: @达不溜先森（小红书）
 - FixBadPixels, reparación en posproducción: Eric Chan
 - Investigación de ingeniería inversa del firmware: @jacobjuul, @alexhude, @saramhs5-art, @DujDDx
 - Investigación del color de la M9: @benbaobaoshigemi, @LaowuENT, @marvinsir, @Starship111-dyx
@@ -203,6 +203,26 @@ cargador Leica M9, BP-SCL1, 14470, calibración del telémetro;
 Leica M9 firmware download, Leica M9 firmware update, hot pixel repair,
 CCD corrosion, shutter count;
 徕卡 M9 固件下载、胶片固件、亮点修复、CCD 脱膜、快门数
+
+## Para terminar
+
+Mi M9 me servía perfectamente: fotografía callejera diaria, todo fluido y a gusto. Hasta que, hace un tiempo, navegando por Xiaohongshu, me topé de repente con una tanda de publicaciones todas cortadas por el mismo patrón, todas promocionando el mismo firmware caro, a 799. Los argumentos también eran casi idénticos: nada más que «un firmware salvó mi cámara vieja» y «la fábrica nunca supo ajustarla». Al principio solo me resultó molesto; cuanto más lo pensaba, más absurdo me parecía.
+
+La Leica M9 es, al fin y al cabo, un círculo pequeño, y la mayoría de quienes aún conservan una aman de verdad este viejo CCD. Ver una cámara de hace tantos años todavía en la mano, y a todos reunidos para trastear y compartir, es algo puro. Y sin embargo, alguien tomó la investigación que los predecesores habían publicado en código abierto sin reservas —el código de ingeniería inversa de bajo nivel, el saber hacer que otros habían ido descubriendo poco a poco—, hizo ligeras modificaciones y luego usó el marketing para fabricar una brecha de información y le puso un precio de 799, desplumando a este mismo grupo de gente que ama las cámaras viejas. Realmente no tiene buena pinta.
+
+De hecho, cuando yo mismo empecé a reunir estos materiales, también fue porque quería modificar el firmware que tenía en mis manos. Solo cuando busqué de verdad por toda la web descubrí que las cosas genuinamente valiosas ya estaban ahí fuera: el firmware histórico de fábrica, esquemas de color de película hechos por predecesores, incluso proyectos completos de ingeniería inversa de firmware… Siempre habían estado ahí, solo que dispersos por todos los rincones: algunos escondidos en viejos foros extranjeros, otros hundidos en lo profundo de hilos de Tieba de hace años.
+
+Es más: en esta época, con la ayuda de la IA, muchas barreras técnicas ya no son tan insalvables como antes. Mientras se puedan encontrar las fuentes correctas y el material de ingeniería inversa subyacente, todo jugador dispuesto a trastear tiene en realidad la oportunidad de intentar modificar cosas y crear algo propio: no hay ninguna necesidad de gastar 799 en un producto ya hecho que nació del código abierto.
+
+Ya que yo mismo había puesto patas arriba toda la web buscando todo lo que pude encontrar, bien podía reunirlo todo en un solo lugar. Y así nació leica-m9-community (ahora convertida en la comunidad de la serie Leica M, con el repositorio renombrado a leica-m-community).
+
+Mi idea al crear este repositorio es sencilla: si las perlas dispersas pueden ensartarse, acreditando claramente el origen de cada esfuerzo, quienes lleguen después no tendrán que buscar una aguja en hilos hundidos, ni pagar por una brecha de información.
+
+Después de crearse la comunidad, otros aficionados fueron encontrando el camino hasta aquí. Alguien sacó un simulador de M9 que había escrito en privado para su propio uso, para que nadie tuviera que arriesgar una preciosa cámara vieja en las pruebas; otra persona compartió un «romance estilo Leica» escondido en el código: usar una pieza musical para enlazar la compatibilidad de hardware y software, poniendo el método de enmascarar píxeles defectuosos en manos de cada jugador, para que nadie tenga que volver a gastar dinero en plataformas de segunda mano rogando a alguien que repare su cámara por correo.
+
+Detrás de estas herramientas y este saber hacer hay tiempo real y esfuerzo real. Sus autores podrían haberlos mantenido ocultos, pero eligieron sacarlos sin reservas, por ninguna otra razón que para que todos en el círculo puedan jugar felices y a sus anchas. Es precisamente gracias a personas dispuestas a compartir así sus resultados abiertamente que trastear con cámaras viejas tiene calidez, y que esta pequeña cultura de jugadores de la M9 puede florecer, generación tras generación.
+
+El fuego que dejaron quienes nos precedieron está para iluminar el camino de quienes vienen después, no para que nadie lo cerque y cobre la entrada. Si has llegado hasta aquí por casualidad, espero que estos materiales reunidos puedan ayudarte. Que estas cámaras viejas vivan todas muchos años, y que todos podamos jugar felices, y jugar con pureza.
 
 ---
 

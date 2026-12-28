@@ -59,14 +59,14 @@
 - [选你的机型](#选你的机型)
 - [指南与自查](#指南与自查)
 - [固件](#固件)
-- [工具](#工具)
-- [色彩与研究](#色彩与研究)
+- [工具与修复](#工具与修复)
+- [研究与逆向](#研究与逆向)
 - [全部目录](#全部目录)
 - [作者与参与](#作者与参与)
 - [关键词](#关键词)
 
 ## 指南与自查
-> 全部指南列表：[04 · 新手指南](03-指南与自查/README.md) · [05 · 故障自查](03-指南与自查/README.md)
+> 全部指南列表：[新手指南](03-指南与自查/README.md) · [故障自查](03-指南与自查/README.md)
 
 
 <table>
@@ -98,14 +98,14 @@
 </table>
 
 ## 固件
-> 全部固件列表：[01 · 固件](01-固件/官方固件下载.md) · [固件索引](01-固件/README.md)
+> 全部固件列表：[固件](01-固件/官方固件下载.md) · [固件索引](01-固件/README.md)
 
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
 | --- | --- | --- | --- | --- |
 | [官方固件 M9 1.216 / 1.210 / 1.202 / 1.196 · MM 1.022 · M8 2.024 / 2.014](01-固件/官方固件下载.md) | [M9 固件] [MM 固件] [M8 固件] | M9 最新 1.216，七个固件文件存档可直达下载 | Leica 官方 | [本仓 Releases 下载](https://github.com/junpengxx/leica-m-community/releases/tag/firmware) · [徕卡官网](https://leica-camera.com/en-US/downloads?download_area_category=1161&download_area_subcategory=1115&field_media_document_topic=1074&page=4) |
 | [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
-| ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+胶片模拟+机内坏点屏蔽+白平衡偏移 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
+| ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+DELETE快调+胶片模拟+机内坏点屏蔽 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，MIT 开源，只链接不镜像 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
 | [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](01-固件/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
@@ -113,7 +113,7 @@
 | [leica-m8-atelier](01-固件/leica-m8-atelier.md) | [M8 固件] | 胶片预设+机身统计整合版，只链接不镜像 | @Metalheadache | [GitHub 原仓库](https://github.com/Metalheadache/leica-m8-atelier) |
 
 ## 工具与修复
-> 全部工具列表：[02 · 工具与修复](02-工具与修复/README.md) · [全项目索引](全项目索引.md)
+> 全部工具列表：[工具与修复](02-工具与修复/README.md) · [全项目索引](全项目索引.md)
 
 
 | 名称 | 类型 | 特点 | 作者 | 原网页 / 下载 |
@@ -156,7 +156,7 @@
 
 ## 全部目录
 
-双轴分类：机型（M8 / M9 / M240 / M10 / M11 / 跨机型）× 类型（固件 / 工具与修复 / 指南与自查 / 研究与逆向 / 资料与链接）。每个项目页标注机型与类型标签。
+双轴分类：机型（M8 / M9 家族 / M240 / M10 / M11 / 跨机型）× 类型（固件 / 工具与修复 / 指南与自查 / 研究与逆向 / 资料与链接）。每个项目页标注机型与类型标签。其中「M9 家族」是正式机型分类，指 M9 / M9-P / M-E / M Monochrom（CCD 版）四台；只适用于其中一部分的页面会在页首写清具体机型（如 M9 / M Monochrom），「跨机型」指跨越不同家族的通用资料。
 
 - **[机型](机型/README.md)**：按机型进入——[M8](机型/M8.md) / [M9](机型/M9.md) / [M240](机型/M240.md) / [M10](机型/M10.md) / [M11](机型/M11.md) / [跨机型公共](机型/跨机型公共.md)
 - **[01-固件](01-固件/README.md)**：官方固件（标注「官方」）与社区改版固件（标注「社区」）合并一类

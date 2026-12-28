@@ -12,12 +12,12 @@ la cámara detecta los píxeles calientes evidentes, guarda la tabla en la
 tarjeta SD y los repara por interpolación con la rutina de fábrica al
 fotografiar. La tabla de fábrica y toda la calibración quedan intactas
 byte a byte.
-Implementación actual: [Firmware mejorado Leica M9 Pro Max](../01-firmware/Leica-M9-Pro-Max.md).
+Implementación actual: [Firmware mejorado Leica M9 Pro Max](../01-firmware/Leica-M9-Pro-Max.md) v1.4 (comprobado el 2026-12-28). Ruta de menú: «坏点屏蔽 → 检测坏点» (enmascarado de píxeles defectuosos → detectar píxeles defectuosos).
 
 ## Cómo funciona
 
 1. **Detección en cámara**: tapa puesta, ISO 400, obturador a 1/30 (sin modo
-   A), 3 DNG y detección desde el menú; la cámara encuentra los píxeles
+   A), 3 DNG y detección desde el menú («坏点屏蔽 → 检测坏点»); la cámara encuentra los píxeles
    calientes evidentes e informa del número tras unos doce segundos. Si las
    fotos no cumplen, pide repetir y conserva la tabla anterior.
 2. **Tabla en la tarjeta**: el resultado se escribe en `PIXMAP.BIN` en la
@@ -43,7 +43,7 @@ puntos no basta para un sensor muy envejecido.
 1. Instalar el firmware mejorado según sus instrucciones (reinstalar el de
    fábrica lo elimina todo).
 2. Tapa puesta, ISO 400, dial de obturador a 1/30, fotografiar 3 DNG.
-3. Ejecutar la detección en el menú y esperar unos doce segundos; cuando la
+3. Ejecutar la detección en el menú («坏点屏蔽 → 检测坏点») y esperar unos doce segundos; cuando la
    pantalla informe del número de puntos y muestre el enmascarado activo, ya
    funciona y el archivo de tabla está escrito en la raíz de la SD.
 4. Al cambiar de tarjeta, copiar el archivo de tabla o volver a detectar en
