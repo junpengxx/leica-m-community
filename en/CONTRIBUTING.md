@@ -14,13 +14,14 @@ file size, checksum, source).
 
 ## Scope
 
-This is the Leica M Series Community Archive. It collects only material
+This is the Leica M Series Community Archive. It centres on material
 **about the digital M cameras themselves**, across the full digital M line:
 the M8 family, M9 family (M9 / M9-P / M-E / M Monochrom), M240 family,
 M10 family and M11 family — firmware, tools, guides, troubleshooting,
-research and repair resources. **Film M bodies (M3 / M6 / MP / MA, etc.)
-are not included**, and neither is material unrelated to the cameras
-themselves (photography work, general post-processing tutorials, etc.).
+research and repair resources. Camera-itself projects for film M, SL, Q
+and other models sit in the “Other models” category, after the digital M
+range; material unrelated to the cameras
+themselves (photography work, general post-processing tutorials, etc.) is not collected either.
 M10 / M11 material is actively wanted; please state which model(s) your
 contribution applies to.
 

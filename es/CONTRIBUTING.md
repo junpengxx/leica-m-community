@@ -15,14 +15,15 @@ comprobación, fuente).
 
 ## Alcance
 
-Este es el Archivo comunitario Leica Serie M. Solo recopila material
+Este es el Archivo comunitario Leica Serie M. Se centra en material
 **sobre las propias cámaras M digitales**, en toda la línea M digital:
 familia M8, familia M9 (M9 / M9-P / M-E / M Monochrom), familia M240,
 familia M10 y familia M11: firmware, herramientas, guías, diagnóstico,
-investigación y recursos de reparación. **Los cuerpos M de película
-(M3 / M6 / MP / MA, etc.) no se incluyen**, ni tampoco el material ajeno
+investigación y recursos de reparación. Los proyectos sobre las propias
+cámaras M de película, SL, Q y otros modelos van en la categoría «Otros
+modelos», después de la gama M digital; el material ajeno
 a las cámaras en sí (obra fotográfica, tutoriales generales de
-posproducción, etc.). Se buscan activamente aportaciones de M10 / M11;
+posproducción, etc.) tampoco se incluye. Se buscan activamente aportaciones de M10 / M11;
 indica a qué modelo o modelos se aplica tu aportación.
 
 Algunas reglas:

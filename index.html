@@ -50,7 +50,7 @@ h2{font-size:30px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
 .stat span{color:#9a958a;font-size:14px}
 .final{text-align:center;padding:88px 24px}
 footer{border-top:1px solid #1f1f1f;padding:32px;text-align:center;color:#6f6a60;font-size:13.5px}
-nav .links a{margin-left:14px}}
+nav .links a{margin-left:14px}
 .hero-img{display:block;width:min(300px,62%);margin:0 auto 30px}
 @media(max-width:640px){.hero{padding:36px 20px 52px;text-align:center}.hero::before{background:radial-gradient(420px 200px at 50% -40px,rgba(201,164,92,.20),transparent 70%);opacity:1}.hero-img{width:62%;max-width:240px;margin:0 auto 22px}.sub{margin:20px auto 30px}.cta{justify-content:center}nav{padding:14px 18px}nav .links a{margin-left:14px}}
 .hero .badge,.hero h1,.hero .sub,.hero .cta{opacity:0;transform:translateY(36px);transition:opacity 1.1s ease,transform 1.1s ease}.hero.intro-in .badge{opacity:1;transform:none;transition-delay:.05s}.hero.intro-in h1{opacity:1;transform:none;transition-delay:.18s}.hero.intro-in .sub{opacity:1;transform:none;transition-delay:.32s}.hero.intro-in .cta{opacity:1;transform:none;transition-delay:.46s}
@@ -73,7 +73,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <a class="brand" href="."><span class="dot"></span>LEICA M COMMUNITY ARCHIVE</a>
   <div class="links">
     <select class="model-select" id="modelFilter" aria-label="按机型筛选">
-      <option value="all">全部机型</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option>
+      <option value="all">全部机型</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option><option value="other">其余机型</option>
     </select>
     <a href="en">English</a><a href="es">Español</a>
     <a href="https://github.com/junpengxx/leica-m-community">GitHub</a>
@@ -103,13 +103,16 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
       <p>M9 / M9-P / M-E / M Monochrom：固件、坏点修复、脱膜自查，资料最全。</p></a>
     <a class="card" data-model="m240" href="https://github.com/junpengxx/leica-m-community/blob/main/%E6%9C%BA%E5%9E%8B/M240.md">
       <span class="tag">CMOS · 2012</span><h3>M240</h3>
-      <p>M240 / M-P / M Monochrom (Typ 246)：已有收录快门计数，官方固件入口见机型页。</p></a>
+      <p>M240 / M-P / M262 / M-D / M Monochrom (Typ 246)：已有收录快门计数，官方固件入口见机型页。</p></a>
     <a class="card" data-model="m10" href="https://github.com/junpengxx/leica-m-community/blob/main/%E6%9C%BA%E5%9E%8B/M10.md">
       <span class="tag">CMOS · 2017</span><h3>M10</h3>
-      <p>M10 / M10-P / M10-R / M10 Monochrom：已收录只读固件分析与快门计数。</p></a>
+      <p>M10 / M10-P / M10-D / M10-R / M10 Monochrom：已收录只读固件分析与快门计数。</p></a>
     <a class="card" data-model="m11" href="https://github.com/junpengxx/leica-m-community/blob/main/%E6%9C%BA%E5%9E%8B/M11.md">
       <span class="tag">CMOS · 2022</span><h3>M11</h3>
-      <p>M11 / M11-P / M11 Monochrom：已收录固件逆向、配置工具与快门计数。</p></a>
+      <p>M11 / M11-P / M11-D / M11 Monochrom：已收录固件逆向、配置工具与快门计数。</p></a>
+    <a class="card" data-model="other" href="https://github.com/junpengxx/leica-m-community/blob/main/%E6%9C%BA%E5%9E%8B/%E5%85%B6%E4%BD%99%E6%9C%BA%E5%9E%8B.md">
+      <span class="tag">胶片 M · SL · Q</span><h3>其余机型</h3>
+      <p>胶片 M、SL、Q 的机器本身项目：M6 TTL 闪光、SL 快门计数、Q3 工具。</p></a>
   </div>
 </section>
 
@@ -154,7 +157,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
 
 <section>
   <div class="stats">
-    <div class="stat"><b>207</b><span>三语页面</span></div>
+    <div class="stat"><b>237</b><span>三语页面</span></div>
     <div class="stat"><b>5</b><span>数码 M 机型</span></div>
     <div class="stat"><b>20+</b><span>收录项目</span></div>
     <div class="stat"><b>3</b><span>语言同步</span></div>
@@ -215,7 +218,7 @@ function applyFilter(){var m=select?select.value:'all',visibleFeatured=0;
    empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',contrib);}
   else empty.hidden=true;}}
 if(select){var p=new URLSearchParams(location.search).get('model');
- if(p&&['all','m8','m9','m240','m10','m11'].indexOf(p)!==-1)select.value=p;
+ if(p&&['all','m8','m9','m240','m10','m11','other'].indexOf(p)!==-1)select.value=p;
  select.addEventListener('change',applyFilter);applyFilter();}
 })();
 </script>

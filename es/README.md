@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Toda la Leica M digital en un solo sitio: M8 / familia M9 / familia M240 / familia M10 / familia M11</strong><br>
-  Firmware oficial · firmware comunitario de aspecto película · reparación de píxeles defectuosos · corrosión CCD · contador de disparos · guías · captura conectada · investigación de color · recursos de reparación (la M de película no se incluye)
+  Firmware oficial · firmware comunitario de aspecto película · reparación de píxeles defectuosos · corrosión CCD · contador de disparos · guías · captura conectada · investigación de color · recursos de reparación (M de película / SL / Q en «Otros modelos»)
 </p>
 
 <p align="center"><strong>🌐 Página principal: <a href="https://junpengxx.github.io/leica-m-community/es/">junpengxx.github.io/leica-m-community/es</a></strong></p>
@@ -31,7 +31,7 @@
   <a href="03-guias-diagnostico/preguntas-frecuentes.md"><strong>Preguntas frecuentes</strong></a>
 </p>
 
-Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Los cuerpos M de película no se incluyen.
+Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / familia M240 / familia M10 / familia M11): firmware oficial y comunitario, herramientas de reparación y captura conectada, investigación de color y firmware, guías, diagnóstico y recursos de reparación — todo con crédito a sus autores, en 中文 / English / Español. Más allá de la M digital, una categoría «Otros modelos» recoge proyectos sobre las propias cámaras M de película, SL y Q, después de la gama M digital.
 
 > [!IMPORTANT]
 > Archivo comunitario no oficial, no es la web de Leica. El firmware oficial más reciente de cada modelo está en [Descarga de firmware](01-firmware/firmware-oficial.md) (M9 más reciente: **1.216**).
@@ -49,6 +49,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | Familia M10 (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Proyectos archivados | [Entrar en M10](modelos/M10.md) |
 | Familia M11 (M11 / M11-P / M11-D / M11 Monochrom) | Proyectos archivados | [Entrar en M11](modelos/M11.md) |
 | Común a todos los modelos (codificación de objetivos, adaptadores, cuidado, etc.) | Material compartido | [Entrar en lo común](modelos/comun.md) |
+| Otros modelos (M de película / SL / Q) | Proyectos archivados | [Entrar en otros modelos](modelos/otros-modelos.md) |
 
 </details>
 
@@ -159,9 +160,9 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 
 ## Directorio completo
 
-Taxonomía de dos ejes: modelo (M8 / familia M9 / M240 / M10 / M11 / multimodelo) × tipo (firmware / herramientas y reparación / guías y diagnóstico / investigación e ingeniería inversa / recursos y enlaces). Cada proyecto lleva etiquetas de modelo y tipo. «Familia M9» es una categoría formal de modelo que abarca M9 / M9-P / M-E / M Monochrom (versión CCD); las páginas que solo aplican a parte de la familia indican los modelos exactos al principio (p. ej. M9 / M Monochrom), y «multimodelo» es material común a varias familias.
+Taxonomía de dos ejes: modelo (M8 / familia M9 / M240 / M10 / M11 / multimodelo / otros modelos [M de película / SL / Q]) × tipo (firmware / herramientas y reparación / guías y diagnóstico / investigación e ingeniería inversa / recursos y enlaces). Cada proyecto lleva etiquetas de modelo y tipo. «Familia M9» es una categoría formal de modelo que abarca M9 / M9-P / M-E / M Monochrom (versión CCD); las páginas que solo aplican a parte de la familia indican los modelos exactos al principio (p. ej. M9 / M Monochrom), y «multimodelo» es material común a varias familias.
 
-- **[Modelos](modelos/README.md)**: entra por modelo — [M8](modelos/M8.md) / [M9](modelos/M9.md) / [M240](modelos/M240.md) / [M10](modelos/M10.md) / [M11](modelos/M11.md) / [Común](modelos/comun.md)
+- **[Modelos](modelos/README.md)**: entra por modelo — [M8](modelos/M8.md) / [M9](modelos/M9.md) / [M240](modelos/M240.md) / [M10](modelos/M10.md) / [M11](modelos/M11.md) / [Común](modelos/comun.md) / [Otros modelos](modelos/otros-modelos.md)
 - **[01-firmware](01-firmware/README.md)**: firmware oficial (etiqueta oficial) y comunitario (etiqueta comunitario) en una categoría
 - **[02-herramientas-reparacion](02-herramientas-reparacion/README.md)**: reparación de píxeles, contadores, conexión, herramientas de color
 - **[03-guias-diagnostico](03-guias-diagnostico/README.md)**: guías, diagnóstico y preguntas frecuentes unificados
@@ -170,6 +171,7 @@ Taxonomía de dos ejes: modelo (M8 / familia M9 / M240 / M10 / M11 / multimodelo
 - **[Índice de todos los proyectos](todos-los-proyectos.md)**: todos los proyectos por tipo en una página
 - **[CONTRIBUTING.md](CONTRIBUTING.md)**: cómo contribuir, corregir o reclamar autoría
 - **[AVISO.md](AVISO.md)**: copyright y aviso legal
+- **[AGENTS.md](../AGENTS.md)**: guía para visitantes IA (recorrido del directorio y normas de cita)
 
 ## Autores y participación
 
@@ -190,6 +192,7 @@ Obras y autores recogidos en este archivo:
 - Investigación del contador de disparos M240: @sawysockii
 - Integración de firmware M8: @Metalheadache (leica-m8-atelier)
 - Herramientas de conexión y corrección: proyecto gphoto (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
+- Herramientas de otros modelos: @sconner1337 (godox-m6-ttl), @ClickCalickClick (contador SL), @1VeniVediVeci1 (Q3Looks), @JWdB9 (Q3Remote), @Giobatta22 (leica-q3-profile-editor)
 - Autores de referencia: La Vida Leica (códigos de objetivos), yukosteel (plantilla de codificación 6-bit), foolbirdcn (hilo M9 de Chiphell), ChromaSoft (perfil de cámara M9), 8 Camera (desmontaje y corrosión)
 
 Gracias a estos autores por su trabajo público: dale una estrella a sus

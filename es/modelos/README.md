@@ -4,7 +4,7 @@
 
 [Volver al inicio](../README.md)
 
-Entradas para toda la gama Leica M digital (las M de película no se incluyen): elige tu modelo.
+Entradas para toda la gama Leica M digital: elige tu modelo; la M de película, SL, Q y otros modelos están en la categoría «Otros modelos» al final.
 
 | Modelo | Modelos incluidos | Cobertura |
 |---|---|---|
@@ -14,5 +14,6 @@ Entradas para toda la gama Leica M digital (las M de película no se incluyen): 
 | [M10](M10.md) | M10 / M10-P / M10-D / M10-R / M10 Monochrom | Archivado: análisis de firmware, contador de disparos |
 | [M11](M11.md) | M11 / M11-P / M11-D / M11 Monochrom | Archivado: ingeniería inversa, perfiles, contador de disparos |
 | [Común a todos los modelos](comun.md) | M digital en general | Material existente reunido aquí: codificación 6-bit, telémetro, números de serie, limpieza del sensor, etc. |
+| [Otros modelos](otros-modelos.md) | M de película / SL / Q | Archivado: flash M6 TTL, contador SL, herramientas Q3 |
 
 Esto es un archivo comunitario, no un sitio oficial de Leica. Para aportar o corregir, ver [Contribuir](../CONTRIBUTING.md).

@@ -4,7 +4,7 @@
 
 [Back to home](../README.md)
 
-Entry points for the full Leica digital M range (film M cameras are not included) — choose your model.
+Entry points for the full Leica digital M range — choose your model; film M, SL, Q and other models sit in the “Other models” category at the end.
 
 | Model | Applies to | Coverage |
 |---|---|---|
@@ -14,5 +14,6 @@ Entry points for the full Leica digital M range (film M cameras are not included
 | [M10](M10.md) | M10 / M10-P / M10-D / M10-R / M10 Monochrom | Archived: firmware analysis, shutter count |
 | [M11](M11.md) | M11 / M11-P / M11-D / M11 Monochrom | Archived: firmware reverse engineering, profile setup, shutter count |
 | [Common to all models](common.md) | Digital M in general | Existing material gathered here: 6-bit coding, rangefinder check, serial numbers, sensor cleaning, etc. |
+| [Other models](other-models.md) | Film M / SL / Q | Archived: M6 TTL flash, SL shutter count, Q3 tools |
 
 This is a community archive, not an official Leica website. To contribute or correct, see [Contributing](../CONTRIBUTING.md).

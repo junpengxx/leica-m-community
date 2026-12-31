@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>All digital Leica M in one place: M8 / M9 family / M240 family / M10 family / M11 family</strong><br>
-  Official firmware · community film-look firmware · bad pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources (film M not included)
+  Official firmware · community film-look firmware · bad pixel repair · CCD corrosion check · shutter count · user guides · tethering · color research · repair resources (film M / SL / Q sit under “Other models”)
 </p>
 
 <p align="center"><strong>🌐 Showcase homepage: <a href="https://junpengxx.github.io/leica-m-community/en/">junpengxx.github.io/leica-m-community/en</a></strong></p>
@@ -31,7 +31,7 @@
   <a href="03-guides-troubleshooting/faq.md"><strong>FAQ</strong></a>
 </p>
 
-A community archive for all digital Leica M owners (M8 / M9 family / M240 family / M10 family / M11 family): official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Film M bodies are not included.
+A community archive for all digital Leica M owners (M8 / M9 family / M240 family / M10 family / M11 family): official & community firmware, repair & tethering tools, color and firmware research, guides, troubleshooting and repair resources — every project credited to its author, in Chinese / English / Español. Beyond the digital M line, an “Other models” category collects camera-itself projects for film M, SL and Q, after the digital M range.
 
 > [!IMPORTANT]
 > Unofficial community archive, not a Leica website. For the latest official firmware of each model see [Firmware downloads](01-firmware/official-firmware.md) (M9 latest: **1.216**).
@@ -49,6 +49,7 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 | M10 family (M10 / M10-P / M10-D / M10-R / M10 Monochrom) | Archived projects | [Enter M10](models/M10.md) |
 | M11 family (M11 / M11-P / M11-D / M11 Monochrom) | Archived projects | [Enter M11](models/M11.md) |
 | Cross-model commons (lens coding, adapters, care, etc.) | Shared material | [Enter cross-model commons](models/common.md) |
+| Other models (film M / SL / Q) | Archived projects | [Enter other models](models/other-models.md) |
 
 </details>
 
@@ -159,9 +160,9 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 
 ## Full directory
 
-Two-axis taxonomy: model (M8 / M9 family / M240 / M10 / M11 / cross-model) × type (firmware / tools & repair / guides & troubleshooting / research & reverse engineering / resources & links). Every project page is tagged with model and type. "M9 family" is a formal model category covering the M9 / M9-P / M-E / M Monochrom (CCD version); pages that apply to only part of the family state the exact models at the top (e.g. M9 / M Monochrom), and "cross-model" means material spanning different families.
+Two-axis taxonomy: model (M8 / M9 family / M240 / M10 / M11 / cross-model / other models [film M / SL / Q]) × type (firmware / tools & repair / guides & troubleshooting / research & reverse engineering / resources & links). Every project page is tagged with model and type. "M9 family" is a formal model category covering the M9 / M9-P / M-E / M Monochrom (CCD version); pages that apply to only part of the family state the exact models at the top (e.g. M9 / M Monochrom), and "cross-model" means material spanning different families.
 
-- **[Models](models/README.md)**: enter by model — [M8](models/M8.md) / [M9](models/M9.md) / [M240](models/M240.md) / [M10](models/M10.md) / [M11](models/M11.md) / [Cross-model](models/common.md)
+- **[Models](models/README.md)**: enter by model — [M8](models/M8.md) / [M9](models/M9.md) / [M240](models/M240.md) / [M10](models/M10.md) / [M11](models/M11.md) / [Cross-model](models/common.md) / [Other models](models/other-models.md)
 - **[01-firmware](01-firmware/README.md)**: official firmware (tagged official) and community firmware (tagged community) in one category
 - **[02-tools-repair](02-tools-repair/README.md)**: hot-pixel repair, shutter counters, tethering, colour tools
 - **[03-guides-troubleshooting](03-guides-troubleshooting/README.md)**: guides, troubleshooting and FAQ merged
@@ -170,6 +171,7 @@ Two-axis taxonomy: model (M8 / M9 family / M240 / M10 / M11 / cross-model) × ty
 - **[All projects index](all-projects.md)**: every collected project by type on one page
 - **[CONTRIBUTING.md](CONTRIBUTING.md)**: how to contribute, correct, or claim authorship
 - **[DISCLAIMER.md](DISCLAIMER.md)**: copyright and disclaimer
+- **[AGENTS.md](../AGENTS.md)**: guide for AI visitors (directory tour and citation rules)
 
 ## Authors and participation
 
@@ -190,6 +192,7 @@ Works and authors listed in this archive:
 - M240 shutter count investigation: @sawysockii
 - M8 firmware integration: @Metalheadache (leica-m8-atelier)
 - Tethering and correction tools: gphoto project (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
+- Other-model tools: @sconner1337 (godox-m6-ttl), @ClickCalickClick (SL shutter counter), @1VeniVediVeci1 (Q3Looks), @JWdB9 (Q3Remote), @Giobatta22 (leica-q3-profile-editor)
 - Reference authors: La Vida Leica (lens codes), yukosteel (6-bit coding template), foolbirdcn (Chiphell M9 thread), ChromaSoft (M9 camera profile), 8 Camera (corrosion teardown)
 
 Thanks to these authors for their public work — please star their projects

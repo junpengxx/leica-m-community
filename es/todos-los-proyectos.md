@@ -2,7 +2,7 @@
 
 # Índice de todos los proyectos
 
-> Modelo：Multimodelo (toda la M digital) ｜ Tipo：Investigación e ingeniería inversa
+> Modelo：Multimodelo (toda la M digital + otros modelos) ｜ Tipo：Investigación e ingeniería inversa
 
 [Volver al inicio](README.md) | Palabras clave: investigación, ingeniería inversa, estructura del firmware, ciencia del color, LUT, DCP, proyectos de código abierto
 
@@ -66,6 +66,16 @@ autor.
 | <a id="m8raw2dng"></a>[m8raw2dng](02-herramientas-reparacion/m8raw2dng.md) | @BlackCursive | Conversor RAW a DNG | Conversor RAW a DNG para Leica M8 (implementación anterior) |
 | <a id="rangefinder"></a>[rangefinder](04-investigacion/rangefinder.md) | @yaakovgamliel | Fuentes de investigación | Colección de investigación sobre la M8 y otras M de película (sin actualizar desde 2020) |
 
+## Otros modelos (M de película / SL / Q)
+
+| Proyecto | Autor | Modelo | Qué hace |
+| --- | --- | --- | --- |
+| <a id="godox-m6-ttl"></a>[godox-m6-ttl](02-herramientas-reparacion/godox-m6-ttl.md) | @sconner1337 | M de película | Firmware del flash Godox iT30Pro L: medición TTL de flash de película verdadera en la M6 TTL (y Minolta CLE), verificada por el autor fotografiando película (PolyForm Noncommercial) |
+| <a id="leica-sl-shutter-counter"></a>[leica-sl-shutter-counter](02-herramientas-reparacion/leica-sl-shutter-counter.md) | @ClickCalickClick | SL | Contador de disparos desde etiquetas MakerNote no documentadas en RAW de la SL3; SL2 / SL2-S / CL sin contador, solo otra información (MIT) |
+| <a id="q3looks"></a>[Q3Looks](02-herramientas-reparacion/q3looks.md) | @1VeniVediVeci1 | Q | Herramienta Windows: gestión de Looks de la Q3 43 + copia de originales JPG / DNG (licencia no indicada, solo presentación y enlace) |
+| <a id="q3remote"></a>[Q3Remote](02-herramientas-reparacion/q3remote.md) | @JWdB9 | Q | Control remoto Android por USB de la Q3: vista en vivo, disparo, exposición; el APK se compila uno mismo (sin licencia, solo presentación y enlace) |
+| <a id="leica-q3-profile-editor"></a>[leica-q3-profile-editor](02-herramientas-reparacion/leica-q3-profile-editor.md) | @Giobatta22 | Q | Edita perfiles settings.lcs de la Q3 en local en el navegador; importar archivos editados no está probado en cámara real (GPL-3.0) |
+
 ## Relacionado pero no es M9 (evitando confusiones)
 
 - <a id="open-camera-firmware"></a>[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)
@@ -76,7 +86,7 @@ autor.
 
 ## Criterios de inclusión
 
-Directamente relacionado con la línea Leica M digital (M8 / familia M9 / M240 / M10 / M11; las M de película no se incluyen), con resultados públicos (código,
+Directamente relacionado con las propias cámaras Leica —centrado en la M digital (M8 / familia M9 / M240 / M10 / M11), con la M de película, SL, Q y otros modelos reunidos en «Otros modelos»—, con resultados públicos (código,
 documentos o datos) y un autor al que se pueda dar crédito. Para recomendar
 un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 [Contribuir](CONTRIBUTING.md).
@@ -116,6 +126,11 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 - [Reparación de defectos en cámara M9: dos métodos](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · Multimodelo (M9)
 - [Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) · Multimodelo (M9)
 - [uncoded, corrección de metadatos de objetivo herramienta M9](02-herramientas-reparacion/uncoded.md) · M9
+- [godox-m6-ttl herramienta M de película](02-herramientas-reparacion/godox-m6-ttl.md) · M de película
+- [leica-sl-shutter-counter herramienta SL](02-herramientas-reparacion/leica-sl-shutter-counter.md) · SL
+- [Q3Looks herramienta Q](02-herramientas-reparacion/q3looks.md) · Q
+- [Q3Remote herramienta Q](02-herramientas-reparacion/q3remote.md) · Q
+- [leica-q3-profile-editor herramienta Q](02-herramientas-reparacion/leica-q3-profile-editor.md) · Q
 
 ### Guías y diagnóstico
 

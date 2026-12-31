@@ -50,7 +50,7 @@ h2{font-size:30px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
 .stat span{color:#9a958a;font-size:14px}
 .final{text-align:center;padding:88px 24px}
 footer{border-top:1px solid #1f1f1f;padding:32px;text-align:center;color:#6f6a60;font-size:13.5px}
-nav .links a{margin-left:14px}}
+nav .links a{margin-left:14px}
 .hero-img{display:block;width:min(300px,62%);margin:0 auto 30px}
 @media(max-width:640px){.hero{padding:36px 20px 52px;text-align:center}.hero::before{background:radial-gradient(420px 200px at 50% -40px,rgba(201,164,92,.20),transparent 70%);opacity:1}.hero-img{width:62%;max-width:240px;margin:0 auto 22px}.sub{margin:20px auto 30px}.cta{justify-content:center}nav{padding:14px 18px}nav .links a{margin-left:14px}}
 .hero .badge,.hero h1,.hero .sub,.hero .cta{opacity:0;transform:translateY(36px);transition:opacity 1.1s ease,transform 1.1s ease}.hero.intro-in .badge{opacity:1;transform:none;transition-delay:.05s}.hero.intro-in h1{opacity:1;transform:none;transition-delay:.18s}.hero.intro-in .sub{opacity:1;transform:none;transition-delay:.32s}.hero.intro-in .cta{opacity:1;transform:none;transition-delay:.46s}
@@ -73,7 +73,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <a class="brand" href="."><span class="dot"></span>LEICA M COMMUNITY ARCHIVE</a>
   <div class="links">
     <select class="model-select" id="modelFilter" aria-label="Filtrar por modelo">
-      <option value="all">Todos los modelos</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option>
+      <option value="all">Todos los modelos</option><option value="m8">M8</option><option value="m9">M9</option><option value="m240">M240</option><option value="m10">M10</option><option value="m11">M11</option><option value="other">Otros modelos</option>
     </select>
     <a href="../en">English</a><a href="..">中文</a>
     <a href="https://github.com/junpengxx/leica-m-community">GitHub</a>
@@ -86,7 +86,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <h1>Toda la Leica M digital<br><span class="gold">en un solo archivo</span></h1>
   <p class="sub">Archivo comunitario de toda la línea M digital (M8 / M9 / M240 / M10 / M11): firmware original, reparación de píxeles, corrosión CCD e ingeniería inversa: el conocimiento disperso, recopilado con autoría en un solo lugar. Más completo para la M9; ya hay proyectos M240/M10/M11 archivados.</p>
   <div class="cta">
-    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community">Entrar al archivo</a>
+    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md">Entrar al archivo</a>
     <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/releases/tag/firmware">Descargar firmware original</a>
   </div>
 </header>
@@ -103,13 +103,16 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
       <p>M9 / M9-P / M-E / M Monochrom: firmware, reparación de defectos, corrosión CCD: la cobertura más completa.</p></a>
     <a class="card" data-model="m240" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M240.md">
       <span class="tag">CMOS · 2012</span><h3>M240</h3>
-      <p>M240 / M-P / M Monochrom (Typ 246): contador de disparos archivado; firmware oficial en la página del modelo.</p></a>
+      <p>M240 / M-P / M262 / M-D / M Monochrom (Typ 246): contador de disparos archivado; firmware oficial en la página del modelo.</p></a>
     <a class="card" data-model="m10" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M10.md">
       <span class="tag">CMOS · 2017</span><h3>M10</h3>
-      <p>M10 / M10-P / M10-R / M10 Monochrom: análisis de firmware de solo lectura y contador archivados.</p></a>
+      <p>M10 / M10-P / M10-D / M10-R / M10 Monochrom: análisis de firmware de solo lectura y contador archivados.</p></a>
     <a class="card" data-model="m11" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/M11.md">
       <span class="tag">CMOS · 2022</span><h3>M11</h3>
-      <p>M11 / M11-P / M11 Monochrom: ingeniería inversa, perfiles y contador archivados.</p></a>
+      <p>M11 / M11-P / M11-D / M11 Monochrom: ingeniería inversa, perfiles y contador archivados.</p></a>
+    <a class="card" data-model="other" href="https://github.com/junpengxx/leica-m-community/blob/main/es/modelos/otros-modelos.md">
+      <span class="tag">M de película · SL · Q</span><h3>Otros modelos</h3>
+      <p>Proyectos sobre las propias cámaras M de película, SL y Q: flash M6 TTL, contador SL, herramientas Q3.</p></a>
   </div>
 </section>
 
@@ -117,16 +120,16 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <h2>Qué contiene</h2>
   <p class="lead">Directo a cada categoría.</p>
   <div class="grid">
-    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#Guías y diagnóstico">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md#guías-y-comprobaciones">
       <span class="tag">GUIDES</span><h3>Guías y diagnóstico</h3>
       <p>Sobre todo familia M9: inspección de segunda mano, corrosión CCD, contador de disparos, telémetro, comparativa CCD de cinco modelos.</p></a>
-    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#固件">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md#firmware">
       <span class="tag">FIRMWARE</span><h3>Firmware</h3>
       <p>Descargas de firmware original M8 / M9 / M Monochrom y firmware comunitario por modelo.</p></a>
-    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#工具与修复">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md#herramientas-y-reparación">
       <span class="tag">TOOLS</span><h3>Herramientas</h3>
       <p>Reparación de defectos, contadores de disparos, captura conectada y color por modelo, cada uno etiquetado.</p></a>
-    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community#Color e investigación">
+    <a class="card filterable" data-model="all" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md#investigación-e-ingeniería-inversa">
       <span class="tag">RESEARCH</span><h3>Color e investigación</h3>
       <p>Ingeniería inversa completa del firmware M9, emulador con firmware original, LUT de color.</p></a>
   </div>
@@ -154,7 +157,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
 
 <section>
   <div class="stats">
-    <div class="stat"><b>207</b><span>páginas trilingües</span></div>
+    <div class="stat"><b>237</b><span>páginas trilingües</span></div>
     <div class="stat"><b>5</b><span>modelos M digitales</span></div>
     <div class="stat"><b>20+</b><span>proyectos</span></div>
     <div class="stat"><b>3</b><span>idiomas sincronizados</span></div>
@@ -165,7 +168,7 @@ nav .links{display:flex;align-items:center;flex-wrap:wrap}
   <h2>¿Tienes una herramienta o investigación de la serie M?</h2>
   <p class="lead">Contribuciones, correcciones y reclamaciones de autoría bienvenidas: se busca especialmente material M10 / M11.</p>
   <div class="cta">
-    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community">Ir al archivo en GitHub</a>
+    <a class="btn primary" href="https://github.com/junpengxx/leica-m-community/blob/main/es/README.md">Ir al archivo en GitHub</a>
     <a class="btn ghost" href="https://github.com/junpengxx/leica-m-community/blob/main/es/CONTRIBUTING.md">Cómo contribuir</a>
   </div>
 </div>
@@ -215,7 +218,7 @@ function applyFilter(){var m=select?select.value:'all',visibleFeatured=0;
    empty.innerHTML=((m==='m10'||m==='m11')?T.collecting:T.noFeatured).replace('{c}',contrib);}
   else empty.hidden=true;}}
 if(select){var p=new URLSearchParams(location.search).get('model');
- if(p&&['all','m8','m9','m240','m10','m11'].indexOf(p)!==-1)select.value=p;
+ if(p&&['all','m8','m9','m240','m10','m11','other'].indexOf(p)!==-1)select.value=p;
  select.addEventListener('change',applyFilter);applyFilter();}
 })();
 </script>

@@ -1,10 +1,12 @@
-# 02 · 工具与修复
+<p align="center">🇨🇳 中文 | <a href="../en/02-tools-repair/README.md">🇬🇧 English</a> | <a href="../es/02-herramientas-reparacion/README.md">🇪🇸 Español</a></p>
 
-[返回首页](../README.md) ｜ [全项目索引](../全项目索引.md) ｜ 双轴分类：机型（M8/M9/M240/M10/M11/跨机型）× 类型（固件/工具与修复/指南与自查/研究与逆向/资料与链接）
+# 工具与修复
+
+[返回首页](../README.md) ｜ [全项目索引](../全项目索引.md) ｜ 双轴分类：机型（M8/M9 家族/M240/M10/M11/跨机型/其余机型〔胶片 M/SL/Q〕）× 类型（固件/工具与修复/指南与自查/研究与逆向/资料与链接）
 
 | 名称 | 机型 | 类型 |
 |---|---|---|
-| [CornerFix 广角偏色校正 M8/M9 工具](CornerFix广角偏色校正.md) | 跨机型 | 工具与修复 |
+| [CornerFix 广角偏色校正 M8/M9 工具](CornerFix广角偏色校正.md) | 跨机型（M8/M9） | 工具与修复 |
 | [FixBadPixels 后期坏点修复 M9 工具](FixBadPixels后期修复.md) | M9 | 工具与修复 |
 | [M9 USB-Tethertool 联机工具 M9 工具](M9-USB-Tethertool联机工具.md) | M9 | 工具与修复 |
 | [M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | M9 | 工具与修复 |
@@ -18,9 +20,14 @@
 | [m8raw2dng2 M8 工具](m8raw2dng2.md) | M8 | 工具与修复 |
 | [msetter M11 工具](msetter.md) | M11 | 工具与修复 |
 | [uncoded 镜头元数据修正 M9 工具](uncoded镜头元数据修正.md) | M9 | 工具与修复 |
-| [M9 卡上坏点表 + 增强固件（方法二）](卡上坏点表增强固件.md) | 跨机型 | 工具与修复 |
-| [M9 机内坏点修复：两种方法](机内坏点修复两种方法.md) | 跨机型 | 工具与修复 |
-| [（工具名）](模板-修复工具页.md) | 跨机型 | 工具与修复 |
+| [M9 卡上坏点表 + 增强固件（方法二）](卡上坏点表增强固件.md) | 跨机型（M9） | 工具与修复 |
+| [M9 机内坏点修复：两种方法](机内坏点修复两种方法.md) | 跨机型（M9） | 工具与修复 |
+| [godox-m6-ttl 胶片 M 工具](godox-m6-ttl.md) | 胶片 M | 工具与修复 |
+| [leica-sl-shutter-counter SL 工具](leica-sl-shutter-counter.md) | SL | 工具与修复 |
+| [Q3Looks Q 工具](q3looks.md) | Q | 工具与修复 |
+| [Q3Remote Q 工具](q3remote.md) | Q | 工具与修复 |
+| [leica-q3-profile-editor Q 工具](leica-q3-profile-editor.md) | Q | 工具与修复 |
+| [（工具名）](模板-修复工具页.md) | 跨机型（模板） | 工具与修复 |
 
 ---
 
@@ -41,12 +48,15 @@
 区分脱膜斑点和坏点；固定位置的红/白亮点、高 ISO 更明显、甚至拖成竖线，
 更像坏点/坏线。
 
-## 已收录
+## 重点条目
+
+下表只列重点条目——工具全表见本页顶部表格。
 
 | 工具 | 作者 | 类型 | 适用系统 | 下载 | 状态 |
 |---|---|---|---|---|---|
 | [机内坏点修复：两种方法（总览）](机内坏点修复两种方法.md) | 社区整理 | 机内屏蔽两条路线对比：固定表写入 vs 卡上坏点表+增强固件 | — | 见两法详情页 | 已收录 |
-| [方法一：M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | @达不溜先森（小红书） | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | 已收录 |
+| ⭐ [板载法：M9 亮点、黑点、坏线修复工具](M9亮点黑点坏线修复工具.md) | @junpengxx | 机内屏蔽（板载法） | — | 已下架，见详情页 | 已下架 |
+| [方法一：M9 亮点坏线简单修复工具](M9亮点坏线简单修复工具.md) | @达不溜先森（小红书） | 机内屏蔽（写坏点表，高风险） | Win/macOS/Linux 浏览器本地运行 | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | 暂停（链接/下载暂停，作者维护中） |
 | [方法二：卡上坏点表 + 增强固件](卡上坏点表增强固件.md) | 社区整理 | 机内屏蔽（卡上坏点表，不动校准档案） | 增强固件机内菜单 | 见详情页说明 | 已收录 |
 | [FixBadPixels 后期坏点修复](FixBadPixels后期修复.md) | Eric Chan | 后期修复（修已拍 DNG，低风险） | 仅 Mac（Intel 64 位，老系统时代测试，现代 macOS 待核） | 作者原链接：[文档 PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [下载 ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | 已收录 |
 | [libgphoto2 联机库](libgphoto2联机库.md) | gphoto 项目 | 联机库（USB/PTP 传图遥控，支持 M9） | Unix 类系统（主要 Linux） | [GitHub 原仓库](https://github.com/gphoto/libgphoto2/) | 已收录 |

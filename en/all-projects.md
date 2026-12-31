@@ -2,7 +2,7 @@
 
 # All projects index
 
-> Model: Cross-model (all digital M) | Type: Research & Reverse Engineering
+> Model: Cross-model (all digital M + other models) | Type: Research & Reverse Engineering
 
 [Back to home](README.md) | Keywords: research, reverse engineering, firmware structure, colour science, LUT, DCP, open-source projects
 
@@ -65,6 +65,16 @@ original project — go there and star it to support the author.
 | <a id="m8raw2dng"></a>[m8raw2dng](02-tools-repair/m8raw2dng.md) | @BlackCursive | RAW-to-DNG tool | Leica M8 RAW-to-DNG converter (earlier implementation) |
 | <a id="rangefinder"></a>[rangefinder](04-research/rangefinder.md) | @yaakovgamliel | Research sources | Research collection for the M8 and other M film cameras (unmaintained since 2020) |
 
+## Other models (film M / SL / Q)
+
+| Project | Author | Model | What it does |
+| --- | --- | --- | --- |
+| <a id="godox-m6-ttl"></a>[godox-m6-ttl](02-tools-repair/godox-m6-ttl.md) | @sconner1337 | Film M | Godox iT30Pro L flash firmware: true film TTL flash metering on the M6 TTL (and Minolta CLE), verified by the author shooting film (PolyForm Noncommercial) |
+| <a id="leica-sl-shutter-counter"></a>[leica-sl-shutter-counter](02-tools-repair/leica-sl-shutter-counter.md) | @ClickCalickClick | SL | Shutter count from undocumented MakerNote tags in SL3 RAW files; SL2 / SL2-S / CL store no count, other information only (MIT) |
+| <a id="q3looks"></a>[Q3Looks](02-tools-repair/q3looks.md) | @1VeniVediVeci1 | Q | Windows tool: Q3 43 Looks management + JPG / DNG original copying (licence not stated, introduction + link only) |
+| <a id="q3remote"></a>[Q3Remote](02-tools-repair/q3remote.md) | @JWdB9 | Q | Android USB wired Q3 remote: live view, shutter, exposure settings; APK is build-it-yourself (no licence, introduction + link only) |
+| <a id="leica-q3-profile-editor"></a>[leica-q3-profile-editor](02-tools-repair/leica-q3-profile-editor.md) | @Giobatta22 | Q | Edit Q3 settings.lcs user profiles locally in the browser; importing edited files is untested on a real camera (GPL-3.0) |
+
 ## Related but not M9 (avoiding confusion)
 
 - <a id="open-camera-firmware"></a>[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)
@@ -75,7 +85,7 @@ original project — go there and star it to support the author.
 
 ## Listing criteria
 
-Directly related to the digital Leica M line (M8 / M9 family / M240 / M10 / M11; film M bodies are not included), with public results (code, documents or data),
+Directly related to the Leica cameras themselves — centred on the digital M line (M8 / M9 family / M240 / M10 / M11), with film M, SL, Q and other models gathered under “Other models” — with public results (code, documents or data),
 and an author who can be credited. To recommend a project: open an issue
 with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
@@ -114,6 +124,11 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 - [msetter M11 tool](02-tools-repair/msetter.md) · M11
 - [(Tool name)](02-tools-repair/template-repair-tool.md) · Cross-model (template)
 - [uncoded lens-metadata fixer M9 tool](02-tools-repair/uncoded.md) · M9
+- [godox-m6-ttl film M tool](02-tools-repair/godox-m6-ttl.md) · Film M
+- [leica-sl-shutter-counter SL tool](02-tools-repair/leica-sl-shutter-counter.md) · SL
+- [Q3Looks Q tool](02-tools-repair/q3looks.md) · Q
+- [Q3Remote Q tool](02-tools-repair/q3remote.md) · Q
+- [leica-q3-profile-editor Q tool](02-tools-repair/leica-q3-profile-editor.md) · Q
 
 ### Guides & Troubleshooting
 

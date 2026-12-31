@@ -1,15 +1,17 @@
-# 02 · Tools & Repair
+<p align="center"><a href="../../02-工具与修复/README.md">🇨🇳 中文</a> | 🇬🇧 English | <a href="../../es/02-herramientas-reparacion/README.md">🇪🇸 Español</a></p>
 
-[Home](../README.md) ｜ [All projects](../all-projects.md) ｜ Two-axis taxonomy: model (M8/M9/M240/M10/M11/cross-model) × type (firmware/tools & repair/guides & troubleshooting/research/resources)
+# Tools & Repair
+
+[Home](../README.md) ｜ [All projects](../all-projects.md) ｜ Two-axis taxonomy: model (M8/M9 family/M240/M10/M11/cross-model/other models [film M/SL/Q]) × type (firmware/tools & repair/guides & troubleshooting/research/resources)
 
 | Name | Model | Type |
 |---|---|---|
 | [⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool](M9-defect-repair-tool.md) | M9 | Tools & Repair |
 | [M9 Hot-Pixel / Bad-Line Repair Tool](M9-hot-pixel-repair.md) | M9 | Tools & Repair |
-| [M9 defect table on the card + enhanced firmware (method 2)](card-defect-table-enhanced-firmware.md) | 跨机型 | Tools & Repair |
-| [CornerFix wide-angle colour-shift correction M8/M9 tool](cornerfix.md) | 跨机型 | Tools & Repair |
+| [M9 defect table on the card + enhanced firmware (method 2)](card-defect-table-enhanced-firmware.md) | Cross-model (M9) | Tools & Repair |
+| [CornerFix wide-angle colour-shift correction M8/M9 tool](cornerfix.md) | Cross-model (M8/M9) | Tools & Repair |
 | [FixBadPixels post-processing repair M9 tool](fixbadpixels.md) | M9 | Tools & Repair |
-| [M9 in-camera defect repair: two methods](in-camera-defect-repair.md) | 跨机型 | Tools & Repair |
+| [M9 in-camera defect repair: two methods](in-camera-defect-repair.md) | Cross-model (M9) | Tools & Repair |
 | [leica-m-darkroom M9 Colour Tool](leica-m-darkroom.md) | M9 | Tools & Repair |
 | [leica-m10-shutter-counter M10 tool](leica-m10-shutter-counter.md) | M10 | Tools & Repair |
 | [leica-m240-shutter-counter M240 tool](leica-m240-shutter-counter.md) | M240 | Tools & Repair |
@@ -19,8 +21,13 @@
 | [m8raw2dng2 M8 tool](m8raw2dng2.md) | M8 | Tools & Repair |
 | [M9 USB-Tethertool M9 tool](m9-usb-tethertool.md) | M9 | Tools & Repair |
 | [msetter M11 tool](msetter.md) | M11 | Tools & Repair |
-| [(Tool name)](template-repair-tool.md) | 跨机型 | Tools & Repair |
+| [(Tool name)](template-repair-tool.md) | Cross-model (template) | Tools & Repair |
 | [uncoded lens-metadata fixer M9 tool](uncoded.md) | M9 | Tools & Repair |
+| [godox-m6-ttl film M tool](godox-m6-ttl.md) | Film M | Tools & Repair |
+| [leica-sl-shutter-counter SL tool](leica-sl-shutter-counter.md) | SL | Tools & Repair |
+| [Q3Looks Q tool](q3looks.md) | Q | Tools & Repair |
+| [Q3Remote Q tool](q3remote.md) | Q | Tools & Repair |
+| [leica-q3-profile-editor Q tool](leica-q3-profile-editor.md) | Q | Tools & Repair |
 
 ---
 
@@ -44,12 +51,15 @@ corrosion spots from dead pixels; bright red/white spots at fixed positions,
 more obvious at high ISO and sometimes trailing into a vertical line, look
 more like dead pixels / bad lines.
 
-## Listed
+## Listed highlights
+
+Highlights only — the full tools list is the table at the top of this page.
 
 | Tool | Author | Type | Systems | Download | Status |
 |---|---|---|---|---|---|
-| ⭐ [In-camera defect repair: two methods (overview)](in-camera-defect-repair.md) | Community write-up | Two in-camera masking routes compared: fixed table written in vs card table + enhanced firmware | — | See the two method pages | Listed |
-| [Method 1: M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md) | @Dabuliuxiansen (Xiaohongshu) | In-camera masking (writes the defect table, high risk) | Runs locally in a browser on Win/macOS/Linux | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | Listed |
+| [In-camera defect repair: two methods (overview)](in-camera-defect-repair.md) | Community write-up | Two in-camera masking routes compared: fixed table written in vs card table + enhanced firmware | — | See the two method pages | Listed |
+| ⭐ [On-board method: M9 hot pixel, black pixel, colour dot and line repair tool](M9-defect-repair-tool.md) | @junpengxx | In-camera masking (on-board method) | — | Taken down — see detail page | Taken down |
+| [Method 1: M9 hot-pixel / bad-line repair tool](M9-hot-pixel-repair.md) | @达不溜先森（小红书） | In-camera masking (writes the defect table, high risk) | Runs locally in a browser on Win/macOS/Linux | 🔴 **链接暂停（作者维护中）** · 🔴 **下载暂停（作者维护中）** | Paused (links/downloads paused, author maintenance) |
 | [Method 2: defect table on the card + enhanced firmware](card-defect-table-enhanced-firmware.md) | Community write-up | In-camera masking (card table, calibration untouched) | Enhanced-firmware menu | See detail page | Listed |
 | [FixBadPixels post-processing repair](fixbadpixels.md) | Eric Chan | Post-processing repair (fixes already-shot DNG files, low risk) | Mac only (Intel 64-bit, tested in the old-system era; modern macOS to be verified) | Author's original links: [PDF](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.pdf) · [Download ZIP](https://people.csail.mit.edu/ericchan/tmp/FixBadPixels.zip) | Listed |
 | [libgphoto2 tethering library](libgphoto2.md) | gphoto project | Tethering library (USB/PTP transfer and remote capture, M9 supported) | Unix-like (mainly Linux) | [GitHub repository](https://github.com/gphoto/libgphoto2/) | Listed |
