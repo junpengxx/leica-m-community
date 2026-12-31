@@ -107,6 +107,7 @@
 | [Leica-M-FilmLab 胶片风格固件 [M9/MM 固件]](01-固件/Leica-M-FilmLab-胶片固件.md) | [M9 固件] [MM 固件] | 机内直出胶片色，黑白彩色都有 | @shanleiguang | [GitHub 原仓库](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+DELETE快调+胶片模拟+机内坏点屏蔽 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，MIT 开源，只链接不镜像 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
+| [Darkroom 9 胶片模拟固件](01-固件/darkroom-9.md) | [M9 固件] | 60 款胶片模拟+虚拟胶卷+HDR JPEG，个人非商业免费，只链接不镜像 | @YifanZhang828 | [GitHub 原仓库](https://github.com/YifanZhang828/Darkroom-9) |
 | [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](01-固件/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh 整合补丁](01-固件/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -150,6 +151,8 @@
 | [rangefinder 研究资料](04-研究与逆向/rangefinder.md) | [M8 研究] | M8 及 M 胶片机研究资料集 | @yaakovgamliel | [GitHub 原仓库](https://github.com/yaakovgamliel/rangefinder) |
 | [leica-m10-toolkit](04-研究与逆向/leica-m10-toolkit.md) | [M10 研究] | 只读 M10 固件分析：XPan、ASC/胶片滤镜、触控研究，不刷机 | @Issue421 | [GitHub 原仓库](https://github.com/Issue421/leica-m10-toolkit) |
 | [m11-firmware-notes](04-研究与逆向/m11-firmware-notes.md) | [M11 研究] | 固件逆向笔记与工具，不含固件二进制 | @matnetik | [GitHub 原仓库](https://github.com/matnetik/m11-firmware-notes) |
+| [m11-emulator](04-研究与逆向/m11-emulator.md) | [M11 研究] | M11 固件模拟器，可启动原厂 2.6.4 | @YutingXu | [GitHub 原仓库](https://github.com/YutingXu/m11-emulator) |
+| [M240 快门计数调查](04-研究与逆向/leica-m240-shutter-count-investigation.md) | [M240 研究] | M240 快门计数为何查不到，附 M240/M10/M11 调试菜单组合 | @sawysockii | [GitHub 原仓库](https://github.com/sawysockii/leica-m240-shutter-count) |
 | [leica-m11-ev-lock](04-研究与逆向/leica-m11-ev-lock.md) | [M11 研究] | M11-D 曝光锁定补丁研究，🔴 强风险不推荐尝试 | @diversario | [GitHub 原仓库](https://github.com/diversario/leica-m11-ev-lock) |
 | [ChromaSoft M9 相机配置文件](https://sites.google.com/site/chromasoft/referenceimages) | [M9 色彩] | 早期免费 M9 DCP 配置文件与合成色卡 DNG | ChromaSoft | [作者原页面](https://sites.google.com/site/chromasoft/referenceimages) |
 | [LeicaHacks 固件解包](04-研究与逆向/leicahacks.md) | [M8/M9 工具] | 解包 M8/M9 固件的工具 | @alexhude | [GitHub 原仓库](https://github.com/alexhude/LeicaHacks) |
@@ -182,6 +185,9 @@
 - M240 工具：@diogodh（快门计数）
 - M11 研究与工具：@matnetik（固件逆向）、@timoarnall（msetter）、@halftruths（快门计数）、@diversario（AE 锁定补丁研究）
 - M9 胶片滤镜固件 leica-m9-film：@ZexinLiu725
+- M9 胶片模拟固件 Darkroom 9：@YifanZhang828（Y.Zhang）
+- M11 模拟器 m11-emulator：@YutingXu
+- M240 快门计数调查：@sawysockii
 - M8 固件整合：@Metalheadache（leica-m8-atelier）
 - 联机与校正工具：gphoto 项目（libgphoto2）、Tobias Spranger（M9 USB-Tethertool）、Sandy（CornerFix）、@arthursoares（uncoded）
 - 资料作者：La Vida Leica（镜头编码表）、yukosteel（6-bit 编码模板）、foolbirdcn（Chiphell M9 长帖）、ChromaSoft（M9 相机配置文件）、8 Camera（腐蚀拆解）

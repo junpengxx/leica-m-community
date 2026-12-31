@@ -2,11 +2,11 @@
 
 # All projects index
 
-> Model：跨机型 ｜ Type：Research & Reverse Engineering
+> Model: Cross-model (all digital M) | Type: Research & Reverse Engineering
 
 [Back to home](README.md) | Keywords: research, reverse engineering, firmware structure, colour science, LUT, DCP, open-source projects
 
-Good community research on the M9 is collected here: firmware reverse
+Good community research on the digital Leica M line is collected here: firmware reverse
 engineering, colour recreation, style LUTs. Everything links to the author's
 original project — go there and star it to support the author.
 
@@ -47,6 +47,8 @@ original project — go there and star it to support the author.
 | Project | Author | What | Does |
 | --- | --- | --- | --- |
 | <a id="m11-firmware-notes"></a>[m11-firmware-notes](04-research/m11-firmware-notes.md) | @matnetik | M11 firmware reverse engineering | .FW container, integrity checks, JPEG color pipeline tables and rebuild tooling; no firmware binaries, modified flashing risks bricking/warranty (MIT) |
+| <a id="m11-emulator"></a>[m11-emulator](04-research/m11-emulator.md) | @YutingXu | M11 emulator | Boots stock M11 2.6.4 firmware on a computer or plays a simulated M11; no firmware included, never connects to a camera (GPL-2.0) |
+| <a id="leica-m240-shutter-count-investigation"></a>[M240 shutter count investigation](04-research/leica-m240-shutter-count-investigation.md) | @sawysockii | M240 shutter count research | Hands-on proof the M240 has no readable lifetime count, with M240/M10/M11 debug-menu combinations (no licence stated) |
 | <a id="msetter"></a>[msetter](02-tools-repair/msetter.md) | @timoarnall | M11 profile setup tool | Big-screen user profiles exported as settings.lcse; back up before importing (MIT) |
 | <a id="m11-shutter-count"></a>[M11ShutterCount](02-tools-repair/m11-shutter-count.md) | @halftruths | M11 shutter counter | USB-C read-only shutter and usage counters; limited author-tested scope (MIT) |
 | <a id="leica-m11-ev-lock"></a>[leica-m11-ev-lock](04-research/leica-m11-ev-lock.md) | @diversario | M11 AE-lock patch research | M11-D exposure-lock timing analysis and patch record; 🔴 modified-firmware high risk, not recommended for ordinary users (MIT) |
@@ -61,6 +63,7 @@ original project — go there and star it to support the author.
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](01-firmware/m8-firmware-refresh.md) | @WarsawYing | M8 combined patch | Integrated M8 2.014 patches: arrow-key ISO / white-balance shift, A/B JPG look switching, 14-bit DNG, combining gasdevmco and lukebaze work (bilingual docs) |
 | <a id="m8raw2dng2"></a>[m8raw2dng2](02-tools-repair/m8raw2dng2.md) | @botrx555 | RAW-to-DNG tool | Clean-room Python converter for Leica M8 diagnostic-mode RAW dumps to DNG |
 | <a id="m8raw2dng"></a>[m8raw2dng](02-tools-repair/m8raw2dng.md) | @BlackCursive | RAW-to-DNG tool | Leica M8 RAW-to-DNG converter (earlier implementation) |
+| <a id="rangefinder"></a>[rangefinder](04-research/rangefinder.md) | @yaakovgamliel | Research sources | Research collection for the M8 and other M film cameras (unmaintained since 2020) |
 
 ## Related but not M9 (avoiding confusion)
 
@@ -72,7 +75,7 @@ original project — go there and star it to support the author.
 
 ## Listing criteria
 
-Directly related to the M9, with public results (code, documents or data),
+Directly related to the digital Leica M line (M8 / M9 family / M240 / M10 / M11; film M bodies are not included), with public results (code, documents or data),
 and an author who can be credited. To recommend a project: open an issue
 with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
@@ -81,24 +84,25 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 
 ### Firmware
 
-- [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](01-firmware/Leica-M-FilmLab.md) · 跨机型
+- [Leica-M-FilmLab Film-Look Firmware [M9/MM firmware]](01-firmware/Leica-M-FilmLab.md) · Cross-model (M9/MM)
 - [Leica M9 Pro Max enhanced firmware](01-firmware/Leica-M9-Pro-Max.md) · M9
 - [leica-m8-atelier M8 firmware](01-firmware/leica-m8-atelier.md) · M8
 - [leica-m8-firmware M8 firmware](01-firmware/leica-m8-firmware.md) · M8
 - [leica-m9-film film-filter firmware M9 firmware](01-firmware/leica-m9-film.md) · M9
+- [Darkroom 9 film simulation firmware M9 firmware](01-firmware/darkroom-9.md) · M9
 - [LeicaM8-mod M8 firmware](01-firmware/leicam8-mod.md) · M8
 - [m8-firmware-refresh M8 firmware](01-firmware/m8-firmware-refresh.md) · M8
-- [01 · Firmware Downloads](01-firmware/official-firmware.md) · 跨机型
-- [(Firmware name)](01-firmware/template-community-firmware.md) · 跨机型
+- [Firmware Downloads](01-firmware/official-firmware.md) · Cross-model (M8/M9/MM)
+- [(Firmware name)](01-firmware/template-community-firmware.md) · Cross-model (template)
 
 ### Tools & Repair
 
 - [⭐ On-board method: M9 hot pixel, black pixel, colour dot and line repair tool](02-tools-repair/M9-defect-repair-tool.md) · M9
 - [M9 Hot-Pixel / Bad-Line Repair Tool](02-tools-repair/M9-hot-pixel-repair.md) · M9
-- [M9 defect table on the card + enhanced firmware (method 2)](02-tools-repair/card-defect-table-enhanced-firmware.md) · 跨机型
-- [CornerFix wide-angle colour-shift correction M8/M9 tool](02-tools-repair/cornerfix.md) · 跨机型
+- [M9 defect table on the card + enhanced firmware (method 2)](02-tools-repair/card-defect-table-enhanced-firmware.md) · Cross-model (M9)
+- [CornerFix wide-angle colour-shift correction M8/M9 tool](02-tools-repair/cornerfix.md) · Cross-model (M8/M9)
 - [FixBadPixels post-processing repair M9 tool](02-tools-repair/fixbadpixels.md) · M9
-- [M9 in-camera defect repair: two methods](02-tools-repair/in-camera-defect-repair.md) · 跨机型
+- [M9 in-camera defect repair: two methods](02-tools-repair/in-camera-defect-repair.md) · Cross-model (M9)
 - [leica-m-darkroom M9 Colour Tool](02-tools-repair/leica-m-darkroom.md) · M9
 - [leica-m10-shutter-counter M10 tool](02-tools-repair/leica-m10-shutter-counter.md) · M10
 - [leica-m240-shutter-counter M240 tool](02-tools-repair/leica-m240-shutter-counter.md) · M240
@@ -108,37 +112,37 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 - [m8raw2dng2 M8 tool](02-tools-repair/m8raw2dng2.md) · M8
 - [M9 USB-Tethertool M9 tool](02-tools-repair/m9-usb-tethertool.md) · M9
 - [msetter M11 tool](02-tools-repair/msetter.md) · M11
-- [(Tool name)](02-tools-repair/template-repair-tool.md) · 跨机型
+- [(Tool name)](02-tools-repair/template-repair-tool.md) · Cross-model (template)
 - [uncoded lens-metadata fixer M9 tool](02-tools-repair/uncoded.md) · M9
 
 ### Guides & Troubleshooting
 
-- [M9 family battery and charger](03-guides-troubleshooting/battery-charger.md) · 跨机型
-- [M9 family CCD corrosion check](03-guides-troubleshooting/ccd-corrosion.md) · 跨机型
-- [M9 family common errors: first checks](03-guides-troubleshooting/common-errors.md) · 跨机型
-- [M9 DNG processing basics](03-guides-troubleshooting/dng-processing.md) · 跨机型
+- [M9 family battery and charger](03-guides-troubleshooting/battery-charger.md) · Cross-model (M9 family)
+- [M9 family CCD corrosion check](03-guides-troubleshooting/ccd-corrosion.md) · Cross-model (M9 family)
+- [M9 family common errors: first checks](03-guides-troubleshooting/common-errors.md) · Cross-model (M9 family)
+- [M9 DNG processing basics (merged into Exposure and metering)](03-guides-troubleshooting/dng-processing.md) · Cross-model (M9)
 - [M9 exposure and metering](03-guides-troubleshooting/exposure-metering.md) · M9
-- [08 · M9 frequently asked questions](03-guides-troubleshooting/faq.md) · 跨机型
-- [M9 / M Monochrom firmware update steps](03-guides-troubleshooting/firmware-update.md) · 跨机型
-- [All five CCD models compared: M9 / M9-P / M-E / M Monochrom / M8](03-guides-troubleshooting/five-ccd-models-compared.md) · 跨机型
-- [Full 6-bit lens code table](03-guides-troubleshooting/full-6bit-code-table.md) · 跨机型
-- [M9 high ISO noise and usable range](03-guides-troubleshooting/high-iso-noise.md) · 跨机型
-- [Lens adapters and third-party lenses](03-guides-troubleshooting/lens-adapters-third-party.md) · 跨机型
-- [M9 family lens detection and 6-bit coding](03-guides-troubleshooting/lens-detection-6bit.md) · 跨机型
+- [M9 frequently asked questions](03-guides-troubleshooting/faq.md) · Cross-model (M9 family)
+- [M9 / M Monochrom firmware update steps](03-guides-troubleshooting/firmware-update.md) · Cross-model (M9 / M Monochrom)
+- [All five CCD models compared: M9 / M9-P / M-E / M Monochrom / M8](03-guides-troubleshooting/five-ccd-models-compared.md) · Cross-model (M8/M9/M9-P/M-E/MM)
+- [Full 6-bit lens code table](03-guides-troubleshooting/full-6bit-code-table.md) · Cross-model (digital M)
+- [M9 high ISO noise and usable range (merged into Exposure and metering)](03-guides-troubleshooting/high-iso-noise.md) · Cross-model (M9)
+- [Lens adapters and third-party lenses](03-guides-troubleshooting/lens-adapters-third-party.md) · Cross-model (M mount, M9 examples)
+- [M9 family lens detection and 6-bit coding](03-guides-troubleshooting/lens-detection-6bit.md) · Cross-model (M9 family)
 - [M Monochrom (CCD original) — what is different](03-guides-troubleshooting/m-monochrom-guide.md) · M9
-- [M8 or M9: which to choose](03-guides-troubleshooting/m8-vs-m9.md) · 跨机型
+- [M8 or M9: which to choose](03-guides-troubleshooting/m8-vs-m9.md) · Cross-model (M8/M9)
 - [M9 vs M9-P vs M-E: which to buy](03-guides-troubleshooting/m9-m9p-me.md) · M9
-- [M9 magenta band in the frame: what to do?](03-guides-troubleshooting/magenta-band.md) · 跨机型
-- [M9 family rangefinder (patch) focus check](03-guides-troubleshooting/rangefinder-check.md) · 跨机型
-- [M9 / M9-P / M-E red edge and wide-angle colour shift](03-guides-troubleshooting/red-edge.md) · 跨机型
-- [M9 family repair channels and how to send a camera in](03-guides-troubleshooting/repair-service.md) · 跨机型
-- [Choosing an SD card for the M9 family](03-guides-troubleshooting/sd-cards.md) · 跨机型
-- [M9 family sensor cleaning](03-guides-troubleshooting/sensor-cleaning.md) · 跨机型
-- [Body and lens serial number lookup](03-guides-troubleshooting/serial-number-lookup.md) · 跨机型
-- [Service menu (M240 / M10 / M11): look, don't touch cross-model guide](03-guides-troubleshooting/service-menu.md) · 跨机型
-- [How to check the M9 family shutter count](03-guides-troubleshooting/shutter-count.md) · 跨机型
-- [M9 family long-term storage and humidity](03-guides-troubleshooting/storage-humidity.md) · 跨机型
-- [M9 family used-buying checklist](03-guides-troubleshooting/used-buying-checklist.md) · 跨机型
+- [M9 magenta band in the frame: what to do?](03-guides-troubleshooting/magenta-band.md) · Cross-model (M9)
+- [M9 family rangefinder (patch) focus check](03-guides-troubleshooting/rangefinder-check.md) · Cross-model (M9 family)
+- [M9 / M9-P / M-E red edge and wide-angle colour shift](03-guides-troubleshooting/red-edge.md) · Cross-model (M9/M9-P/M-E)
+- [M9 family repair channels and how to send a camera in](03-guides-troubleshooting/repair-service.md) · Cross-model (M9 family)
+- [Choosing an SD card for the M9 family](03-guides-troubleshooting/sd-cards.md) · Cross-model (M9 family)
+- [M9 family sensor cleaning](03-guides-troubleshooting/sensor-cleaning.md) · Cross-model (M9 family)
+- [Body and lens serial number lookup](03-guides-troubleshooting/serial-number-lookup.md) · Cross-model (Leica bodies & lenses)
+- [Service menu (M240 / M10 / M11): look, don't touch cross-model guide](03-guides-troubleshooting/service-menu.md) · Cross-model (M240/M10/M11)
+- [How to check the M9 family shutter count](03-guides-troubleshooting/shutter-count.md) · Cross-model (M9 family)
+- [M9 family long-term storage and humidity](03-guides-troubleshooting/storage-humidity.md) · Cross-model (M9 family)
+- [M9 family used-buying checklist](03-guides-troubleshooting/used-buying-checklist.md) · Cross-model (M9 family)
 
 ### Research & Reverse Engineering
 
@@ -149,11 +153,20 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 - [leica-m9-firmware M9 research ⭐](04-research/leica-m9-firmware.md) · M9
 - [leica-m9-research-public M9 research](04-research/leica-m9-research-public.md) · M9
 - [leica-m9-style-lut M9 Colour](04-research/leica-m9-style-lut.md) · M9
-- [LeicaHacks M8/M9 tools](04-research/leicahacks.md) · 跨机型
+- [LeicaHacks M8/M9 tools](04-research/leicahacks.md) · Cross-model (M8/M9)
 - [m11-firmware-notes M11 research](04-research/m11-firmware-notes.md) · M11
+- [m11-emulator M11 research](04-research/m11-emulator.md) · M11
+- [M240 shutter count investigation M240 research](04-research/leica-m240-shutter-count-investigation.md) · M240
 - [m9-simulation M9 Colour](04-research/m9-simulation.md) · M9
 - [rangefinder M8 research sources](04-research/rangefinder.md) · M8
-- [06 · Research Projects](all-projects.md) · 跨机型
+- [Research Projects](all-projects.md) · Cross-model (all digital M)
 
 ### Resources & Links
+
+- [Resources & links](05-links/README.md): official downloads, manuals, forums and repair resources
+
+### Templates (not listed projects)
+
+- [Community firmware page template](01-firmware/template-community-firmware.md)
+- [Repair tool page template](02-tools-repair/template-repair-tool.md)
 

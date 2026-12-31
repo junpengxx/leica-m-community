@@ -15,8 +15,8 @@
 | 许可 | MIT（作者 2026-12-18 已补 LICENSE）；源码在原仓库 src/film-sd/ 与 tools/，宣发图在 promo/，构建说明见 BUILDING.md；上游 Pro Max 许可证保留在 third-party/ |
 | 适用机型 | Leica M9（作者说明范围；M9-P / M-E / M Monochrom 未见验证，待核） |
 | 地基 | 基于 LiJianle 的 [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md)，作者在原仓库致谢说明菜单、白平衡、JPEG 与 Profile 联动源于此 |
-| 版本 | RC24 正式版（2026-12-26 核查；地基 Pro Max v1.3；作者推荐新装/升级用此版） |
-| 下载 | [RC24（作者推荐）](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC24) ｜ [RC23-C2（内置胶片的最后一个版本）](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC23-C2) |
+| 版本 | RC40 修订版（2026-12-31 核查；地基 Pro Max v1.4；作者已实机验证、只推荐此版；RC36.5 已于 2026-12-29 撤下，已刷的建议升级 RC40 或回退 RC24） |
+| 下载 | [RC40 修订版（作者推荐）](https://github.com/ZexinLiu725/leica-m9-film/releases) ｜ [RC24（上一正式版）](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC24) ｜ [RC23-C2（内置胶片的最后一个版本）](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC23-C2) |
 
 ## 简单介绍
 
@@ -27,6 +27,7 @@
 - 能做什么：M9 直出 JPEG 带胶片色彩，滤镜外置免重刷。
 - 注意事项：刷改版固件有变砖与保修风险，刷前满电、备好官方固件卡回滚，步骤看[M9 / M Monochrom 固件升级步骤](../03-指南与自查/固件升级步骤.md)；下载与刷入说明一律以作者原仓库为准，本社区不提供固件文件下载。
 - 许可状态：MIT 开源，本页只介绍并链接回原仓库，不镜像固件文件。
+- RC40 新增 JPG 画幅裁切（1:1/16:9/21:9/4:3/3:2，仅裁 JPG）、速览/回放统一裁切边界、5219 红条修复、C 档/自拍档胶片预设与切档显示修复、一键判焦；C 档/自拍档旧预设需重新保存一次。
 - RC24 起零内置胶片：8 款胶片全部外置，须把 FILM 文件夹整个拷到 SD 卡根目录；红晕不生效问题已修复。想要内置胶片的，内置胶片的最后一个版本是 RC23-C2，下载链接见上表。
 
 ## 相关项目

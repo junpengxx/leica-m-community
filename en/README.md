@@ -107,6 +107,7 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 | [Leica-M-FilmLab film-look firmware](01-firmware/Leica-M-FilmLab.md) | [M9 firmware] [MM firmware] | Film colours straight from camera, B&W and colour | @shanleiguang | [GitHub repository](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Leica M9 Pro Max enhanced firmware](01-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, DELETE quick panel, film simulation, in-camera hot-pixel masking | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film film-filter firmware](01-firmware/leica-m9-film.md) | [M9 firmware] | External film filters on Pro Max, MIT open source, link only | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
+| [Darkroom 9 film simulation firmware](01-firmware/darkroom-9.md) | [M9 firmware] | 60 film simulations + virtual rolls + HDR JPEG, free non-commercial, link only | @YifanZhang828 | [GitHub](https://github.com/YifanZhang828/Darkroom-9) |
 | [LeicaM8-mod film looks](01-firmware/leicam8-mod.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG patches](01-firmware/leica-m8-firmware.md) | [M8 firmware] | Unlocks 14-bit DNG on the M8 | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh integrated patches](01-firmware/m8-firmware-refresh.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -150,6 +151,8 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 | [rangefinder research](04-research/rangefinder.md) | [M8 research] | M8 and M film camera research collection | @yaakovgamliel | [GitHub](https://github.com/yaakovgamliel/rangefinder) |
 | [leica-m10-toolkit](04-research/leica-m10-toolkit.md) | [M10 research] | Read-only M10 firmware analysis: XPan, ASC/film filters, touchscreen research; no flashing | @Issue421 | [GitHub](https://github.com/Issue421/leica-m10-toolkit) |
 | [m11-firmware-notes](04-research/m11-firmware-notes.md) | [M11 research] | Firmware reverse-engineering notes and tooling, no binaries | @matnetik | [GitHub](https://github.com/matnetik/m11-firmware-notes) |
+| [m11-emulator](04-research/m11-emulator.md) | [M11 research] | M11 firmware emulator, boots stock 2.6.4 | @YutingXu | [GitHub](https://github.com/YutingXu/m11-emulator) |
+| [M240 shutter count investigation](04-research/leica-m240-shutter-count-investigation.md) | [M240 research] | Why the M240 count cannot be read, with M240/M10/M11 debug-menu combinations | @sawysockii | [GitHub](https://github.com/sawysockii/leica-m240-shutter-count) |
 | [leica-m11-ev-lock](04-research/leica-m11-ev-lock.md) | [M11 research] | M11-D AE-lock patch research, 🔴 high risk, not recommended | @diversario | [GitHub](https://github.com/diversario/leica-m11-ev-lock) |
 | [ChromaSoft M9 camera profile](https://sites.google.com/site/chromasoft/referenceimages) | [M9 colour] | Early free M9 DCP profile and synthetic colour-chart DNG | ChromaSoft | [Author's page](https://sites.google.com/site/chromasoft/referenceimages) |
 | [LeicaHacks firmware unpacking](04-research/leicahacks.md) | [M8/M9 tool] | Tools to unpack M8/M9 firmware | @alexhude | [GitHub repository](https://github.com/alexhude/LeicaHacks) |
@@ -182,6 +185,9 @@ Works and authors listed in this archive:
 - M240 tools: @diogodh (shutter counter)
 - M11 research & tools: @matnetik (firmware reverse engineering), @timoarnall (msetter), @halftruths (shutter count), @diversario (AE-lock patch research)
 - M9 film-filter firmware leica-m9-film: @ZexinLiu725
+- M9 film simulation firmware Darkroom 9: @YifanZhang828 (Y.Zhang)
+- M11 emulator m11-emulator: @YutingXu
+- M240 shutter count investigation: @sawysockii
 - M8 firmware integration: @Metalheadache (leica-m8-atelier)
 - Tethering and correction tools: gphoto project (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
 - Reference authors: La Vida Leica (lens codes), yukosteel (6-bit coding template), foolbirdcn (Chiphell M9 thread), ChromaSoft (M9 camera profile), 8 Camera (corrosion teardown)

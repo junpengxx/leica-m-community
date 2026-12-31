@@ -15,8 +15,8 @@ In one line: community firmware adding film filters to the M9; filter files live
 | License | MIT (LICENSE added by the author on 2026-12-18); source in src/film-sd/ and tools/, promo images in promo/, build notes in BUILDING.md; upstream Pro Max licence kept in third-party/ |
 | Applies to | Leica M9 (author's stated scope; M9-P / M-E / M Monochrom unverified, to be confirmed) |
 | Foundation | Built on LiJianle's [Leica M9 Pro Max enhanced firmware](Leica-M9-Pro-Max.md); the author credits its menu, white balance, JPEG and Profile linkage |
-| Version | RC24 (checked 2026-12-26; built on Pro Max v1.3; author recommends this for new installs/upgrades) |
-| Download | [RC24 (author recommended)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC24) ｜ [RC23-C2 (last version with built-in film)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC23-C2) |
+| Version | RC40 revised (checked 2026-12-31; built on Pro Max v1.4; tested by the author on a real camera, the only recommended version; RC36.5 was withdrawn on 2026-12-29, upgrade to RC40 or roll back to RC24) |
+| Download | [RC40 revised (author recommended)](https://github.com/ZexinLiu725/leica-m9-film/releases) ｜ [RC24 (previous release)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC24) ｜ [RC23-C2 (last version with built-in film)](https://github.com/ZexinLiu725/leica-m9-film/releases/tag/RC23-C2) |
 
 ## Introduction
 

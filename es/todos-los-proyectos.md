@@ -2,7 +2,7 @@
 
 # Índice de todos los proyectos
 
-> Modelo：跨机型 ｜ Tipo：Investigación e ingeniería inversa
+> Modelo：Multimodelo (toda la M digital) ｜ Tipo：Investigación e ingeniería inversa
 
 [Volver al inicio](README.md) | Palabras clave: investigación, ingeniería inversa, estructura del firmware, ciencia del color, LUT, DCP, proyectos de código abierto
 
@@ -48,6 +48,8 @@ autor.
 | Proyecto | Autor | Qué es | Qué hace |
 | --- | --- | --- | --- |
 | <a id="m11-firmware-notes"></a>[m11-firmware-notes](04-investigacion/m11-firmware-notes.md) | @matnetik | Ingeniería inversa de firmware M11 | Contenedor .FW, integridad, tablas de color JPEG y reconstrucción; sin binarios, flashear modificado arriesga cámara y garantía (MIT) |
+| <a id="m11-emulator"></a>[m11-emulator](04-investigacion/m11-emulator.md) | @YutingXu | Emulador M11 | Arranca el firmware oficial M11 2.6.4 en un ordenador o juega con una M11 simulada; sin firmware incluido, nunca se conecta a una cámara (GPL-2.0) |
+| <a id="leica-m240-shutter-count-investigation"></a>[Investigación del contador M240](04-investigacion/leica-m240-shutter-count-investigation.md) | @sawysockii | Investigación del contador M240 | Prueba práctica de que la M240 no tiene contador de por vida legible, con combinaciones de depuración M240/M10/M11 (sin licencia indicada) |
 | <a id="msetter"></a>[msetter](02-herramientas-reparacion/msetter.md) | @timoarnall | Herramienta de perfiles M11 | Perfiles en pantalla grande exportados como settings.lcse; copia de seguridad antes de importar (MIT) |
 | <a id="m11-shutter-count"></a>[M11ShutterCount](02-herramientas-reparacion/m11-shutter-count.md) | @halftruths | Contador de disparos M11 | USB-C de solo lectura, disparos y uso; alcance probado limitado (MIT) |
 | <a id="leica-m11-ev-lock"></a>[leica-m11-ev-lock](04-investigacion/leica-m11-ev-lock.md) | @diversario | Investigación parche bloqueo AE M11 | Análisis de temporización del bloqueo de exposición M11-D y registro del parche; 🔴 riesgo alto, no recomendado a usuarios normales (MIT) |
@@ -62,6 +64,7 @@ autor.
 | <a id="m8-firmware-refresh"></a>[m8-firmware-refresh](01-firmware/m8-firmware-refresh.md) | @WarsawYing | Parche combinado M8 | Parches integrados para M8 2.014: ISO con flechas / desplazamiento de balance de blancos, cambio de looks JPG A/B, DNG de 14 bits, combinando el trabajo de gasdevmco y lukebaze (docs bilingües) |
 | <a id="m8raw2dng2"></a>[m8raw2dng2](02-herramientas-reparacion/m8raw2dng2.md) | @botrx555 | Conversor RAW a DNG | Conversor Python clean-room de volcados RAW del modo diagnóstico de la M8 a DNG |
 | <a id="m8raw2dng"></a>[m8raw2dng](02-herramientas-reparacion/m8raw2dng.md) | @BlackCursive | Conversor RAW a DNG | Conversor RAW a DNG para Leica M8 (implementación anterior) |
+| <a id="rangefinder"></a>[rangefinder](04-investigacion/rangefinder.md) | @yaakovgamliel | Fuentes de investigación | Colección de investigación sobre la M8 y otras M de película (sin actualizar desde 2020) |
 
 ## Relacionado pero no es M9 (evitando confusiones)
 
@@ -73,7 +76,7 @@ autor.
 
 ## Criterios de inclusión
 
-Directamente relacionado con la M9, con resultados públicos (código,
+Directamente relacionado con la línea Leica M digital (M8 / familia M9 / M240 / M10 / M11; las M de película no se incluyen), con resultados públicos (código,
 documentos o datos) y un autor al que se pueda dar crédito. Para recomendar
 un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 [Contribuir](CONTRIBUTING.md).
@@ -83,21 +86,22 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 
 ### Firmware
 
-- [Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]](01-firmware/Leica-M-FilmLab.md) · 跨机型
+- [Firmware con aspecto de película Leica-M-FilmLab [firmware M9/MM]](01-firmware/Leica-M-FilmLab.md) · Multimodelo (M9/MM)
 - [Firmware mejorado Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) · M9
-- [01 · Descargas de firmware](01-firmware/firmware-oficial.md) · 跨机型
+- [Descargas de firmware](01-firmware/firmware-oficial.md) · Multimodelo (M8/M9/MM)
 - [leica-m8-atelier firmware M8](01-firmware/leica-m8-atelier.md) · M8
 - [leica-m8-firmware Firmware M8](01-firmware/leica-m8-firmware.md) · M8
 - [leica-m9-film, firmware con filtros de película firmware M9](01-firmware/leica-m9-film.md) · M9
+- [Darkroom 9, firmware de simulación de película firmware M9](01-firmware/darkroom-9.md) · M9
 - [LeicaM8-mod Firmware M8](01-firmware/leicam8-mod.md) · M8
 - [m8-firmware-refresh Firmware M8](01-firmware/m8-firmware-refresh.md) · M8
-- [(Nombre del firmware)](01-firmware/plantilla-firmware-comunitario.md) · 跨机型
+- [(Nombre del firmware)](01-firmware/plantilla-firmware-comunitario.md) · Multimodelo (plantilla)
 
 ### Herramientas y reparación
 
 - [⭐ Método en placa: herramienta de reparación de píxeles calientes, negros, puntos de color y líneas M9](02-herramientas-reparacion/M9-herramienta-reparacion.md) · M9
 - [Herramienta de reparación de píxeles calientes / líneas defectuosas de la M9](02-herramientas-reparacion/M9-reparacion-pixeles.md) · M9
-- [CornerFix, corrección de color en gran angular herramienta M8/M9](02-herramientas-reparacion/cornerfix.md) · 跨机型
+- [CornerFix, corrección de color en gran angular herramienta M8/M9](02-herramientas-reparacion/cornerfix.md) · Multimodelo (M8/M9)
 - [FixBadPixels, reparación en posproducción herramienta M9](02-herramientas-reparacion/fixbadpixels.md) · M9
 - [leica-m-darkroom Herramienta de color M9](02-herramientas-reparacion/leica-m-darkroom.md) · M9
 - [leica-m10-shutter-counter herramienta M10](02-herramientas-reparacion/leica-m10-shutter-counter.md) · M10
@@ -108,39 +112,39 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 - [m8raw2dng2 Herramienta M8](02-herramientas-reparacion/m8raw2dng2.md) · M8
 - [M9 USB-Tethertool, herramienta de conexión herramienta M9](02-herramientas-reparacion/m9-usb-tethertool.md) · M9
 - [msetter herramienta M11](02-herramientas-reparacion/msetter.md) · M11
-- [(Nombre de la herramienta)](02-herramientas-reparacion/plantilla-herramienta.md) · 跨机型
-- [Reparación de defectos en cámara M9: dos métodos](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · 跨机型
-- [Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) · 跨机型
+- [(Nombre de la herramienta)](02-herramientas-reparacion/plantilla-herramienta.md) · Multimodelo (plantilla)
+- [Reparación de defectos en cámara M9: dos métodos](02-herramientas-reparacion/reparacion-defectos-en-camara.md) · Multimodelo (M9)
+- [Tabla de defectos en la tarjeta M9 + firmware mejorado (método 2)](02-herramientas-reparacion/tabla-defectos-tarjeta-firmware-mejorado.md) · Multimodelo (M9)
 - [uncoded, corrección de metadatos de objetivo herramienta M9](02-herramientas-reparacion/uncoded.md) · M9
 
 ### Guías y diagnóstico
 
-- [Pasos para actualizar el firmware de la M9 / M Monochrom](03-guias-diagnostico/actualizar-firmware.md) · 跨机型
-- [Adaptadores y objetivos de terceros](03-guias-diagnostico/adaptadores-objetivos-terceros.md) · 跨机型
-- [Familia M9: almacenamiento prolongado y humedad](03-guias-diagnostico/almacenamiento-humedad.md) · 跨机型
-- [M9: banda magenta en la foto, ¿qué hacer?](03-guias-diagnostico/banda-magenta.md) · 跨机型
-- [Familia M9: batería y cargador](03-guias-diagnostico/bateria-cargador.md) · 跨机型
-- [M9 / M9-P / M-E: borde rojo y dominante en gran angular](03-guias-diagnostico/borde-rojo.md) · 跨机型
-- [Comparativa de los cinco modelos CCD: M9 / M9-P / M-E / M Monochrom / M8](03-guias-diagnostico/comparativa-cinco-modelos-ccd.md) · 跨机型
-- [Familia M9: lista de comprobación de segunda mano](03-guias-diagnostico/comprar-de-segunda-mano.md) · 跨机型
-- [Familia M9: comprobación de enfoque del telémetro (parche)](03-guias-diagnostico/comprobar-telemetro.md) · 跨机型
-- [Cómo consultar el contador de disparos de la familia M9](03-guias-diagnostico/contador-disparos.md) · 跨机型
-- [Familia M9: comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · 跨机型
-- [Familia M9: detección de objetivo y codificación 6-bit](03-guias-diagnostico/deteccion-objetivo-6bit.md) · 跨机型
-- [Familia M9: errores comunes, primeras comprobaciones](03-guias-diagnostico/errores-comunes.md) · 跨机型
+- [Pasos para actualizar el firmware de la M9 / M Monochrom](03-guias-diagnostico/actualizar-firmware.md) · Multimodelo (M9 / M Monochrom)
+- [Adaptadores y objetivos de terceros](03-guias-diagnostico/adaptadores-objetivos-terceros.md) · Multimodelo (montura M, ejemplos con la M9)
+- [Familia M9: almacenamiento prolongado y humedad](03-guias-diagnostico/almacenamiento-humedad.md) · Multimodelo (familia M9)
+- [M9: banda magenta en la foto, ¿qué hacer?](03-guias-diagnostico/banda-magenta.md) · Multimodelo (M9)
+- [Familia M9: batería y cargador](03-guias-diagnostico/bateria-cargador.md) · Multimodelo (familia M9)
+- [M9 / M9-P / M-E: borde rojo y dominante en gran angular](03-guias-diagnostico/borde-rojo.md) · Multimodelo (M9/M9-P/M-E)
+- [Comparativa de los cinco modelos CCD: M9 / M9-P / M-E / M Monochrom / M8](03-guias-diagnostico/comparativa-cinco-modelos-ccd.md) · Multimodelo (M8/M9/M9-P/M-E/MM)
+- [Familia M9: lista de comprobación de segunda mano](03-guias-diagnostico/comprar-de-segunda-mano.md) · Multimodelo (familia M9)
+- [Familia M9: comprobación de enfoque del telémetro (parche)](03-guias-diagnostico/comprobar-telemetro.md) · Multimodelo (familia M9)
+- [Cómo consultar el contador de disparos de la familia M9](03-guias-diagnostico/contador-disparos.md) · Multimodelo (familia M9)
+- [Familia M9: comprobación de corrosión del CCD](03-guias-diagnostico/corrosion-ccd.md) · Multimodelo (familia M9)
+- [Familia M9: detección de objetivo y codificación 6-bit](03-guias-diagnostico/deteccion-objetivo-6bit.md) · Multimodelo (familia M9)
+- [Familia M9: errores comunes, primeras comprobaciones](03-guias-diagnostico/errores-comunes.md) · Multimodelo (familia M9)
 - [Exposición y medición en la M9](03-guias-diagnostico/exposicion-medicion.md) · M9
 - [M Monochrom (CCD original): qué la hace distinta](03-guias-diagnostico/guia-m-monochrom.md) · M9
-- [M9: ruido a ISO alto y rango utilizable](03-guias-diagnostico/iso-alto-ruido.md) · 跨机型
-- [Familia M9: limpieza del sensor](03-guias-diagnostico/limpieza-sensor.md) · 跨机型
-- [M8 o M9: cuál elegir](03-guias-diagnostico/m8-o-m9.md) · 跨机型
+- [M9: ruido a ISO alto y rango utilizable (fusionada en Exposición y medición)](03-guias-diagnostico/iso-alto-ruido.md) · Multimodelo (M9)
+- [Familia M9: limpieza del sensor](03-guias-diagnostico/limpieza-sensor.md) · Multimodelo (familia M9)
+- [M8 o M9: cuál elegir](03-guias-diagnostico/m8-o-m9.md) · Multimodelo (M8/M9)
 - [M9 / M9-P / M-E: cuál elegir](03-guias-diagnostico/m9-m9p-me.md) · M9
-- [Menú de servicio (M240 / M10 / M11): mirar, no tocar guía común](03-guias-diagnostico/menu-servicio.md) · 跨机型
-- [Consulta de número de serie (cuerpo y objetivo)](03-guias-diagnostico/numero-de-serie.md) · 跨机型
-- [08 · Preguntas frecuentes de la M9](03-guias-diagnostico/preguntas-frecuentes.md) · 跨机型
-- [Familia M9: canales de reparación y cómo enviar la cámara](03-guias-diagnostico/reparacion-servicio.md) · 跨机型
-- [Revelado DNG de la M9 para principiantes](03-guias-diagnostico/revelado-dng.md) · 跨机型
-- [Tabla completa de códigos 6-bit](03-guias-diagnostico/tabla-completa-codigos-6bit.md) · 跨机型
-- [Elegir una tarjeta SD para la familia M9](03-guias-diagnostico/tarjetas-sd.md) · 跨机型
+- [Menú de servicio (M240 / M10 / M11): mirar, no tocar guía común](03-guias-diagnostico/menu-servicio.md) · Multimodelo (M240/M10/M11)
+- [Consulta de número de serie (cuerpo y objetivo)](03-guias-diagnostico/numero-de-serie.md) · Multimodelo (cuerpos y objetivos Leica)
+- [Preguntas frecuentes de la M9](03-guias-diagnostico/preguntas-frecuentes.md) · Multimodelo (familia M9)
+- [Familia M9: canales de reparación y cómo enviar la cámara](03-guias-diagnostico/reparacion-servicio.md) · Multimodelo (familia M9)
+- [Revelado DNG de la M9 para principiantes (fusionada en Exposición y medición)](03-guias-diagnostico/revelado-dng.md) · Multimodelo (M9)
+- [Tabla completa de códigos 6-bit](03-guias-diagnostico/tabla-completa-codigos-6bit.md) · Multimodelo (M digital)
+- [Elegir una tarjeta SD para la familia M9](03-guias-diagnostico/tarjetas-sd.md) · Multimodelo (familia M9)
 
 ### Investigación e ingeniería inversa
 
@@ -151,11 +155,20 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 - [leica-m9-firmware Investigación M9 ⭐](04-investigacion/leica-m9-firmware.md) · M9
 - [leica-m9-research-public Investigación M9](04-investigacion/leica-m9-research-public.md) · M9
 - [leica-m9-style-lut Color M9](04-investigacion/leica-m9-style-lut.md) · M9
-- [LeicaHacks Herramientas M8/M9](04-investigacion/leicahacks.md) · 跨机型
+- [LeicaHacks Herramientas M8/M9](04-investigacion/leicahacks.md) · Multimodelo (M8/M9)
 - [m11-firmware-notes investigación M11](04-investigacion/m11-firmware-notes.md) · M11
+- [m11-emulator investigación M11](04-investigacion/m11-emulator.md) · M11
+- [Investigación del contador M240 investigación M240](04-investigacion/leica-m240-shutter-count-investigation.md) · M240
 - [m9-simulation Color M9](04-investigacion/m9-simulation.md) · M9
 - [rangefinder fuentes M8](04-investigacion/rangefinder.md) · M8
-- [06 · Proyectos de investigación](todos-los-proyectos.md) · 跨机型
+- [Proyectos de investigación](todos-los-proyectos.md) · Multimodelo (toda la M digital)
 
 ### Recursos y enlaces
+
+- [Recursos y enlaces](05-enlaces/README.md): descargas oficiales, manuales, foros y recursos de reparación
+
+### Plantillas (no son proyectos incluidos)
+
+- [Plantilla de página de firmware comunitario](01-firmware/plantilla-firmware-comunitario.md)
+- [Plantilla de página de herramienta de reparación](02-herramientas-reparacion/plantilla-herramienta.md)
 

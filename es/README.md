@@ -107,6 +107,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [Leica-M-FilmLab, firmware con aspecto de película](01-firmware/Leica-M-FilmLab.md) | [firmware M9] [firmware MM] | Color de película directo en cámara, B/N y color | @shanleiguang | [Repositorio en GitHub](https://github.com/shanleiguang/Leica-M-FilmLab) |
 | ⭐ [Firmware Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, panel DELETE, simulación de película, píxeles calientes en cámara | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film, filtros de película](01-firmware/leica-m9-film.md) | [firmware M9] | Filtros externos sobre Pro Max, código abierto MIT, solo enlace | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
+| [Darkroom 9, simulación de película](01-firmware/darkroom-9.md) | [firmware M9] | 60 simulaciones + rollos virtuales + HDR JPEG, gratuito no comercial, solo enlace | @YifanZhang828 | [GitHub](https://github.com/YifanZhang828/Darkroom-9) |
 | [LeicaM8-mod, aspectos de película](01-firmware/leicam8-mod.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware, parches DNG de 14 bits](01-firmware/leica-m8-firmware.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh, parches integrados](01-firmware/m8-firmware-refresh.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -150,6 +151,8 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | [rangefinder investigación](04-investigacion/rangefinder.md) | [investigación M8] | Colección de investigación M8 y M de película | @yaakovgamliel | [GitHub](https://github.com/yaakovgamliel/rangefinder) |
 | [leica-m10-toolkit](04-investigacion/leica-m10-toolkit.md) | [investigación M10] | Análisis de firmware M10 de solo lectura: XPan, filtros ASC/de película, táctil; sin flasheo | @Issue421 | [GitHub](https://github.com/Issue421/leica-m10-toolkit) |
 | [m11-firmware-notes](04-investigacion/m11-firmware-notes.md) | [investigación M11] | Ingeniería inversa de firmware, sin binarios | @matnetik | [GitHub](https://github.com/matnetik/m11-firmware-notes) |
+| [m11-emulator](04-investigacion/m11-emulator.md) | [investigación M11] | Emulador de firmware M11, arranca el 2.6.4 oficial | @YutingXu | [GitHub](https://github.com/YutingXu/m11-emulator) |
+| [Investigación del contador M240](04-investigacion/leica-m240-shutter-count-investigation.md) | [investigación M240] | Por qué no se puede leer el contador de la M240, con combinaciones de depuración M240/M10/M11 | @sawysockii | [GitHub](https://github.com/sawysockii/leica-m240-shutter-count) |
 | [leica-m11-ev-lock](04-investigacion/leica-m11-ev-lock.md) | [investigación M11] | Parche bloqueo AE M11-D, 🔴 riesgo alto, no recomendado | @diversario | [GitHub](https://github.com/diversario/leica-m11-ev-lock) |
 | [ChromaSoft, perfil de cámara M9](https://sites.google.com/site/chromasoft/referenceimages) | [color M9] | Perfil DCP gratuito temprano para la M9 y DNG sintético de carta de color | ChromaSoft | [Página del autor](https://sites.google.com/site/chromasoft/referenceimages) |
 | [LeicaHacks, desempaquetado de firmware](04-investigacion/leicahacks.md) | [herramienta M8/M9] | Herramientas para desempaquetar firmware M8/M9 | @alexhude | [Repositorio en GitHub](https://github.com/alexhude/LeicaHacks) |
@@ -182,6 +185,9 @@ Obras y autores recogidos en este archivo:
 - Herramientas M240: @diogodh (contador)
 - Investigación y herramientas M11: @matnetik (ingeniería inversa), @timoarnall (msetter), @halftruths (contador), @diversario (parche bloqueo AE)
 - Firmware filtros de película M9 leica-m9-film: @ZexinLiu725
+- Firmware de simulación de película M9 Darkroom 9: @YifanZhang828 (Y.Zhang)
+- Emulador M11 m11-emulator: @YutingXu
+- Investigación del contador de disparos M240: @sawysockii
 - Integración de firmware M8: @Metalheadache (leica-m8-atelier)
 - Herramientas de conexión y corrección: proyecto gphoto (libgphoto2), Tobias Spranger (M9 USB-Tethertool), Sandy (CornerFix), @arthursoares (uncoded)
 - Autores de referencia: La Vida Leica (códigos de objetivos), yukosteel (plantilla de codificación 6-bit), foolbirdcn (hilo M9 de Chiphell), ChromaSoft (perfil de cámara M9), 8 Camera (desmontaje y corrosión)

@@ -14,6 +14,7 @@
 | Repositorio original | [WarsawYing/m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) |
 | Licencia | No se indica en el repositorio original (el código anterior que integra es MIT; ver Credits allí) |
 | Cámara | Leica M8, firmware 2.014 (descrita como la M8 original; el soporte de la M8.2 no se indica en el repositorio original) |
+| Versión | 1.4.1 Standard (publicada el 2026-12-23; comprobado el 2026-12-31) |
 
 ## Introducción en lenguaje sencillo
 
@@ -21,7 +22,7 @@ Es un parche integrado publicado en diciembre de 2026 (ver1 al comprobarlo el 20
 
 La novedad más práctica es el cambio de aspecto A/B: asigna un aspecto JPG a la posición A y otro a la B (B empieza en blanco y negro) y pulsa la flecha derecha disparando para alternar: color en A, blanco y negro en B, misma escena, una pulsación, sin menús. El balance de blancos también se puede desplazar: azul–ámbar y verde–magenta, cuatro pasos en cada sentido, en la práctica un desplazamiento fijo sobre el balance automático, útil contra las dominantes de la M8.
 
-Para quién: para quien ya decidió flashear 14 bits más aspectos de película y lo quiere todo en un paquete con controles más rápidos. A cambio, la compilación es más laboriosa (abajo) y el proyecto es muy nuevo: el alcance de las pruebas en cámara no se indica en el repositorio original.
+Límites funcionales: para quien ya decidió flashear 14 bits más aspectos de película y lo quiere todo en un paquete con controles más rápidos. A cambio, la compilación es más laboriosa (abajo) y el proyecto es muy nuevo: el alcance de las pruebas en cámara no se indica en el repositorio original.
 
 ## Qué hace
 

@@ -2,7 +2,7 @@
 
 # m8-firmware-refresh [M8 firmware]
 
-> Model：M8 ｜ Type：Firmware ｜ Tags：community
+> Model: M8 | Type: Firmware | Tags: community
 
 [Back to research list](../all-projects.md) | [Back to home](../README.md)
 
@@ -14,6 +14,7 @@
 | Original repo | [WarsawYing/m8-firmware-refresh](https://github.com/WarsawYing/m8-firmware-refresh) |
 | Licence | Not stated in the original repo (the upstream code it integrates is MIT; see Credits there) |
 | Camera | Leica M8, firmware 2.014 (described as the original M8; M8.2 support is not stated in the original repo) |
+| Version | 1.4.1 Standard (released 2026-12-23; checked 2026-12-31) |
 
 ## Plain-English introduction
 
@@ -21,7 +22,7 @@ This is an integrated patch released in December 2026 (ver1 when checked 2026-12
 
 The handiest new feature is A/B look switching: assign a JPG look to slot A and another to slot B (B starts as black & white), then press the right arrow while shooting to flip between them — colour on A, black & white on B, same scene, one press, no menus. White balance can also be shifted: blue–amber and green–magenta, four steps each way, effectively a fixed offset on top of auto white balance, handy against the M8's colour casts.
 
-Who it suits: people who have already decided to flash 14-bit plus film looks and want everything in one package with faster controls. The trade-offs are a more involved build (below) and how new the project is — the extent of on-camera testing is not stated in the original repo.
+Functional boundaries: people who have already decided to flash 14-bit plus film looks and want everything in one package with faster controls. The trade-offs are a more involved build (below) and how new the project is — the extent of on-camera testing is not stated in the original repo.
 
 ## What it does
 
