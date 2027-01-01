@@ -13,6 +13,7 @@
 | [leica-m8-firmware Firmware M8](leica-m8-firmware.md) | M8 | Firmware |
 | [leica-m9-film, firmware con filtros de película firmware M9](leica-m9-film.md) | M9 | Firmware |
 | [Darkroom 9, firmware de simulación de película firmware M9](darkroom-9.md) | M9 | Firmware |
+| [Flying German, cargador de aplicaciones firmware M9](flying-german.md) | M9 | Firmware |
 | [LeicaM8-mod Firmware M8](leicam8-mod.md) | M8 | Firmware |
 | [m8-firmware-refresh Firmware M8](m8-firmware-refresh.md) | M8 | Firmware |
 | [(Nombre del firmware)](plantilla-firmware-comunitario.md) | Multimodelo (plantilla) | Firmware |
@@ -56,6 +57,7 @@ Solo destacados: la lista completa de firmware (incluidas las entradas de firmwa
 | ⭐ [Firmware mejorado Leica M9 Pro Max](Leica-M9-Pro-Max.md) | @LiJianle | Interfaz nueva, panel rápido DELETE, simulación de película, enmascarado de píxeles calientes, nueva tabla de objetivos | https://github.com/LiJianle/leica-m9 | Recopilado, [descarga en Releases](https://github.com/LiJianle/leica-m9/releases) |
 | [leica-m9-film, filtros de película](leica-m9-film.md) | @ZexinLiu725 | Filtros externos sobre la base Pro Max (GR positivo/negativo, Kodak 5207/TX400/UM400) en carpeta FILM de la SD | https://github.com/ZexinLiu725/leica-m9-film | Solo presentación y enlace, sin espejar firmware; código abierto MIT, fuente e imágenes en el repositorio original |
 | [Darkroom 9, simulación de película](darkroom-9.md) | @YifanZhang828 | 60 simulaciones de película, rollos virtuales, HDR JPEG, EXIF de objetivo manual | https://github.com/YifanZhang828/Darkroom-9 | Solo presentación y enlace, sin espejar firmware; gratuito no comercial, código no publicado |
+| [Flying German, cargador de aplicaciones](flying-german.md) | @RyanYuFish | Lanzador de apps sobre Pro Max, apps .M9A actualizables desde SD, SDK de terceros | https://github.com/RyanYuFish/flying-german | Solo presentación y enlace, sin espejar firmware; código abierto GPL-3.0; ⚠️ solo verificado en emulador, sin probar en cámara real |
 
 ## ¿Quieres aportar tu firmware?
 

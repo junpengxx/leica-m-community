@@ -100,6 +100,7 @@ with the link and a one-line reason; see [Contributing](CONTRIBUTING.md).
 - [leica-m8-firmware M8 firmware](01-firmware/leica-m8-firmware.md) · M8
 - [leica-m9-film film-filter firmware M9 firmware](01-firmware/leica-m9-film.md) · M9
 - [Darkroom 9 film simulation firmware M9 firmware](01-firmware/darkroom-9.md) · M9
+- [Flying German application-loader firmware M9 firmware](01-firmware/flying-german.md) · M9
 - [LeicaM8-mod M8 firmware](01-firmware/leicam8-mod.md) · M8
 - [m8-firmware-refresh M8 firmware](01-firmware/m8-firmware-refresh.md) · M8
 - [Firmware Downloads](01-firmware/official-firmware.md) · Cross-model (M8/M9/MM)

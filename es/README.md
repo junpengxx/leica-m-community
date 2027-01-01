@@ -109,6 +109,7 @@ Archivo comunitario para usuarios de toda la Leica M digital (M8 / familia M9 / 
 | ⭐ [Firmware Leica M9 Pro Max](01-firmware/Leica-M9-Pro-Max.md) | [firmware M9] | Interfaz nueva, panel DELETE, simulación de película, píxeles calientes en cámara | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film, filtros de película](01-firmware/leica-m9-film.md) | [firmware M9] | Filtros externos sobre Pro Max, código abierto MIT, solo enlace | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
 | [Darkroom 9, simulación de película](01-firmware/darkroom-9.md) | [firmware M9] | 60 simulaciones + rollos virtuales + HDR JPEG, gratuito no comercial, solo enlace | @YifanZhang828 | [GitHub](https://github.com/YifanZhang828/Darkroom-9) |
+| [Flying German, cargador de aplicaciones](01-firmware/flying-german.md) | [firmware M9] | Lanzador de apps + SDK sobre Pro Max, código abierto GPL-3.0, solo enlace; ⚠️ solo verificado en emulador, sin probar en cámara real | @RyanYuFish | [GitHub](https://github.com/RyanYuFish/flying-german) |
 | [LeicaM8-mod, aspectos de película](01-firmware/leicam8-mod.md) | [firmware M8] | JPG de la M8 con color Kodachrome/Portra | @lukebaze | [Repositorio en GitHub](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware, parches DNG de 14 bits](01-firmware/leica-m8-firmware.md) | [firmware M8] | Desbloquea DNG de 14 bits en la M8 | @gasdevmco | [Repositorio en GitHub](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh, parches integrados](01-firmware/m8-firmware-refresh.md) | [firmware M8] | Parches 3 en 1 para la M8, nuevo de 2026 | @WarsawYing | [Repositorio en GitHub](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -188,6 +189,7 @@ Obras y autores recogidos en este archivo:
 - Investigación y herramientas M11: @matnetik (ingeniería inversa), @timoarnall (msetter), @halftruths (contador), @diversario (parche bloqueo AE)
 - Firmware filtros de película M9 leica-m9-film: @ZexinLiu725
 - Firmware de simulación de película M9 Darkroom 9: @YifanZhang828 (Y.Zhang)
+- Firmware M9 con cargador de aplicaciones Flying German: @RyanYuFish
 - Emulador M11 m11-emulator: @YutingXu
 - Investigación del contador de disparos M240: @sawysockii
 - Integración de firmware M8: @Metalheadache (leica-m8-atelier)

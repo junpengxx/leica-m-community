@@ -109,6 +109,7 @@
 | ⭐ [Leica M9 Pro Max 增强固件](01-固件/Leica-M9-Pro-Max.md) | [M9 固件] | 界面重做+DELETE快调+胶片模拟+机内坏点屏蔽 | @LiJianle | [GitHub 原仓库](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film 胶片滤镜固件](01-固件/leica-m9-film.md) | [M9 固件] | 基于 Pro Max 外置胶片滤镜，MIT 开源，只链接不镜像 | @ZexinLiu725 | [GitHub 原仓库](https://github.com/ZexinLiu725/leica-m9-film) |
 | [Darkroom 9 胶片模拟固件](01-固件/darkroom-9.md) | [M9 固件] | 60 款胶片模拟+虚拟胶卷+HDR JPEG，个人非商业免费，只链接不镜像 | @YifanZhang828 | [GitHub 原仓库](https://github.com/YifanZhang828/Darkroom-9) |
+| [Flying German 应用加载器固件](01-固件/flying-german.md) | [M9 固件] | 基于 Pro Max 的应用启动器+SDK，GPL-3.0 开源，只链接不镜像；⚠️ 仅模拟器验证、真机未测 | @RyanYuFish | [GitHub 原仓库](https://github.com/RyanYuFish/flying-german) |
 | [LeicaM8-mod 胶片外观](01-固件/leicam8-mod.md) | [M8 固件] | M8 直出 Kodachrome/Portra 胶片色 | @lukebaze | [GitHub 原仓库](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG 补丁](01-固件/leica-m8-firmware.md) | [M8 固件] | M8 解锁 14-bit DNG | @gasdevmco | [GitHub 原仓库](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh 整合补丁](01-固件/m8-firmware-refresh.md) | [M8 固件] | M8 三合一整合补丁，2026 年新作 | @WarsawYing | [GitHub 原仓库](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -188,6 +189,7 @@
 - M11 研究与工具：@matnetik（固件逆向）、@timoarnall（msetter）、@halftruths（快门计数）、@diversario（AE 锁定补丁研究）
 - M9 胶片滤镜固件 leica-m9-film：@ZexinLiu725
 - M9 胶片模拟固件 Darkroom 9：@YifanZhang828（Y.Zhang）
+- M9 应用加载器固件 Flying German：@RyanYuFish
 - M11 模拟器 m11-emulator：@YutingXu
 - M240 快门计数调查：@sawysockii
 - M8 固件整合：@Metalheadache（leica-m8-atelier）

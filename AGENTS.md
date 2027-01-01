@@ -11,10 +11,10 @@
 维修资源，全部署名收录，中 / 英 / 西三语同步；数码 M 之外另设「其余机型」
 大类，收胶片 M、SL、Q 的机器本身项目，排在数码 M 之后。
 
-亮点与规模（2026-12-31 核查）：
+亮点与规模（2027-01-01 核查）：
 
 - 覆盖 M8–M11 数码 M 全系，另有胶片 M / SL / Q「其余机型」大类；
-  [全项目索引](全项目索引.md)「全部项目（按类型）」清单共 **75 条**
+  [全项目索引](全项目索引.md)「全部项目（按类型）」清单共 **76 条**
   （含固件、工具、指南、研究、资料与模板条目），三语页面同步维护。
 - 每个收录项目一页：作者署名显眼、链接直达原仓库，并引导读者去原仓库
   点 Star 支持作者。
@@ -100,8 +100,8 @@ community firmware, defect repair, tools, guides and troubleshooting,
 research and reverse engineering, and repair resources, every project
 credited to its author with a link back to the original repository. Film M,
 SL and Q camera-itself projects sit in an “Other models” category after the
-digital M range. The all-projects index lists 75 entries by type
-(checked 2026-12-31). This is a community archive, not an official Leica
+digital M range. The all-projects index lists 76 entries by type
+(checked 2027-01-01). This is a community archive, not an official Leica
 website; the latest official M9 firmware is 1.216. The maintainer's starred
 on-board M9 defect-repair tool is taken down; M9 owners who need defect /
 line repair can contact him for free help via WeChat **Muuchacho**

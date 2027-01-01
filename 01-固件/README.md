@@ -12,6 +12,7 @@
 | [leica-m8-firmware M8 固件](leica-m8-firmware.md) | M8 | 固件 |
 | [leica-m9-film 胶片滤镜固件 M9 固件](leica-m9-film.md) | M9 | 固件 |
 | [Darkroom 9 胶片模拟固件 M9 固件](darkroom-9.md) | M9 | 固件 |
+| [Flying German 应用加载器固件 M9 固件](flying-german.md) | M9 | 固件 |
 | [LeicaM8-mod M8 固件](leicam8-mod.md) | M8 | 固件 |
 | [m8-firmware-refresh M8 固件](m8-firmware-refresh.md) | M8 | 固件 |
 | [固件下载](官方固件下载.md) | 跨机型（M8/M9/MM） | 固件 |
@@ -47,6 +48,7 @@
 | ⭐ [Leica M9 Pro Max 增强固件](Leica-M9-Pro-Max.md) | @LiJianle | 界面重做、DELETE 快调面板、胶片模拟、机内坏点屏蔽、新镜头表 | https://github.com/LiJianle/leica-m9 | 已收录介绍，[下载走原仓库 Releases](https://github.com/LiJianle/leica-m9/releases) |
 | [leica-m9-film 胶片滤镜固件](leica-m9-film.md) | @ZexinLiu725 | 基于 Pro Max 的外置胶片滤镜（GR 正/负片、Kodak 5207/TX400/UM400），滤镜放 SD 卡 FILM 文件夹 | https://github.com/ZexinLiu725/leica-m9-film | 只介绍+链接，不镜像固件；MIT 开源，源码与宣发图在原仓库 |
 | [Darkroom 9 胶片模拟固件](darkroom-9.md) | @YifanZhang828 | 60 款胶片模拟、虚拟胶卷、HDR JPEG、手动镜头 EXIF | https://github.com/YifanZhang828/Darkroom-9 | 只介绍+链接，不镜像固件；个人非商业免费，源码未公开 |
+| [Flying German 应用加载器固件](flying-german.md) | @RyanYuFish | 基于 Pro Max 的应用启动器、SD 卡热更新 .M9A 应用、第三方 SDK | https://github.com/RyanYuFish/flying-german | 只介绍+链接，不镜像固件；GPL-3.0 开源；⚠️ 仅模拟器验证、真机未测 |
 
 ## 想投稿你的固件？
 

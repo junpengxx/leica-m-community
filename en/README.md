@@ -109,6 +109,7 @@ A community archive for all digital Leica M owners (M8 / M9 family / M240 family
 | ⭐ [Leica M9 Pro Max enhanced firmware](01-firmware/Leica-M9-Pro-Max.md) | [M9 firmware] | New UI, DELETE quick panel, film simulation, in-camera hot-pixel masking | @LiJianle | [GitHub](https://github.com/LiJianle/leica-m9) |
 | [leica-m9-film film-filter firmware](01-firmware/leica-m9-film.md) | [M9 firmware] | External film filters on Pro Max, MIT open source, link only | @ZexinLiu725 | [GitHub](https://github.com/ZexinLiu725/leica-m9-film) |
 | [Darkroom 9 film simulation firmware](01-firmware/darkroom-9.md) | [M9 firmware] | 60 film simulations + virtual rolls + HDR JPEG, free non-commercial, link only | @YifanZhang828 | [GitHub](https://github.com/YifanZhang828/Darkroom-9) |
+| [Flying German application-loader firmware](01-firmware/flying-german.md) | [M9 firmware] | App launcher + SDK on Pro Max, GPL-3.0 open source, link only; ⚠️ emulator-verified only, not tested on a real camera | @RyanYuFish | [GitHub](https://github.com/RyanYuFish/flying-german) |
 | [LeicaM8-mod film looks](01-firmware/leicam8-mod.md) | [M8 firmware] | M8 JPEGs with Kodachrome/Portra film colours | @lukebaze | [GitHub repository](https://github.com/lukebaze/LeicaM8-mod) |
 | [leica-m8-firmware 14-bit DNG patches](01-firmware/leica-m8-firmware.md) | [M8 firmware] | Unlocks 14-bit DNG on the M8 | @gasdevmco | [GitHub repository](https://github.com/gasdevmco/leica-m8-firmware) |
 | [m8-firmware-refresh integrated patches](01-firmware/m8-firmware-refresh.md) | [M8 firmware] | M8 three-in-one patch set, new in 2026 | @WarsawYing | [GitHub repository](https://github.com/WarsawYing/m8-firmware-refresh) |
@@ -188,6 +189,7 @@ Works and authors listed in this archive:
 - M11 research & tools: @matnetik (firmware reverse engineering), @timoarnall (msetter), @halftruths (shutter count), @diversario (AE-lock patch research)
 - M9 film-filter firmware leica-m9-film: @ZexinLiu725
 - M9 film simulation firmware Darkroom 9: @YifanZhang828 (Y.Zhang)
+- M9 application-loader firmware Flying German: @RyanYuFish
 - M11 emulator m11-emulator: @YutingXu
 - M240 shutter count investigation: @sawysockii
 - M8 firmware integration: @Metalheadache (leica-m8-atelier)

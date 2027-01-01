@@ -103,6 +103,7 @@ un proyecto: abre un issue con el enlace y una razón en una línea; consulta
 - [leica-m8-firmware Firmware M8](01-firmware/leica-m8-firmware.md) · M8
 - [leica-m9-film, firmware con filtros de película firmware M9](01-firmware/leica-m9-film.md) · M9
 - [Darkroom 9, firmware de simulación de película firmware M9](01-firmware/darkroom-9.md) · M9
+- [Flying German, cargador de aplicaciones firmware M9](01-firmware/flying-german.md) · M9
 - [LeicaM8-mod Firmware M8](01-firmware/leicam8-mod.md) · M8
 - [m8-firmware-refresh Firmware M8](01-firmware/m8-firmware-refresh.md) · M8
 - [(Nombre del firmware)](01-firmware/plantilla-firmware-comunitario.md) · Multimodelo (plantilla)
